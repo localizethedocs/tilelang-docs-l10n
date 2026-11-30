@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-29 08:24+0000\n"
+"POT-Creation-Date: 2026-11-30 20:45+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -114,11 +114,11 @@ msgstr ""
 msgid ""
 "While Level 1 in TileLang can be very comfortable for general users—since it "
 "requires no scheduling or hardware-specific knowledge—it can incur longer "
-"auto-tuning times and may not handle some complex kernel fusion patterns (e."
-"g., Flash Attention) as easily. Level 3 gives you full control but demands "
-"more effort, similar to writing raw CUDA/HIP kernels. Level 2 thus strikes a "
-"balance for users who want to write portable and reasonably concise code "
-"while expressing important architectural hints."
+"auto-tuning times and may not handle some complex kernel fusion patterns "
+"(e.g., Flash Attention) as easily. Level 3 gives you full control but "
+"demands more effort, similar to writing raw CUDA/HIP kernels. Level 2 thus "
+"strikes a balance for users who want to write portable and reasonably "
+"concise code while expressing important architectural hints."
 msgstr ""
 
 #: ../../../deeplearning_operators/matmul.md:43
@@ -173,7 +173,8 @@ msgstr ""
 msgid ""
 "import tilelang\n"
 "import tilelang.language as T\n"
-"from tilelang.intrinsics import make_mma_swizzle_layout\n"
+"from tilelang.cuda.intrinsics import make_mma_swizzle_layout\n"
+"\n"
 "\n"
 "def matmul(M, N, K, block_M, block_N, block_K, dtype=\"float16\", "
 "accum_dtype=\"float\"):\n"
@@ -188,7 +189,7 @@ msgid ""
 "threads=128) as (bx, by):\n"
 "            A_shared = T.alloc_shared((block_M, block_K), dtype)\n"
 "            B_shared = T.alloc_shared((block_K, block_N), dtype)\n"
-"            C_local  = T.alloc_fragment((block_M, block_N), accum_dtype)\n"
+"            C_local = T.alloc_fragment((block_M, block_N), accum_dtype)\n"
 "\n"
 "            # Optional layout hints (commented out by default)\n"
 "            # T.annotate_layout({\n"
@@ -217,6 +218,7 @@ msgid ""
 "            T.copy(C_local, C[by * block_M, bx * block_N])\n"
 "\n"
 "    return main\n"
+"\n"
 "\n"
 "# 1. Create the TileLang function\n"
 "func = matmul(1024, 1024, 1024, 128, 128, 32)\n"
@@ -248,172 +250,269 @@ msgid ""
 "print(f\"Latency: {latency} ms\")\n"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:138
+#: ../../../deeplearning_operators/matmul.md:140
 msgid "Key Concepts"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:140
+#: ../../../deeplearning_operators/matmul.md:142
 msgid "**Kernel Context**:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:142
+#: ../../../deeplearning_operators/matmul.md:144
 msgid ""
 "with T.Kernel(T.ceildiv(N, block_N), T.ceildiv(M, block_M), threads=128) as "
 "(bx, by):\n"
 "    ...\n"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:147
+#: ../../../deeplearning_operators/matmul.md:149
 msgid ""
 "This sets up the block grid dimensions based on N/block_N and M/block_M."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:148
+#: ../../../deeplearning_operators/matmul.md:150
 msgid ""
 "`threads=128` specifies that each thread block uses 128 threads. The "
 "compiler will infer how loops map to these threads."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:150
+#: ../../../deeplearning_operators/matmul.md:152
 msgid "Parallel"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:156
+#: ../../../deeplearning_operators/matmul.md:158
 msgid "**Shared & Fragment Memory**:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:158
+#: ../../../deeplearning_operators/matmul.md:160
 msgid ""
 "A_shared = T.alloc_shared((block_M, block_K), dtype)\n"
 "B_shared = T.alloc_shared((block_K, block_N), dtype)\n"
-"C_local  = T.alloc_fragment((block_M, block_N), accum_dtype)\n"
+"C_local = T.alloc_fragment((block_M, block_N), accum_dtype)\n"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:164
+#: ../../../deeplearning_operators/matmul.md:166
 msgid ""
 "`T.alloc_shared` allocates shared memory across the entire thread block."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:165
+#: ../../../deeplearning_operators/matmul.md:167
 msgid ""
 "`T.alloc_fragment` allocates register space for local accumulation. Though "
 "it is written as `(block_M, block_N)`, the compiler’s layout inference "
 "assigns slices of this space to each thread."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:167
+#: ../../../deeplearning_operators/matmul.md:169
 msgid "**Software Pipelining**:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:169
+#: ../../../deeplearning_operators/matmul.md:171
 msgid ""
 "for ko in T.Pipelined(T.ceildiv(K, block_K), num_stages=3):\n"
 "    ...\n"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:174
+#: ../../../deeplearning_operators/matmul.md:176
 msgid ""
 "`T.Pipelined` automatically arranges asynchronous copy and compute "
 "instructions to overlap memory operations with arithmetic."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:175
+#: ../../../deeplearning_operators/matmul.md:177
 msgid "The argument `num_stages=3` indicates the pipeline depth."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:177
+#: ../../../deeplearning_operators/matmul.md:179
 msgid "Software Pipeline Inference"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:183
+#: ../../../deeplearning_operators/matmul.md:185
 msgid "**Parallel Copy**:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:185
+#: ../../../deeplearning_operators/matmul.md:187
 msgid ""
 "for k, j in T.Parallel(block_K, block_N):\n"
 "    B_shared[k, j] = B[ko * block_K + k, bx * block_N + j]\n"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:190
+#: ../../../deeplearning_operators/matmul.md:192
 msgid "`T.Parallel` marks the loop for thread-level parallelization."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:191
+#: ../../../deeplearning_operators/matmul.md:193
 msgid ""
 "The compiler will map these loops to the available threads in the block."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:193
+#: ../../../deeplearning_operators/matmul.md:195
 msgid "**Tile-Level GEMM**:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:195
+#: ../../../deeplearning_operators/matmul.md:197
 msgid "T.gemm(A_shared, B_shared, C_local)\n"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:199
+#: ../../../deeplearning_operators/matmul.md:201
 msgid ""
 "A single call that performs a tile-level matrix multiplication using the "
 "specified buffers."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:200
+#: ../../../deeplearning_operators/matmul.md:202
 msgid ""
 "Under the hood, for NVIDIA targets, it can use CUTLASS/Cute or WMMA "
-"instructions. On AMD GPUs, TileLang uses a separate HIP or composable kernel "
-"approach."
-msgstr ""
-
-#: ../../../deeplearning_operators/matmul.md:202
-msgid "**Copying Back Results**:"
+"instructions. On AMD GPUs, TileLang emits HIP code using MFMA or WMMA "
+"compiler intrinsics, depending on the target architecture."
 msgstr ""
 
 #: ../../../deeplearning_operators/matmul.md:204
+msgid "**Copying Back Results**:"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:206
 msgid "T.copy(C_local, C[by * block_M, bx * block_N])\n"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:208
+#: ../../../deeplearning_operators/matmul.md:210
 msgid ""
 "After computation, data in the local register fragment is written back to "
 "global memory."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:210
+#: ../../../deeplearning_operators/matmul.md:212
+msgid "Linear Shared Layouts on gfx1200"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:214
+msgid ""
+"Use `make_linear_layout` from `tilelang.layout` to keep GEMM operands in row-"
+"major shared storage. This support is limited to AMD's `gfx1200` ISA target. "
+"Inside a `T.prim_func`:"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:216
+msgid ""
+"with T.Kernel(1, threads=32):\n"
+"    A_shared = T.alloc_shared((16, 32), \"bfloat16\")\n"
+"    B_shared = T.alloc_shared((32, 32), \"bfloat16\")\n"
+"    C_local = T.alloc_fragment((16, 32), \"float32\")\n"
+"    T.annotate_layout(\n"
+"        {\n"
+"            A_shared: make_linear_layout(A_shared),\n"
+"            B_shared: make_linear_layout(B_shared),\n"
+"        }\n"
+"    )\n"
+"    T.clear(C_local)\n"
+"    # Copy the input tiles into A_shared and B_shared, then compute:\n"
+"    T.gemm(A_shared, B_shared, C_local)\n"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:232
+msgid "Requirements:"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:234
+msgid ""
+"Use FP16 or BF16 shared-memory operands with the same dtype for A and B, "
+"FP32 accumulation, no transposes, and `k_pack=1` (the default). Tile M, N "
+"and K must be constant multiples of 16; global matrix dimensions may have "
+"tails when copies handle their bounds."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:235
+msgid ""
+"Each operand must cover its entire contiguous 2D buffer, with zero region "
+"and element offsets, no explicit strides, and alignment of at least 16 bytes "
+"and divisible by 16. Ordinary `T.alloc_shared` allocations provide this "
+"alignment."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:236
+msgid ""
+"Use the exact input shape and mapping returned by `make_linear_layout`; "
+"custom mappings are not supported."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:238
+msgid ""
+"Either or both input buffers may be annotated; an unannotated operand keeps "
+"its default inferred layout. Linear layouts do not guarantee better "
+"performance."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:240
+msgid ""
+"The annotation controls the physical storage of A/B; producers such as "
+"`T.copy` and `T.Parallel` still use logical indices. A shared operand may be "
+"reused by multiple supported NN GEMMs, including calls that accumulate into "
+"the same initialized FP32 fragment. Each call must satisfy the storage and "
+"dtype requirements above."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:242
+msgid ""
+"C retains its inferred WMMA fragment layout. Subsequent elementwise "
+"operations and reductions also use logical indices; no manual lane or "
+"register remapping is required. Regression coverage composes parallel shared-"
+"memory producers, operand reuse, accumulation, a bias/ReLU epilogue and row "
+"reduction for all four A/B layout combinations in both precisions. This does "
+"not imply support for arbitrary explicit C layouts or shared-memory "
+"accumulators."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:244
+msgid ""
+"This support reuses the existing WMMA loads and scheduling. Selecting linear "
+"storage does not enable a new fragment mapping or automatic tuning; compare "
+"performance for the complete kernel, including its producers and consumers."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:246
+msgid ""
+"Execution has been validated with `num_stages=0`. A compile-only regression "
+"also checks that requesting `num_stages=2` preserves the single-stage shared-"
+"memory footprint and valid WMMA operand loads: the current gfx1200 planner "
+"disables software pipelining. This does not validate staged shared storage "
+"or pipelined execution."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul.md:248
 msgid "Comparison with Other DSLs"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:212
+#: ../../../deeplearning_operators/matmul.md:250
 msgid ""
 "TileLang Level 2 is conceptually similar to Triton in that the user can "
 "control tiling and parallelization, while letting the compiler handle many "
 "low-level details. However, TileLang also:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:214
+#: ../../../deeplearning_operators/matmul.md:252
 msgid ""
 "Allows explicit memory layout annotations (e.g. `make_mma_swizzle_layout`)."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:215
+#: ../../../deeplearning_operators/matmul.md:253
 msgid ""
 "Supports a flexible pipeline pass (`T.Pipelined`) that can be automatically "
 "inferred or manually defined."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:216
+#: ../../../deeplearning_operators/matmul.md:254
 msgid ""
 "Enables mixing different levels in a single program—for example, you can "
 "write some parts of your kernel in Level 3 (thread primitives) for fine-"
 "grained PTX/inline-assembly and keep the rest in Level 2."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:218
-#: ../../../deeplearning_operators/matmul.md:220
+#: ../../../deeplearning_operators/matmul.md:256
+#: ../../../deeplearning_operators/matmul.md:258
 msgid "Performance on Different Platforms"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:226
+#: ../../../deeplearning_operators/matmul.md:264
 msgid ""
 "When appropriately tuned (e.g., by using an auto-tuner), TileLang achieves "
 "performance comparable to or better than vendor libraries and Triton on "
@@ -421,74 +520,74 @@ msgid ""
 "4090, A100, H100, MI300X), TileLang has shown:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:228
+#: ../../../deeplearning_operators/matmul.md:266
 msgid "~1.1x speedup over cuBLAS on RTX 4090"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:229
+#: ../../../deeplearning_operators/matmul.md:267
 msgid "~0.97x on A100 (on par with cuBLAS)"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:230
+#: ../../../deeplearning_operators/matmul.md:268
 msgid "~1.0x on H100"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:231
+#: ../../../deeplearning_operators/matmul.md:269
 msgid "~1.04x on MI300X"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:232
+#: ../../../deeplearning_operators/matmul.md:270
 msgid ""
 "Compared to Triton, speedups range from 1.08x to 1.25x depending on the "
 "hardware."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:234
+#: ../../../deeplearning_operators/matmul.md:272
 msgid ""
 "These measurements will vary based on tile sizes, pipeline stages, and the "
 "hardware’s capabilities."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:236
+#: ../../../deeplearning_operators/matmul.md:274
 msgid "Conclusion"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:238
+#: ../../../deeplearning_operators/matmul.md:276
 msgid ""
 "This tutorial demonstrated a Level 2 TileLang kernel for matrix "
 "multiplication. With just a few lines of code:"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:240
+#: ../../../deeplearning_operators/matmul.md:278
 msgid "We allocated shared memory and register fragments."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:241
+#: ../../../deeplearning_operators/matmul.md:279
 msgid "We pipelined the loading and computation along the K dimension."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:242
+#: ../../../deeplearning_operators/matmul.md:280
 msgid "We used parallel copying to efficiently load tiles from global memory."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:243
+#: ../../../deeplearning_operators/matmul.md:281
 msgid "We invoked `T.gemm` to dispatch a tile-level matrix multiply."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:244
+#: ../../../deeplearning_operators/matmul.md:282
 msgid "We verified correctness against PyTorch and examined performance."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:246
+#: ../../../deeplearning_operators/matmul.md:284
 msgid ""
-"By balancing high-level abstractions (like `T.copy`, `T.Pipelined`, `T."
-"gemm`) with the ability to annotate layouts or drop to thread primitives "
+"By balancing high-level abstractions (like `T.copy`, `T.Pipelined`, "
+"`T.gemm`) with the ability to annotate layouts or drop to thread primitives "
 "(Level 3) when needed, TileLang can be both user-friendly and highly "
 "tunable. We encourage you to experiment with tile sizes, pipeline depths, or "
 "explicit scheduling to see how performance scales across different GPUs."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:248
+#: ../../../deeplearning_operators/matmul.md:286
 msgid ""
 "For more advanced usage—including partial lowering, explicitly controlling "
 "thread primitives, or using inline assembly—you can explore Level 3. "
@@ -496,30 +595,30 @@ msgid ""
 "tuning, consider Level 1."
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:250
+#: ../../../deeplearning_operators/matmul.md:288
 msgid "Further Resources"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:252
+#: ../../../deeplearning_operators/matmul.md:290
 msgid "[TileLang GitHub](https://github.com/tile-ai/tilelang)"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:253
+#: ../../../deeplearning_operators/matmul.md:291
 msgid "[BitBLAS](https://github.com/tile-ai/bitblas)"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:254
+#: ../../../deeplearning_operators/matmul.md:292
 msgid "[Triton](https://github.com/openai/triton)"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:255
+#: ../../../deeplearning_operators/matmul.md:293
 msgid "[Cutlass](https://github.com/NVIDIA/cutlass)"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:256
+#: ../../../deeplearning_operators/matmul.md:294
 msgid "[PyCUDA](https://documen.tician.de/pycuda/)  <!-- codespell:ignore -->"
 msgstr ""
 
-#: ../../../deeplearning_operators/matmul.md:256
+#: ../../../deeplearning_operators/matmul.md:294
 msgid "<!-- codespell:ignore -->"
 msgstr ""
