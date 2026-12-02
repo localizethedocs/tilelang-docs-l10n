@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-12 10:31+0000\n"
+"POT-Creation-Date: 2026-12-02 05:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -39,8 +40,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/nvrtc/index.rst:34:<autosummary>:1
 msgid ""
-":py:obj:`is_nvrtc_available <tilelang.jit.adapter.nvrtc."
-"is_nvrtc_available>`\\"
+":py:obj:`is_nvrtc_available "
+"<tilelang.jit.adapter.nvrtc.is_nvrtc_available>`\\"
 msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/nvrtc/index.rst:36
@@ -49,8 +50,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/nvrtc/index.rst:42:<autosummary>:1
 msgid ""
-":py:obj:`NVRTCKernelAdapter <tilelang.jit.adapter.nvrtc."
-"NVRTCKernelAdapter>`\\"
+":py:obj:`NVRTCKernelAdapter "
+"<tilelang.jit.adapter.nvrtc.NVRTCKernelAdapter>`\\"
 msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/nvrtc/index.rst:71
@@ -64,8 +65,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/nvrtc/index.rst:50:<autosummary>:1
 msgid ""
-":py:obj:`check_nvrtc_available <tilelang.jit.adapter.nvrtc."
-"check_nvrtc_available>`\\ \\(\\)"
+":py:obj:`check_nvrtc_available "
+"<tilelang.jit.adapter.nvrtc.check_nvrtc_available>`\\ \\(\\)"
 msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/nvrtc/index.rst:64
