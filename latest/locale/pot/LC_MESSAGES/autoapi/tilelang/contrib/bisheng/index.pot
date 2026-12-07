@@ -1,0 +1,198 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025-2025, Tile Lang Contributors
+# This file is distributed under the same license as the TileLang <br> package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TileLang <br> latest\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:2
+msgid "tilelang.contrib.bisheng"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:8
+msgid "Utility to invoke bisheng compiler for Ascend NPU targets."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:13
+msgid "Functions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`find_bisheng_path <tilelang.contrib.bisheng.find_bisheng_path>`\\ \\"
+"(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:34
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Find the bisheng compiler binary."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`get_bisheng_version "
+"<tilelang.contrib.bisheng.get_bisheng_version>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:46
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Return the selected Bisheng's version line, cached for this process."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`get_cann_home <tilelang.contrib.bisheng.get_cann_home>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`get_cann_version <tilelang.contrib.bisheng.get_cann_version>`\\ \\"
+"(home\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:57
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Read the toolkit release once per installation root in this process."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`toolchain_stamp <tilelang.contrib.bisheng.toolchain_stamp>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:62
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Identity of the active AscendC toolchain for cache keys."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`normalize_options <tilelang.contrib.bisheng.normalize_options>`\\ \\"
+"(options\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:67
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Normalize shell-like compiler options into individual argv tokens."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`get_npu_arch <tilelang.contrib.bisheng.get_npu_arch>`\\ \\(\\"
+"[npu\\_arch\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:72
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Resolve the Bisheng NPU architecture option."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`get_target_npu_arch "
+"<tilelang.contrib.bisheng.get_target_npu_arch>`\\ \\(target\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:77
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Resolve the Bisheng NPU architecture from an Ascend target."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`get_bisheng_compile_options "
+"<tilelang.contrib.bisheng.get_bisheng_compile_options>`\\ \\(\\"
+"[npu\\_arch\\, options\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:82
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Return common Bisheng options shared by tvm-ffi and Cython paths."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid ""
+":py:obj:`compile_ascend <tilelang.contrib.bisheng.compile_ascend>`\\ \\"
+"(code\\[\\, npu\\_arch\\, options\\, path\\_target\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:87
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:28:<autosummary>:1
+msgid "Compile Ascend source code with the bisheng compiler."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:30
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:36
+msgid "Searches ``BISHENG_HOME/bin/bisheng``, then ``PATH``."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:38
+msgid "**path** -- Full path to the ``bisheng`` executable."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:0
+msgid "Raises"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:41
+msgid "If the compiler cannot be found."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:48
+msgid ""
+"Keep the build time and revision: different Bisheng builds can report the "
+"same Clang version. Ignore subsequent lines such as ``InstalledDir`` so "
+"relocating an identical compiler does not change its cache identity."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:89
+msgid "The Ascend kernel source code."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:91
+msgid ""
+"NPU architecture string passed via ``--npu-arch=<arch>`` (e.g. "
+"``\"dav-3510\"``).  If *None*, ``ASCEND_NPU_ARCH`` env-var is used."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:94
+msgid "Extra flags forwarded to bisheng."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:96
+msgid "Explicit output path.  A temporary file is used when not given."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:98
+msgid "Print compiler output."
+msgstr ""
+
+#: ../../../autoapi/tilelang/contrib/bisheng/index.rst:101
+msgid "**data** -- Contents of the compiled output file."
+msgstr ""
