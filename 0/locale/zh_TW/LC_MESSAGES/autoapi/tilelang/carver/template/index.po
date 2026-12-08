@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-12 10:31+0000\n"
+"POT-Creation-Date: 2026-12-02 05:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/carver/template/index.rst:2
 msgid "tilelang.carver.template"
-msgstr "tilelang.carver.template"
+msgstr ""
 
 #: ../../../autoapi/tilelang/carver/template/index.rst:8
 msgid "Template for the TileLang Carver."

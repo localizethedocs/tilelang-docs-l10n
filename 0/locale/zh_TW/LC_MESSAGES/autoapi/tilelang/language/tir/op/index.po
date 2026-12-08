@@ -849,6 +849,3 @@ msgstr ""
 #: ../../../autoapi/tilelang/language/tir/op/index.rst:564
 msgid "**z** -- The result."
 msgstr ""
-
-#~ msgid "Example"
-#~ msgstr "範例"

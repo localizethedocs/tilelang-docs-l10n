@@ -595,13 +595,3 @@ msgid ""
 "(``block_id // cluster_dims[dim]``). "
 "See :meth:`KernelLaunchFrame.get_cluster_id`."
 msgstr ""
-
-#~ msgid ""
-#~ ":py:obj:`Kernel <tilelang.language.kernel.Kernel>`\\ \\(\\*blocks\\[\\, "
-#~ "threads\\, cluster\\_dims\\, is\\_cpu\\, prelude\\]\\)"
-#~ msgstr ""
-#~ ":py:obj:`Kernel <tilelang.language.kernel.Kernel>`\\ \\(\\*blocks\\[\\, "
-#~ "threads\\, cluster\\_dims\\, is\\_cpu\\, prelude\\]\\)"
-
-#~ msgid "Bases: :py:obj:`tvm.script.ir_builder.tir.frame.TIRFrame`"
-#~ msgstr "基底類別：:py:obj:`tvm.script.ir_builder.tir.frame.TIRFrame`"
