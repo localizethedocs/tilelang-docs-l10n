@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -82,7 +82,7 @@ msgid ""
 "<tilelang.tools.pass_timing.create_pass_timing_tool>`\\ \\(pass\\_configs\\)"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:168
+#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:176
 #: ../../../autoapi/tilelang/tools/pass_timing/index.rst:36:<autosummary>:1
 msgid ""
 "Create the per-compile timing tool when config or environment enables it."
@@ -129,10 +129,22 @@ msgstr ""
 msgid "Bases: :py:obj:`tilelang.instrumentation.PassInstrumentationTool`"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:153
+#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:127
+msgid "Ordering key for PassContext callbacks; lower values run first."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:137
+msgid "Create fresh callback state for one TVM PassContext."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:158
 msgid "Generate one compile report containing one section per PassContext."
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:159
+#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:164
 msgid "Print all PassContext timing sections in one logger call."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/pass_timing/index.rst:170
+msgid "Finalize this tool after its owning compile session exits."
 msgstr ""

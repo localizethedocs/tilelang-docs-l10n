@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -77,34 +77,34 @@ msgstr ""
 msgid "Parameters"
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:67
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:65
 msgid "Load the compiled PTO library without regenerating device or host code."
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:75
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:73
 msgid "Returns the primary TIR function from the IR module."
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:80
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:78
 msgid "Returns the source path of the compiled library."
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:85
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:83
 msgid "Returns the path to the compiled library."
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:90
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:88
 msgid "Returns the code of the compiled library."
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:95
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:93
 msgid "Indicates whether the kernel handles dynamic shapes."
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:100
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:98
 msgid "Returns the source code of the compiled kernel."
 msgstr ""
 
-#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:106
+#: ../../../autoapi/tilelang/jit/adapter/pto/adapter/index.rst:104
 msgid "Returns the source code of the host function."
 msgstr ""

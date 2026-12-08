@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,4 +35,17 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/index.rst:18
 msgid "Submodules"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/index.rst:54
+msgid "Attributes"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/index.rst:60:<autosummary>:1
+msgid ""
+":py:obj:`__tilelang_dialect__ <tilelang.language.__tilelang_dialect__>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/index.rst:62
+msgid "Package Contents"
 msgstr ""

@@ -16,9 +16,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-12-07 17:52:25 +0800",
-        "hash" : "58ebb24c905428c8e8516206427e1a35de025d55",
-        "title" : "[CUDA] Fix FMA GEMM indexing for nonzero thread bounds (#5292)"
+        "date" : "2026-12-08 16:46:28 +0800",
+        "hash" : "577fa8bea40300a43cd24ee2c9ed8a01c273a961",
+        "title" : "[Ascend][BugFix] Link aibin with ld.lld to resolve global symbols (#4640)"
       }
     },
     "zh_TW" : 
@@ -26,9 +26,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-12-07 17:52:25 +0800",
-        "hash" : "58ebb24c905428c8e8516206427e1a35de025d55",
-        "title" : "[CUDA] Fix FMA GEMM indexing for nonzero thread bounds (#5292)"
+        "date" : "2026-12-08 16:46:28 +0800",
+        "hash" : "577fa8bea40300a43cd24ee2c9ed8a01c273a961",
+        "title" : "[Ascend][BugFix] Link aibin with ld.lld to resolve global symbols (#4640)"
       }
     }
   },
