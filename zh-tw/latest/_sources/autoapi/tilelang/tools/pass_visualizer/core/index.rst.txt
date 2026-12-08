@@ -1,0 +1,167 @@
+tilelang.tools.pass_visualizer.core
+===================================
+
+.. py:module:: tilelang.tools.pass_visualizer.core
+
+.. autoapi-nested-parse::
+
+   Core helpers for the pass visualizer: load a user TileLang kernel, capture
+   real compiler-pass executions, and render a PrimFunc's SBlock structure tree.
+
+   ``StructureTreePassInstrument`` observes the canonical CUDA lowering prologue
+   through TVM's ``PassInstrument`` API.  The visualizer therefore follows the
+   passes that actually execute instead of maintaining a duplicate pass list.
+
+   The kernel file is taken as input; any ``@tilelang.jit`` kernel in the file is
+   auto-discovered. These helpers are consumed by ``viewer.py`` to emit an
+   interactive HTML pass browser.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.tools.pass_visualizer.core.logger
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.tools.pass_visualizer.core.PassStructureRecord
+   tilelang.tools.pass_visualizer.core.StructureTreePassInstrument
+   tilelang.tools.pass_visualizer.core.StructureTreePassTool
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.tools.pass_visualizer.core.load_user_module
+   tilelang.tools.pass_visualizer.core.discover_jit_kernels
+   tilelang.tools.pass_visualizer.core.kernel_to_tir
+   tilelang.tools.pass_visualizer.core.build_module
+   tilelang.tools.pass_visualizer.core.inspect_structure
+   tilelang.tools.pass_visualizer.core.capture_structure
+
+
+Module Contents
+---------------
+
+.. py:data:: logger
+
+.. py:function:: load_user_module(path)
+
+   Import an arbitrary user TileLang source file as a module.
+
+
+.. py:function:: discover_jit_kernels(module)
+
+   Find every `@tilelang.jit` object (JITImpl) defined at module top level.
+
+
+.. py:function:: kernel_to_tir(kernel, **kwargs)
+
+   Elaborate a kernel into its un-lowered PrimFunc (TIR).
+
+   Accepts three forms:
+     * JITImpl  (@tilelang.jit)        -> .get_tir(**kwargs)
+     * a factory callable (@T.prim_func wrapper returning a PrimFunc) -> call it
+     * a PrimFunc already                -> returned as-is
+
+
+.. py:function:: build_module(func, target = 'auto')
+
+   Wrap a PrimFunc into an IRModule and resolve the (target, target_host) pair.
+
+
+.. py:function:: inspect_structure(mod)
+
+   Print each PrimFunc top-down: params → buffer_map → attrs → body (SBlock tree).
+
+
+.. py:function:: capture_structure(mod)
+
+   Render ``inspect_structure`` into stable text lines for diffing.
+
+
+.. py:class:: PassStructureRecord
+
+   Before/after structure snapshots for one top-level compiler pass.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: sequence
+      :type:  int
+
+
+   .. py:attribute:: before_lines
+      :type:  list[str]
+
+
+   .. py:attribute:: after_lines
+      :type:  list[str]
+
+
+   .. py:property:: changed
+      :type: bool
+
+
+
+.. py:class:: StructureTreePassInstrument
+
+   Bases: :py:obj:`tilelang.instrumentation.StackedPassInstrument`
+
+
+   Capture structure trees around the real top-level passes in a pipeline.
+
+   Some top-level TileLang passes invoke nested TVM passes internally.  The
+   shared stack instrument tracks every callback for pairing, while this
+   consumer snapshots only depth-zero passes so the browser remains linear.
+
+
+   .. py:property:: records
+      :type: list[PassStructureRecord]
+
+
+
+   .. py:property:: input_lines
+      :type: list[str] | None
+
+
+
+   .. py:property:: incomplete_passes
+      :type: list[str]
+
+
+
+   .. py:method:: ordered_records()
+
+      Return completed top-level pass records in execution order.
+
+
+
+.. py:class:: StructureTreePassTool
+
+   Bases: :py:obj:`tilelang.instrumentation.PassInstrumentationTool`
+
+
+   Per-viewer tool that creates its PassContext-local capture instrument.
+
+
+   .. py:attribute:: instrument
+      :type:  StructureTreePassInstrument | None
+      :value: None
+
+
+
+   .. py:method:: create_pass_instrument()
+
+

@@ -1,0 +1,206 @@
+tilelang.language.dtypes
+========================
+
+.. py:module:: tilelang.language.dtypes
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.language.dtypes.AnyDType
+   tilelang.language.dtypes.dtype_name
+   tilelang.language.dtypes.int_
+   tilelang.language.dtypes.__all__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.language.dtypes.dtype
+   tilelang.language.dtypes.bool
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.language.dtypes.__dtype_call__
+   tilelang.language.dtypes.__dtype_as_torch__
+   tilelang.language.dtypes.__dtype_new__
+   tilelang.language.dtypes.__dtype_bytes__
+   tilelang.language.dtypes.__dtype_is_float4_e2m1fn__
+   tilelang.language.dtypes.__dtype_is_float4_e2m1_unpacked__
+   tilelang.language.dtypes.__dtype_is_float4__
+   tilelang.language.dtypes.is_float4_e2m1fn
+   tilelang.language.dtypes.is_float4_e2m1_unpacked
+   tilelang.language.dtypes.is_float4
+   tilelang.language.dtypes.is_f8f6f4_family
+   tilelang.language.dtypes.validate_gemm_ab_dtypes
+   tilelang.language.dtypes.get_tvm_dtype
+   tilelang.language.dtypes.resolve_torch_storage_dtype
+
+
+Module Contents
+---------------
+
+.. py:class:: dtype
+
+   Bases: :py:obj:`Generic`\ [\ :py:obj:`_T`\ ]
+
+
+   Abstract base class for generic types.
+
+   A generic type is typically declared by inheriting from
+   this class parameterized with one or more type variables.
+   For example, a generic mapping type might be defined as::
+
+     class Mapping(Generic[KT, VT]):
+         def __getitem__(self, key: KT) -> VT:
+             ...
+         # Etc.
+
+   This class can then be used as follows::
+
+     def lookup_name(mapping: Mapping[KT, VT], key: KT, default: VT) -> VT:
+         try:
+             return mapping[key]
+         except KeyError:
+             return default
+
+
+   .. py:property:: bits
+      :type: int
+
+
+
+   .. py:property:: bytes
+      :type: int
+
+
+
+   .. py:method:: as_torch()
+
+
+   .. py:method:: is_float4_e2m1fn()
+
+
+   .. py:method:: is_float4_e2m1_unpacked()
+
+
+   .. py:method:: is_float4()
+
+
+.. py:data:: AnyDType
+
+.. py:data:: dtype_name
+   :value: 'uint16'
+
+
+.. py:data:: int_
+
+.. py:function:: __dtype_call__(self, *args, is_size_var = False)
+
+.. py:function:: __dtype_as_torch__(self)
+
+   Convert TileLang dtype to PyTorch dtype.
+
+
+.. py:function:: __dtype_new__(cls, value)
+
+.. py:function:: __dtype_bytes__(self)
+
+   Return the number of bytes for this dtype.
+
+
+.. py:function:: __dtype_is_float4_e2m1fn__(self)
+
+   Packed 4-bit FP4 E2M1 (CUTLASS float_e2m1_t).
+
+   Use for pure FP4 workloads on tcgen05 mxf4 / mxf4nvf4 (packed SMEM, half
+   the footprint). Global tensors and packed SMEM roundtrips use this dtype.
+   TMA: ``CU_TENSOR_MAP_DATA_TYPE_16U4_ALIGN8B``.
+
+
+.. py:function:: __dtype_is_float4_e2m1_unpacked__(self)
+
+   8-bit FP4 E2M1 unpacked shared-memory storage.
+
+   Only for tcgen05 ``kind::f8f6f4`` and block-scaled ``kind::mxf8f6f4``
+   mixed-precision paths. It models the SMEM-side unpacked layout, one FP4
+   value per byte slot, and pairs with TMA
+   ``CU_TENSOR_MAP_DATA_TYPE_16U4_ALIGN16B``. Not for mxf4 / mxf4nvf4 packed
+   FP4 kernels or general SIMT copy/cast paths.
+
+
+.. py:function:: __dtype_is_float4__(self)
+
+   Whether this is any FP4 E2M1 logical variant (packed or unpacked storage).
+
+
+.. py:function:: is_float4_e2m1fn(value)
+
+   Whether *value* is the packed 4-bit FP4 E2M1 variant.
+
+
+.. py:function:: is_float4_e2m1_unpacked(value)
+
+   Whether *value* is the 8-bit FP4 E2M1 unpacked shared-memory variant.
+
+
+.. py:function:: is_float4(value)
+
+   Whether *value* is any FP4 E2M1 logical variant (packed or unpacked).
+
+
+.. py:function:: is_f8f6f4_family(value)
+
+   Whether *value* is a tcgen05 ``kind::f8f6f4`` / ``mxf8f6f4`` operand dtype.
+
+
+.. py:function:: validate_gemm_ab_dtypes(a_dtype, b_dtype, *, a_in_tmem = False, allow_f8f6f4_mixed = False)
+
+   Validate mixed A/B dtypes for GEMM tile ops.
+
+   TS variants (A in TMEM) skip validation because A/B dtypes may legitimately
+   differ. Only TCGEN05 f8f6f4-family paths should opt in to mixed A/B dtypes.
+
+
+.. py:function:: get_tvm_dtype(value)
+
+.. py:function:: resolve_torch_storage_dtype(value)
+
+   Return the TileLang dtype describing PyTorch's physical storage.
+
+
+.. py:class:: bool
+
+   Bases: :py:obj:`dtype`
+
+
+   Abstract base class for generic types.
+
+   A generic type is typically declared by inheriting from
+   this class parameterized with one or more type variables.
+   For example, a generic mapping type might be defined as::
+
+     class Mapping(Generic[KT, VT]):
+         def __getitem__(self, key: KT) -> VT:
+             ...
+         # Etc.
+
+   This class can then be used as follows::
+
+     def lookup_name(mapping: Mapping[KT, VT], key: KT, default: VT) -> VT:
+         try:
+             return mapping[key]
+         except KeyError:
+             return default
+
+
+.. py:data:: __all__
+

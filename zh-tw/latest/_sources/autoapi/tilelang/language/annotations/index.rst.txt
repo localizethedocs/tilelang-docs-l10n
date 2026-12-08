@@ -1,0 +1,176 @@
+tilelang.language.annotations
+=============================
+
+.. py:module:: tilelang.language.annotations
+
+.. autoapi-nested-parse::
+
+   Annotation helpers exposed on the TileLang language surface.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.language.annotations.WSID
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.language.annotations.use_swizzle
+   tilelang.language.annotations.annotate_layout
+   tilelang.language.annotations.annotate_safe_value
+   tilelang.language.annotations.annotate_l2_hit_ratio
+   tilelang.language.annotations.annotate_min_blocks_per_sm
+   tilelang.language.annotations.annotate_host_mapped_buffers
+   tilelang.language.annotations.annotate_restrict_buffers
+   tilelang.language.annotations.annotate_ws_pipeline_depth
+   tilelang.language.annotations.annotate_ws_schedule
+   tilelang.language.annotations.ws_op
+
+
+Module Contents
+---------------
+
+.. py:data:: WSID
+   :value: 'tl.ws_op_id'
+
+
+.. py:function:: use_swizzle(panel_size, order = 'row', enable = True)
+
+   Annotate a kernel to use a specific threadblock swizzle pattern.
+
+
+.. py:function:: annotate_layout(layout_map)
+
+   Annotate the layout of the buffer.
+
+
+.. py:function:: annotate_safe_value(safe_value_map)
+
+   Annotate the safe value of the buffer.
+
+
+.. py:function:: annotate_l2_hit_ratio(l2_hit_ratio_map)
+
+   Annotate the L2 hit ratio of the buffer.
+
+
+.. py:function:: annotate_min_blocks_per_sm(n)
+
+   Annotate the minimum number of thread blocks per SM (multiprocessor).
+
+   When set, this value is passed as the second argument of
+   ``__launch_bounds__(maxThreadsPerBlock, minBlocksPerMultiprocessor)`` in
+   the generated CUDA kernel.  A larger value hints the compiler to limit
+   register usage so that more blocks can reside on each SM simultaneously,
+   which can improve occupancy at the cost of potentially more register
+   spilling.
+
+   .. rubric:: 範例
+
+   >>> @T.prim_func
+   ... def my_kernel(...):
+   ...     with T.Kernel(...):
+               T.annotate_min_blocks_per_sm(2)
+   ...         ...
+
+
+.. py:function:: annotate_host_mapped_buffers(*buffers)
+
+   Declare tensor parameters backed by device-accessible mapped host memory.
+
+   Example::
+
+       @T.prim_func
+       def kernel(src: T.Tensor((N,), T.float32), dst: T.Tensor((N,), T.float32)):
+           T.annotate_host_mapped_buffers(dst)
+           with T.Kernel(T.ceildiv(N, 128), threads=128) as block:
+               ...
+
+   Supported by the CUDA and Ascend Cython and TVM-FFI launchers. Annotated
+   buffers must be supplied explicitly as CPU tensors with registered/mapped
+   storage. On Ascend, ``pin_memory=True`` additionally requires host mapping,
+   e.g. ``PYTORCH_NPU_ALLOC_CONF=pinned_mem_register:True`` before torch_npu
+   initialization, or explicit registration with the runtime.
+   Other tensor checks remain enabled. This annotation does not allocate,
+   register, copy, or synchronize memory. The caller must keep the storage
+   and mapping alive until device work completes, and throughout graph replay,
+   and synchronize before accessing or reusing that storage on the CPU.
+
+   The contract applies to the whole function, even when this declaration is
+   inside a kernel block. Repeated declarations are merged.
+
+
+.. py:function:: annotate_restrict_buffers(*buffers)
+
+   Mark the given buffer parameters as non-restrict.
+
+   This annotation tells codegen to omit the `__restrict__` qualifier for the
+   specified kernel buffer parameters. Use this when two (or more) buffers may
+   alias, for example overlapping slices from the same base tensor.
+
+   .. rubric:: 範例
+
+   >>> @T.prim_func
+   ... def buggy_kernel(x: T.Tensor((N,), T.float32),
+   ...                  y: T.Tensor((N,), T.float32)):
+   ...     T.annotate_restrict_buffers(x, y)
+   ...     with T.Kernel(N, threads=32) as pid:
+   ...         y[pid] = x[pid] + 1
+
+
+.. py:function:: annotate_ws_pipeline_depth(depth_map)
+
+   Declare the depth of the pipelines the automatic scheduler hosts at
+   the ENCLOSING scope for the given buffers, asserting each recurrence
+   resets per version — otherwise the depth derives from the loop's
+   ``num_stages``, and accumulators pin single-buffered.
+
+   ``depth_map`` maps each buffer to its pipeline depth at this scope.
+
+
+.. py:function:: annotate_ws_schedule(schedule)
+
+   Attach a warp-specialization schedule to the kernel.
+
+   ``schedule`` is a typed :class:`~tilelang.language.warp_specialize.WSSchedule`
+   object describing how to transform the straight-line kernel into a
+   warp-specialized one: warp roles, pipelines (full/empty barrier pairs
+   protecting multi-versioned buffers), and per-role instruction sequences
+   per loop scope. It is materialized by the ``MaterializeWSSchedule`` pass;
+   see ``examples/aws/gemm.py`` for a complete example.
+
+
+.. py:function:: ws_op(op_id)
+
+   Manually annotate the enclosed statement(s) with a stable
+   warp-specialization op or scope id.
+
+   Wraps the body in an ``AttrStmt`` with key :data:`WSID`. This is the
+   annotation of last resort, for statement forms that cannot carry
+   ``annotations=`` themselves. The enclosed statements — a scalar Bind,
+   or several statements such as an inlined scheduler method — become
+   ONE opaque op:
+
+   >>> with T.ws_op("rescale_vote"):
+   ...     should_rescale = T.any_sync(scale_shared[tid] < 1.0)
+   >>> with T.ws_op("sched_next"):
+   ...     sched.next_tile()
+
+   With a scope id the wrapper encloses a ``while`` loop and opens that
+   scope (serial scope loops carry the id in their own annotations):
+
+   >>> with T.ws_op("loop_wave"):
+   ...     while sched.valid():
+   ...         ...
+
+   Tile ops and loops pass ``annotations={T.WSID: ...}`` directly
+   instead.
+
+

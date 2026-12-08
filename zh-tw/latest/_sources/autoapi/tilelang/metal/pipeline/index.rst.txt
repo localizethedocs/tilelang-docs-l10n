@@ -1,0 +1,19 @@
+tilelang.metal.pipeline
+=======================
+
+.. py:module:: tilelang.metal.pipeline
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.metal.pipeline.MetalPassPipelineBody
+
+
+Module Contents
+---------------
+
+.. py:function:: MetalPassPipelineBody(mod, target)
+

@@ -1,0 +1,217 @@
+tilelang.ir
+===========
+
+.. py:module:: tilelang.ir
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.ir.Fill
+   tilelang.ir.AtomicAdd
+   tilelang.ir.Copy
+   tilelang.ir.Im2ColOp
+   tilelang.ir.GemmWarpPolicy
+   tilelang.ir.GemmSPWarpPolicy
+   tilelang.ir.FinalizeReducerOp
+   tilelang.ir.ParallelOp
+   tilelang.ir.ReduceOp
+   tilelang.ir.CumSumOp
+   tilelang.ir.CumMaxOp
+   tilelang.ir.ReduceType
+   tilelang.ir.Tcgen05Meta
+   tilelang.ir.Tcgen05CopyPlan
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.ir.make_span
+   tilelang.ir.set_stmt_span
+   tilelang.ir.get_stmt_span
+   tilelang.ir.set_buffer_span
+   tilelang.ir.get_buffer_span
+   tilelang.ir.set_prim_func_span
+   tilelang.ir.stamp_stmt_spans
+   tilelang.ir.get_prim_func_span
+   tilelang.ir.span_to_location
+   tilelang.ir.span_coverage
+
+
+Module Contents
+---------------
+
+.. py:class:: Fill
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: AtomicAdd
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: Copy
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: Im2ColOp
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: GemmWarpPolicy
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+   .. py:attribute:: policy_type
+      :type:  int
+
+
+   .. py:attribute:: m_warp
+      :type:  int
+
+
+   .. py:attribute:: n_warp
+      :type:  int
+
+
+   .. py:method:: compute_warp_partition(M, N, block_size, target, gemm_inst)
+
+
+.. py:class:: GemmSPWarpPolicy
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+   .. py:attribute:: policy_type
+      :type:  int
+
+
+   .. py:attribute:: m_warp
+      :type:  int
+
+
+   .. py:attribute:: n_warp
+      :type:  int
+
+
+   .. py:method:: compute_warp_partition(M, N, block_size, target, gemm_inst)
+
+
+.. py:class:: FinalizeReducerOp
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: ParallelOp
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: ReduceOp
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: CumSumOp
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: CumMaxOp
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:class:: ReduceType
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+.. py:function:: make_span(file, line)
+
+   Create a span covering a whole source line.
+
+
+.. py:function:: set_stmt_span(stmt, span)
+
+.. py:function:: get_stmt_span(stmt)
+
+.. py:function:: set_buffer_span(buffer, span)
+
+.. py:function:: get_buffer_span(buffer)
+
+.. py:function:: set_prim_func_span(func, span)
+
+.. py:function:: stamp_stmt_spans(stmt, span)
+
+   Fill in `span` on every Stmt in the subtree whose span is undefined.
+
+   Nodes that already carry a span are left untouched. Intended for passes
+   that rebuild a user statement into a fresh subtree: stamping the result
+   with the original statement's span keeps source-line information alive
+   through lowering.
+
+
+.. py:function:: get_prim_func_span(func)
+
+.. py:function:: span_to_location(span)
+
+   Convert a span to a (file, line) tuple, or None when undefined.
+
+
+.. py:function:: span_coverage(func)
+
+   Statistics on span injection coverage for a PrimFunc.
+
+   Returns {"stmts": [with_span, total], "buffers": [with_span, total]},
+   where buffers cover both function parameters (buffer_map) and block-
+   allocated buffers (SBlock.alloc_buffers, i.e. T.alloc_* sites).
+   New nodes synthesized by passes legitimately have no span; this metric
+   is meant for the freshly parsed IR (span injection validation).
+
+
+.. py:class:: Tcgen05Meta
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+   One tcgen05.ld/st data-movement shape: the per-warp single-issue
+   CUTLASS TV atom plus the wrapper's chaining limit.
+
+
+   .. py:attribute:: intrinsics_name
+      :type:  str
+
+
+   .. py:attribute:: max_chunks
+      :type:  int
+
+
+.. py:class:: Tcgen05CopyPlan
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+   The tiled copy of one TMEM tile built by tl.ExpandTcgen05Layout.
+
+
+   .. py:attribute:: num_chunks_each_wg
+      :type:  int
+
+
+   .. py:attribute:: num_issues
+      :type:  int
+
+
+   .. py:attribute:: vals_per_issue
+      :type:  int
+
+

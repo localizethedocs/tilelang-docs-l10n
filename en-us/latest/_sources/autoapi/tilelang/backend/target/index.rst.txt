@@ -1,0 +1,113 @@
+tilelang.backend.target
+=======================
+
+.. py:module:: tilelang.backend.target
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.backend.target.TargetConfig
+   tilelang.backend.target.TargetInput
+   tilelang.backend.target.TargetLike
+   tilelang.backend.target.TargetDetector
+   tilelang.backend.target.TargetNormalizer
+   tilelang.backend.target.TargetExecutionNormalizer
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.backend.target.TargetDetectorSpec
+   tilelang.backend.target.TargetNormalizerSpec
+   tilelang.backend.target.TargetExecutionNormalizerSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.backend.target.register_target_detector
+   tilelang.backend.target.register_target_normalizer
+   tilelang.backend.target.register_target_execution_normalizer
+   tilelang.backend.target.normalize_target_for_execution
+   tilelang.backend.target.auto_detect_target
+   tilelang.backend.target.list_target_detectors
+   tilelang.backend.target.determine_target
+
+
+Module Contents
+---------------
+
+.. py:data:: TargetConfig
+
+.. py:data:: TargetInput
+
+.. py:data:: TargetLike
+
+.. py:data:: TargetDetector
+
+.. py:data:: TargetNormalizer
+
+.. py:data:: TargetExecutionNormalizer
+
+.. py:class:: TargetDetectorSpec
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: detect
+      :type:  TargetDetector
+
+
+.. py:class:: TargetNormalizerSpec
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: normalize
+      :type:  TargetNormalizer
+
+
+.. py:class:: TargetExecutionNormalizerSpec
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: normalize
+      :type:  TargetExecutionNormalizer
+
+
+.. py:function:: register_target_detector(name, detect, *, override = False)
+
+.. py:function:: register_target_normalizer(name, normalize, *, override = False)
+
+.. py:function:: register_target_execution_normalizer(name, normalize, *, override = False)
+
+   Register target specialization driven by an execution backend choice.
+
+
+.. py:function:: normalize_target_for_execution(target, execution_backend)
+
+   Apply the first registered execution-aware target specialization.
+
+
+.. py:function:: auto_detect_target()
+
+.. py:function:: list_target_detectors()
+
+.. py:function:: determine_target(target = 'auto', return_object = False)
+
+   Determine and validate the target for compilation.
+
+   Target detection and normalization is provided by registered target modules.
+
+

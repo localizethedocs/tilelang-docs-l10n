@@ -1,0 +1,574 @@
+tilelang.cuda.intrinsics.macro.tcgen05_macro_generator
+======================================================
+
+.. py:module:: tilelang.cuda.intrinsics.macro.tcgen05_macro_generator
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.cuda.intrinsics.macro.tcgen05_macro_generator.lift
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.cuda.intrinsics.macro.tcgen05_macro_generator.TCGEN05DescriptorParams
+   tilelang.cuda.intrinsics.macro.tcgen05_macro_generator.TCGEN05TensorMemoryParams
+   tilelang.cuda.intrinsics.macro.tcgen05_macro_generator.TensorCoreIntrinEmitter
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.cuda.intrinsics.macro.tcgen05_macro_generator.compute_umma_descriptor
+
+
+Module Contents
+---------------
+
+.. py:data:: lift
+
+.. py:class:: TCGEN05DescriptorParams
+
+   Pre-computed parameters for TCGEN05 descriptor initialization and atom offset computation.
+
+   Returned by ``compute_tcgen05_*_desc_params()`` and consumed by
+   ``init_tcgen05_*_desc()`` and ``tcgen05_*_atom()`` methods.
+
+
+   .. py:attribute:: swizzle_mode
+      :type:  tilelang.layout.SwizzleMode
+
+      Canonical swizzle mode; project to the descriptor field via ``tcgen05_layout_type()``.
+
+
+   .. py:attribute:: leading_byte_offset
+      :type:  int
+
+      LBO >> 4, ready to pass to ``T.initialize_tcgen05_descriptor``.
+
+
+   .. py:attribute:: stride_byte_offset
+      :type:  int
+
+      SBO >> 4, ready to pass to ``T.initialize_tcgen05_descriptor``.
+
+
+   .. py:attribute:: swizzle_atom_elems
+      :type:  int
+
+      Number of elements per swizzle atom along the non-K dimension.
+
+
+   .. py:attribute:: k_atom_size
+      :type:  int
+
+      ``max(swizzle_atom_elems // micro_size_k, 1)``.
+
+
+   .. py:attribute:: elem_bits
+      :type:  int
+
+      Bit width of a single logical element.
+
+
+   .. py:attribute:: is_k_major
+      :type:  bool
+
+      Whether the matrix is stored in K-major order (affects offset formula branching).
+
+
+   .. py:attribute:: slice_byte_offset
+      :type:  object
+      :value: 0
+
+
+      Physical byte offset (raw bytes) of the operand slice origin within its
+      buffer; passed to ``T.increase_descriptor_offset`` after building the
+      descriptor from the buffer base. ``0`` for a whole-buffer / base-origin
+      operand. Computed by :func:`compute_umma_descriptor` from the CuTe layout.
+
+
+   .. py:attribute:: k_panel_elems
+      :type:  int | None
+      :value: None
+
+
+      Element stride between consecutive K swizzle-atom panels (K-major only),
+      read off the decoded layout by :func:`decode_k_panel_elems`. ``None`` only
+      when no panel step is needed -- see :meth:`k_panel_stride`, which is how
+      callers should read it.
+
+
+   .. py:method:: k_panel_stride(mn_extent)
+
+      K-panel step for the atom offset formulas.
+
+      ``mn_extent`` is the operand's own MN extent, used only for the
+      single-panel / MN-major case where the ``ki // k_atom_size`` factor is
+      always zero and any value works. Never reconstruct the multi-panel step
+      from it: for a slice of a wider buffer the panels stay spaced by the
+      *buffer's* MN extent, not the operand's.
+
+
+
+.. py:class:: TCGEN05TensorMemoryParams
+
+   Pre-computed TMEM addressing for one operand Region.
+
+   The TMEM analog of :class:`TCGEN05DescriptorParams`: built by
+   ``compute_tcgen05_{a,c}_tmem_params()`` from the operand's CuTe fragment
+   and Region, and consumed by ``tcgen05_*_atom()`` to form each MMA atom's
+   raw TMEM address.
+
+
+   .. py:attribute:: data
+      :type:  tvm.tirx.Var
+
+      The TMEM buffer's data Var, carrying the base address.
+
+
+   .. py:attribute:: origin
+      :type:  tuple[tvm.tirx.PrimExpr, tvm.tirx.PrimExpr]
+
+      Physical ``(datapath, value-column)`` of the Region origin.
+
+
+   .. py:attribute:: tile
+      :type:  tilelang.layout.cute.Layout
+
+      Region-local matrix coordinates to physical coordinate steps.
+
+
+   .. py:attribute:: value_bits
+      :type:  int
+
+      Bit width of one value; converts value columns to raw b32 columns.
+
+
+   .. py:method:: from_region(fragment, region)
+      :classmethod:
+
+
+      Restrict a TMEM fragment to one operand Region.
+
+      ``cute.restrict`` applies the Region exactly like the shared-memory
+      descriptor path: it yields the Region origin's physical ``(datapath,
+      column)`` plus the sliced sublayout, and each atom origin is then one
+      evaluation of that sublayout.
+
+
+
+   .. py:method:: atom_offset(row_offset, col_offset)
+
+      Raw TMEM address of the atom at a Region-local matrix origin.
+
+      The column coordinate counts values of the buffer's dtype; scaling it
+      to raw b32 columns here is the same conversion TMEM allocation uses.
+
+
+
+.. py:function:: compute_umma_descriptor(tl_layout, buffer, transposed, micro_size_k = 16, region=None)
+
+   Port of CuTe ``make_umma_desc`` (mma_traits_sm100.hpp).
+
+   The Blackwell analog of :func:`compute_gmma_descriptor`: decode an arbitrary
+   shared-memory ``tl_layout`` for ``buffer`` and compute the UMMA descriptor
+   parameters, accepting any UMMA-canonical layout. A non-canonical layout is a
+   programming error, so the canonicity checks assert (mirroring CuTe's
+   ``static_assert``s).
+
+   SBO/LBO are read in uint128 units from the canonical layout (dtype-agnostic,
+   exactly like ``make_umma_desc``); ``elem_bits`` is carried for the atom-offset
+   math. The ``SWIZZLE_128B_BASE32B`` UMMA mode is not produced by tilelang's
+   shared-layout makers, so only the standard {NONE,32B,64B,128B} atoms appear.
+   Unlike ``make_umma_desc`` (which sees one atom), the decoded layout here is the
+   whole operand tile; 2SM/block-scaled atom splitting is handled by the caller.
+
+   ``transposed`` selects which logical axis is MN vs K (shape only): default
+   ``[MN, K]``, transposed ``[K, MN]``. The operand is required to be row-major,
+   i.e. K-major iff ``not transposed``; the contiguity detected from the layout
+   is asserted to agree.
+
+   ``region`` is the operand's per-axis ranges (one :class:`tvm.ir.Range` per
+   logical buffer mode), used to restrict the decoded layout to a sliced
+   operand. It may be ``None`` for a full-buffer operand.
+
+
+.. py:class:: TensorCoreIntrinEmitter(a_dtype = 'float16', b_dtype = 'float16', accum_dtype = 'float16', a_transposed = False, b_transposed = False, block_row_warps = 2, block_col_warps = 2, warp_row_tiles = 8, warp_col_tiles = 8, chunk = 16, reduce_k = 1, num_elems_per_byte = 1, is_m_first = False, thread_var = None)
+
+   Bases: :py:obj:`tilelang.cuda.intrinsics.macro.mma_macro_generator.TensorCoreIntrinEmitter`
+
+
+   Intrinsic emitter for Blackwell (SM100) TCGEN5MMA instructions.
+
+   Generates TIR macros that lower to ``tcgen05.mma`` PTX instructions for
+   both the SS (Shared-Shared) and TS (TensorMemory-Shared) GEMM variants.
+   Also provides layout helpers for tensor-memory (TMEM) buffers.
+
+
+   .. py:attribute:: tcgen05_prefix
+      :type:  str
+
+
+   .. py:attribute:: meta
+      :type:  tuple
+      :value: ()
+
+
+
+   .. py:attribute:: a_shared_layout
+      :type:  tilelang.layout.Layout
+      :value: None
+
+
+
+   .. py:attribute:: b_shared_layout
+      :type:  tilelang.layout.Layout
+      :value: None
+
+
+
+   .. py:attribute:: a_tmem_layout
+      :type:  tilelang.layout.cute.Layout
+      :value: None
+
+
+
+   .. py:attribute:: c_tmem_layout
+      :type:  tilelang.layout.cute.Layout
+      :value: None
+
+
+
+   .. py:method:: validate_tcgen05_operand_regions(A_region, B_region, C_region, *, is_ts)
+
+      Enforce the TCGEN5MMA operand contract at the emitter boundary.
+
+      Every operand is a complete BufferRegion whose leading modes are
+      pinned to one element and whose two trailing matrix modes are an
+      exact union of instruction atoms, atom-aligned in origin.  CUTLASS
+      forms sliced views only after partitioning into atoms; enforcing the
+      same contract here — once, before any address math — prevents
+      descriptor-aligned but atom-misaligned windows (for example BF16 K16
+      at K=8) from silently producing incorrect results, and lets the rest
+      of the lowering assume well-formed Regions without re-checking.
+
+
+
+   .. py:method:: compute_tcgen05_c_tmem_params(C_region)
+
+      Compute accumulator TMEM addressing for one operand Region.
+
+      The TMEM analog of ``compute_tcgen05_*_desc_params``: shared by the
+      SS, TS, and block-scaled emitters so the accumulator addressing
+      convention lives in exactly one place.
+
+
+
+   .. py:method:: compute_tcgen05_a_tmem_params(A_region)
+
+      Compute TS A TMEM addressing for one operand Region.
+
+
+
+   .. py:method:: tcgen05mma(A_region, B_region, C_region, mbar, clear_accum = False)
+
+      Emit a TCGEN5MMA operation, dispatching to SS or TS variant based on A's memory scope.
+
+      If *A_region* resides in tensor memory (``shared.tmem``), the TS
+      variant is emitted; otherwise the SS variant is used (both A and B
+      from shared memory).
+
+      :param A_region: Operand A — either in shared memory (SS) or tensor memory (TS).
+      :type A_region: BufferRegion
+      :param B_region: Operand B in shared memory.
+      :type B_region: BufferRegion
+      :param C_region: Accumulator Region in tensor memory.
+      :type C_region: BufferRegion
+      :param mbar: Memory barrier used for MMA completion signalling.
+      :type mbar: PrimExpr
+      :param clear_accum: Whether to zero the accumulator before the first MMA.
+      :type clear_accum: PrimExpr
+
+
+
+   .. py:method:: tcgen05mma_ss(A_region, B_region, C_region, mbar, clear_accum = False)
+
+      Emit the SS (Shared-Shared) variant of TCGEN5MMA.
+
+      Reads operand A and B from shared memory via a descriptor.
+
+      :param A_region: Operand A in shared memory.
+      :type A_region: BufferRegion
+      :param B_region: Operand B in shared memory.
+      :type B_region: BufferRegion
+      :param C_region: Accumulator Region in tensor memory.
+      :type C_region: BufferRegion
+      :param mbar: Memory barrier for MMA completion signalling. ``None`` keeps the
+                   MMA ordered in the issue stream without publishing an event.
+      :type mbar: PrimExpr
+      :param clear_accum: Whether to zero the accumulator before the first MMA.
+      :type clear_accum: PrimExpr
+
+
+
+   .. py:method:: tcgen05mma_ts(A_region, B_region, C_region, mbar, clear_accum = False)
+
+      Emit the TS (TensorMemory-Shared) variant of TCGEN5MMA.
+
+      Reads operand A directly from tensor memory (TMEM) and operand B from
+      shared memory via a descriptor.  Every A and C atom origin is mapped
+      through its CuTe TMEM fragment.
+
+      :param A_region: Operand A residing in tensor memory (``shared.tmem``).
+      :type A_region: BufferRegion
+      :param B_region: Operand B in shared memory.
+      :type B_region: BufferRegion
+      :param C_region: Accumulator Region in tensor memory.
+      :type C_region: BufferRegion
+      :param mbar: Memory barrier for MMA completion signalling. ``None`` keeps the
+                   MMA ordered in the issue stream without publishing an event.
+      :type mbar: PrimExpr
+      :param clear_accum: Whether to zero the accumulator before the first MMA.
+      :type clear_accum: PrimExpr
+
+
+
+   .. py:method:: tcgen05mma_blockscaled(A_region, B_region, C_region, SFA_tmem, SFB_tmem, mbar, sf_k_start, sf_a_granularity_k, sf_b_granularity_k, clear_accum = False)
+
+      Emit a block-scaled TCGEN5MMA (SS variant with TMEM scale factors).
+
+      Uses ``tcgen05.mma.cta_group::1|2.kind::mxf8f6f4.block_scale`` PTX instruction.
+      Scale factors must already reside in tensor memory.
+
+
+
+   .. py:method:: get_tcgen5_blockscaled_instr_desc(atom_m, atom_n, a_is_k_major, b_is_k_major, scale_in_a, scale_in_b, a_sf_id, b_sf_id)
+
+      Build the block-scaled instruction descriptor via FFI.
+
+
+
+   .. py:method:: make_mma_load_layout(local_buf, matrix = 'A')
+      :abstractmethod:
+
+
+
+   .. py:method:: make_mma_store_layout(tmem_buf, *, operand = 'C', is_ts = False)
+
+      Create the TMEM layout of one TCGEN5MMA operand for the layout map.
+
+      Requires ``self.meta`` initialized via ``get_tcgen5_mma_meta()``; the
+      selected instruction atom decides the fragment.
+
+      ``operand="A"`` builds the dense TS ``FrgTypeA`` (CuTe
+      ``tmem_frg_{1,2}sm<A, A, ...>``): 16-bit A remains expressed in value
+      columns here; two such columns are packed into one raw b32 TMEM
+      column only when an MMA atom address is formed.  ``operand="C"``
+      builds the accumulator ``FrgTypeC``; ``is_ts`` selects the TS traits'
+      allocation mode when the GEMM's A operand also lives in TMEM.
+
+
+
+   .. py:method:: get_tcgen5_mma_meta(m, n, k, disable_2cta, disable_ws = False)
+
+      Query the FFI for TCGEN5MMA atom metadata (atom_m, atom_n, atom_k, enable_ws, enable_2cta), and record them in `self.meta`.
+
+
+
+   .. py:method:: get_tcgen5_instr_desc(atom_m, atom_n, atom_k, a_is_k_major, b_is_k_major, scale_in_a, scale_in_b)
+
+      Build the 64-bit instruction descriptor for a ``tcgen05.mma`` PTX call.
+
+
+
+   .. py:property:: tcgen05_meta
+      :type: tilelang.cuda.intrinsics.layout.mma_sm100_layout.TCGEN05Meta
+
+
+      The selected instruction atom, as named fields.
+
+      Requires ``self.meta`` to have been set via ``get_tcgen5_mma_meta()``.
+
+
+   .. py:property:: tcgen05_num_inst_m
+      :type: int
+
+
+      Number of TCGEN05MMA instruction atoms along M (SS variant).
+
+
+   .. py:property:: tcgen05_num_inst_n
+      :type: int
+
+
+      Number of TCGEN05MMA instruction atoms along N.
+
+
+   .. py:property:: tcgen05_num_k_atoms
+      :type: int
+
+
+      Number of K-dimension micro-steps (``chunk // micro_size_k``).
+
+
+   .. py:method:: compute_tcgen05_b_desc_params(B_buf)
+
+      Compute B descriptor parameters from the B shared buffer via the CuTe
+      ``make_umma_desc`` port. The returned ``TCGEN05DescriptorParams`` is passed
+      to ``init_tcgen05_b_desc()`` and ``tcgen05_*_atom()``.
+
+      :param B_buf: The B operand in shared memory.
+      :type B_buf: Buffer or BufferRegion
+
+
+
+   .. py:method:: compute_tcgen05_a_desc_params(A_buf)
+
+      Compute A descriptor parameters from the A shared buffer (SS variant)
+      via the CuTe ``make_umma_desc`` port.
+
+      :param A_buf: The A operand in shared memory.
+      :type A_buf: Buffer or BufferRegion
+
+
+
+   .. py:method:: init_tcgen05_b_desc(desc_b, B_buf, b_params)
+
+      Emit TIR to initialize a pre-allocated TCGEN05 B descriptor.
+
+      :param desc_b: A descriptor buffer allocated via ``T.alloc_tcgen05_smem_desc()``.
+      :type desc_b: Buffer
+      :param B_buf: The B operand in shared memory.
+      :type B_buf: Buffer or BufferRegion
+      :param b_params: Pre-computed parameters from ``compute_tcgen05_b_desc_params()``.
+      :type b_params: TCGEN05DescriptorParams
+
+
+
+   .. py:method:: init_tcgen05_a_desc(desc_a, A_buf, a_params)
+
+      Emit TIR to initialize a pre-allocated TCGEN05 A descriptor (SS variant).
+
+      :param desc_a: A descriptor buffer allocated via ``T.alloc_tcgen05_smem_desc()``.
+      :type desc_a: Buffer
+      :param A_buf: The A operand in shared memory.
+      :type A_buf: Buffer or BufferRegion
+      :param a_params: Pre-computed parameters from ``compute_tcgen05_a_desc_params()``.
+      :type a_params: TCGEN05DescriptorParams
+
+
+
+   .. py:method:: compute_tcgen05_instr_desc()
+
+      Compute the 64-bit instruction descriptor using current meta.
+
+      Requires ``self.meta`` to have been set via ``get_tcgen5_mma_meta()``.
+
+
+
+   .. py:method:: tcgen05_atom_arrive(mbar)
+
+      Emit ``tcgen05_mma_arrive(mbar)``.
+
+
+
+   .. py:method:: tcgen05_ss_atom(desc_a, desc_b, inst_m_idx, inst_n_idx, ki, a_params, b_params, c_params, instr_desc, clear_accum = False)
+
+      Emit a single TCGEN05MMA SS instruction for atom ``(inst_m_idx, inst_n_idx, ki)``.
+
+      Must be called after descriptor initialization and before ``tcgen05_atom_arrive()``.
+
+      :param desc_a: Initialized A and B descriptors.
+      :type desc_a: Buffer
+      :param desc_b: Initialized A and B descriptors.
+      :type desc_b: Buffer
+      :param inst_m_idx: M-dimension atom index (0 .. tcgen05_num_inst_m - 1).
+      :type inst_m_idx: int
+      :param inst_n_idx: N-dimension atom index (0 .. tcgen05_num_inst_n - 1).
+      :type inst_n_idx: int
+      :param ki: K-dimension atom index (0 .. tcgen05_num_k_atoms - 1).
+      :type ki: int
+      :param a_params: Pre-computed A descriptor parameters.
+      :type a_params: TCGEN05DescriptorParams
+      :param b_params: Pre-computed B descriptor parameters.
+      :type b_params: TCGEN05DescriptorParams
+      :param c_params: Pre-computed accumulator TMEM parameters from
+                       ``compute_tcgen05_c_tmem_params()``.
+      :type c_params: TCGEN05TensorMemoryParams
+      :param instr_desc: Instruction descriptor from ``compute_tcgen05_instr_desc()``.
+      :type instr_desc: PrimExpr
+      :param clear_accum: Whether to zero the accumulator on the first K atom.
+      :type clear_accum: PrimExpr
+
+
+
+   .. py:method:: tcgen05_ts_atom(desc_b, inst_m_idx, inst_n_idx, ki, a_params, b_params, c_params, instr_desc, clear_accum = False)
+
+      Emit a single TCGEN05MMA TS instruction for atom ``(inst_m_idx, inst_n_idx, ki)``.
+
+      A resides in tensor memory; B in shared memory.
+
+      :param desc_b: Initialized B descriptor.
+      :type desc_b: Buffer
+      :param inst_m_idx: M-dimension atom index.
+      :type inst_m_idx: int
+      :param inst_n_idx: N-dimension atom index.
+      :type inst_n_idx: int
+      :param ki: K-dimension atom index.
+      :type ki: int
+      :param a_params: Pre-computed A TMEM parameters from
+                       ``compute_tcgen05_a_tmem_params()``.
+      :type a_params: TCGEN05TensorMemoryParams
+      :param b_params: Pre-computed B descriptor parameters.
+      :type b_params: TCGEN05DescriptorParams
+      :param c_params: Pre-computed accumulator TMEM parameters from
+                       ``compute_tcgen05_c_tmem_params()``.
+      :type c_params: TCGEN05TensorMemoryParams
+      :param instr_desc: Instruction descriptor from ``compute_tcgen05_instr_desc()``.
+      :type instr_desc: PrimExpr
+      :param clear_accum: Whether to zero the accumulator on the first K atom.
+      :type clear_accum: PrimExpr
+
+
+
+   .. py:method:: tcgen05_blockscaled_atom(desc_a, desc_b, sfa_data, sfb_data, inst_m_idx, inst_n_idx, ki, a_params, b_params, c_params, instr_desc, clear_accum = False)
+
+      Emit a single TCGEN05MMA block-scaled SS instruction.
+
+      :param desc_a: Initialized A and B descriptors.
+      :type desc_a: Buffer
+      :param desc_b: Initialized A and B descriptors.
+      :type desc_b: Buffer
+      :param sfa_data: Scale factor data pointers in tensor memory.
+      :type sfa_data: Var
+      :param sfb_data: Scale factor data pointers in tensor memory.
+      :type sfb_data: Var
+      :param inst_m_idx: Atom indices.
+      :type inst_m_idx: int
+      :param inst_n_idx: Atom indices.
+      :type inst_n_idx: int
+      :param ki: Atom indices.
+      :type ki: int
+      :param a_params: Pre-computed descriptor parameters.
+      :type a_params: TCGEN05DescriptorParams
+      :param b_params: Pre-computed descriptor parameters.
+      :type b_params: TCGEN05DescriptorParams
+      :param c_params: Pre-computed accumulator TMEM parameters from
+                       ``compute_tcgen05_c_tmem_params()``.
+      :type c_params: TCGEN05TensorMemoryParams
+      :param instr_desc: Block-scaled instruction descriptor (with SF IDs already encoded).
+      :type instr_desc: PrimExpr
+      :param clear_accum: Whether to zero the accumulator on the first K atom.
+      :type clear_accum: PrimExpr
+
+
+

@@ -1,0 +1,50 @@
+tilelang.cache.cuda_binary_cache
+================================
+
+.. py:module:: tilelang.cache.cuda_binary_cache
+
+.. autoapi-nested-parse::
+
+   Cross-host cache for compiled CUDA device binaries.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.cache.cuda_binary_cache.CUDABinaryCache
+
+
+Module Contents
+---------------
+
+.. py:class:: CUDABinaryCache
+
+   Bases: :py:obj:`tilelang.cache.binary_cache.BinaryCache`
+
+
+   Cache cubin/fatbin bytes independently from host executable artifacts.
+
+
+   .. py:attribute:: cache_root_dir
+      :value: 'cuda-binaries'
+
+
+
+   .. py:attribute:: cache_format
+      :value: 'tilelang.cuda-binary-cache.v1'
+
+
+
+   .. py:attribute:: binary_kind
+      :value: 'CUDA'
+
+
+
+   .. py:method:: make_key(*, code, target_kind, target_arch, target_code, compile_format, options = None, toolchain = None)
+      :classmethod:
+
+
+

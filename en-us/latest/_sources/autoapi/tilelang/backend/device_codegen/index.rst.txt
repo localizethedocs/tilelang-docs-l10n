@@ -1,0 +1,69 @@
+tilelang.backend.device_codegen
+===============================
+
+.. py:module:: tilelang.backend.device_codegen
+
+.. autoapi-nested-parse::
+
+   Device codegen component types and helpers.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.backend.device_codegen.DeviceCodegenFunc
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.backend.device_codegen.DeviceCodegen
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.backend.device_codegen.global_func_device_codegen
+
+
+Module Contents
+---------------
+
+.. py:data:: DeviceCodegenFunc
+
+.. py:function:: global_func_device_codegen(global_func_name)
+
+   Create a device codegen callback backed by a TVM global function.
+
+
+.. py:class:: DeviceCodegen
+
+   Device codegen entry points for one backend target variant.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: build
+      :type:  DeviceCodegenFunc | None
+      :value: None
+
+
+
+   .. py:attribute:: build_without_compile
+      :type:  DeviceCodegenFunc | None
+      :value: None
+
+
+
+   .. py:method:: lower(mod, target, *, compile_device)
+
+
