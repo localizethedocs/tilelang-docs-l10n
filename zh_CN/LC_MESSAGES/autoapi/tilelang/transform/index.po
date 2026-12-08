@@ -1,0 +1,632 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025-2025, Tile Lang Contributors
+# This file is distributed under the same license as the TileLang <br> package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TileLang <br> 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 05:14+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../autoapi/tilelang/transform/index.rst:2
+msgid "tilelang.transform"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:8
+msgid "Wrapping transformations."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:13
+msgid "Submodules"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:26
+msgid "Attributes"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:32:<autosummary>:1
+msgid ""
+":py:obj:`DEFAULT_SIMT_THREADS <tilelang.transform.DEFAULT_SIMT_THREADS>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:34
+msgid "Functions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`get_pass_context <tilelang.transform.get_pass_context>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:83
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Get the current pass context"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`PipelinePlanning <tilelang.transform.PipelinePlanning>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:88
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "infer the fragment/shared memory layout"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`LayoutInference <tilelang.transform.LayoutInference>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:96
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "LayoutInference"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`LowerTileOp <tilelang.transform.LowerTileOp>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:104
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "LowerTileOp"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`InjectSoftwarePipeline "
+"<tilelang.transform.InjectSoftwarePipeline>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:112
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "InjectSoftwarePipeline"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`LegalizeNegativeIndex <tilelang.transform.LegalizeNegativeIndex>`\\ "
+"\\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:120
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Legalize negative indices in buffer loads."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`InjectAssumes <tilelang.transform.InjectAssumes>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+"Inject Assumes for natural shape boundary conditions. And convert Assumes in "
+"Evaluate(Call(...)) form"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`VerifyParallelLoop <tilelang.transform.VerifyParallelLoop>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:139
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "VerifyParallelLoop"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`VerifyBufferInit <tilelang.transform.VerifyBufferInit>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:147
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Warn when a non-global-scope buffer is read before anything writes it."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`ThreadSync <tilelang.transform.ThreadSync>`\\ \\(storage\\_scope\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:155
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Insert sync between parallel read/write of shared buffers."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`IfStmtBinding <tilelang.transform.IfStmtBinding>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:169
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "IfStmtBinding"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`MergeIfStmt <tilelang.transform.MergeIfStmt>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:177
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "MergeIfStmt"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`LoopUnswitching <tilelang.transform.LoopUnswitching>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:185
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "LoopUnswitching: Hoist loop-invariant if statements out of loops."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`LegalizeVectorizedLoop "
+"<tilelang.transform.LegalizeVectorizedLoop>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:193
+#: ../../../autoapi/tilelang/transform/index.rst:201
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "LegalizeLoopVectorize"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`LegalizeSafeMemoryAccess "
+"<tilelang.transform.LegalizeSafeMemoryAccess>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`LowerAccessPtr <tilelang.transform.LowerAccessPtr>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:209
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+"Lower TileLang frontend `tl.access_ptr` to `tir.builtin.tvm_access_ptr`."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`MakePackedAPI <tilelang.transform.MakePackedAPI>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:217
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "MakePackedAPI"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`MaterializeKernelLaunch "
+"<tilelang.transform.MaterializeKernelLaunch>`\\ \\(\\"
+"[lower\\_thread\\_binding\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Materialize the target-neutral kernel launch nest emitted by T.Kernel"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`AnnotateDeviceRegions <tilelang.transform.AnnotateDeviceRegions>`\\ "
+"\\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:274
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "AnnotateDeviceRegions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`SplitHostDevice <tilelang.transform.SplitHostDevice>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:282
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Split host/device functions even for empty kernels."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`AnnotateReadOnlyParams "
+"<tilelang.transform.AnnotateReadOnlyParams>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:290
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Annotate read-only handle parameters for PrimFuncs."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`VectorizeLoop <tilelang.transform.VectorizeLoop>`\\ \\(\\"
+"[enable\\_vectorize\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:302
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "VectorizeLoop"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`ConfigIndexBitwidth <tilelang.transform.ConfigIndexBitwidth>`\\ \\"
+"(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:310
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Config index bitwidth."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`FlattenBuffer <tilelang.transform.FlattenBuffer>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:318
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "FlattenBuffer"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`MergeSharedMemoryAllocations "
+"<tilelang.transform.MergeSharedMemoryAllocations>`\\ \\(\\[...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:326
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "MergeSharedMemoryAllocations"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`PlanAndUpdateBufferAllocationLocation "
+"<tilelang.transform.PlanAndUpdateBufferAllocationLocation>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:334
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Plan and update buffer allocation locations within PrimFuncs."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`HoistGlobalBufferAllocations "
+"<tilelang.transform.HoistGlobalBufferAllocations>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:342
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Hoist global buffer allocations to the top of the block (host side)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`HoistNonRestrictParams "
+"<tilelang.transform.HoistNonRestrictParams>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`StorageRewrite <tilelang.transform.StorageRewrite>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:352
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "StorageRewrite"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`LowerOpaqueBlock <tilelang.transform.LowerOpaqueBlock>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:360
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "LowerOpaqueBlock"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`LowerThreadAllreduce <tilelang.transform.LowerThreadAllreduce>`\\ \\"
+"(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:365
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "LowerThreadAllreduce"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`LowerIntrin <tilelang.transform.LowerIntrin>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:370
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "LowerIntrin"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`LowerDeviceKernelLaunch "
+"<tilelang.transform.LowerDeviceKernelLaunch>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:375
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+"Create and return a transform pass that lowers device kernel launch "
+"constructs to target-specific IR."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`CanonicalizeLegacyReducer "
+"<tilelang.transform.CanonicalizeLegacyReducer>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:386
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Rewrite legacy (v1) reducer syntax into first-class reducer v2 ops."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`VerifyReducerEpoch <tilelang.transform.VerifyReducerEpoch>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:399
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Verify lifecycle and access rules of reducer v2 epochs."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`ReducerPlanAndMaterialize "
+"<tilelang.transform.ReducerPlanAndMaterialize>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:412
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Plan physical storage/communication for reducer v2 epochs."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ""
+":py:obj:`VerifyReducerConsumed <tilelang.transform.VerifyReducerConsumed>`\\ "
+"\\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:424
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Assert no reducer v2 construct survives past materialization."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid ":py:obj:`UnrollLoop <tilelang.transform.UnrollLoop>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:432
+#: ../../../autoapi/tilelang/transform/index.rst:77:<autosummary>:1
+msgid "Unroll loops as in Halide pipeline."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:79
+msgid "Package Contents"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:90
+#: ../../../autoapi/tilelang/transform/index.rst:98
+#: ../../../autoapi/tilelang/transform/index.rst:106
+#: ../../../autoapi/tilelang/transform/index.rst:114
+#: ../../../autoapi/tilelang/transform/index.rst:122
+#: ../../../autoapi/tilelang/transform/index.rst:141
+#: ../../../autoapi/tilelang/transform/index.rst:163
+#: ../../../autoapi/tilelang/transform/index.rst:171
+#: ../../../autoapi/tilelang/transform/index.rst:179
+#: ../../../autoapi/tilelang/transform/index.rst:187
+#: ../../../autoapi/tilelang/transform/index.rst:195
+#: ../../../autoapi/tilelang/transform/index.rst:203
+#: ../../../autoapi/tilelang/transform/index.rst:211
+#: ../../../autoapi/tilelang/transform/index.rst:219
+#: ../../../autoapi/tilelang/transform/index.rst:268
+#: ../../../autoapi/tilelang/transform/index.rst:276
+#: ../../../autoapi/tilelang/transform/index.rst:284
+#: ../../../autoapi/tilelang/transform/index.rst:296
+#: ../../../autoapi/tilelang/transform/index.rst:304
+#: ../../../autoapi/tilelang/transform/index.rst:320
+#: ../../../autoapi/tilelang/transform/index.rst:328
+#: ../../../autoapi/tilelang/transform/index.rst:336
+#: ../../../autoapi/tilelang/transform/index.rst:344
+#: ../../../autoapi/tilelang/transform/index.rst:354
+#: ../../../autoapi/tilelang/transform/index.rst:441
+msgid "**fpass** -- The result pass"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:128
+msgid ""
+"Inject Assumes for natural shape boundary conditions. And convert Assumes in "
+"Evaluate(Call(...)) form (tvm builtin assume call) to AttrNode form."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:132
+msgid "Returns:"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:133
+msgid "fpass"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:-1
+msgid "tvm.transform.Pass"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:134
+msgid "The result pass"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:149
+msgid ""
+"**fpass** -- The registered pass. It inspects the IR and returns it "
+"unchanged."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:157
+msgid ""
+"The target storage scope, or scopes to process in order. When several scopes "
+"are supplied, partial-sync barrier IDs are assigned after all scopes have "
+"been processed, allowing the same thread group to reuse an ID across scopes."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:229
+msgid ""
+"Materialize the target-neutral kernel launch nest emitted by T.Kernel into a "
+"backend-specific form. Each backend pipeline decides the mode for itself; "
+"this is where the target-dependent parts of a launch (whether a program-"
+"index space exists, whether threads exist and how many run by default) are "
+"decided."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:235
+msgid ""
+"If True (SIMT backends, e.g. CUDA/ROCm/Metal), bind the thread placeholders "
+"as threadIdx.* thread_extent scopes. If False (backends without SIMT, e.g. "
+"CPU and Ascend), drop the thread placeholders. A body that references a "
+"thread index is rejected on such targets. Ascend pairs this with "
+"``lower_grid_binding=True``: its NPU launch is a real 1-D core grid, while "
+"thread domains only exist inside ``T.SimtVF``, which emits its own thread "
+"scopes below the launch nest."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:243
+msgid ""
+"Thread-block extents used by SIMT backends when T.Kernel was called without "
+"``threads=``. Ignored when ``lower_thread_binding`` is False. None means the "
+"backend has no default and ``threads=`` is required."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:247
+msgid ""
+"Launch annotations (keys on the ``tilelang_root`` block, e.g. "
+"``cluster_dims``) that have no meaning on this backend. A launch carrying "
+"one is rejected here instead of being silently ignored by later passes."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:252
+msgid ""
+"Keyword-only. If True (targets with a real block/core-level launch, e.g. "
+"CUDA, Ascend), lower the launch loops (blockIdx.* grid axes and any tag in "
+"``launch_dim_tags``) into thread_extent AttrStmts carrying each loop's own "
+"thread tag. If False (targets with no program-index space, e.g. CPU), lower "
+"those loops into plain serial For loops. If None (the default), follow "
+"``lower_thread_binding``: a backend with SIMT threads has a program-index "
+"space too, and a backend without them has none. Pass this explicitly to "
+"decouple the two, as Ascend does."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:262
+msgid ""
+"Keyword-only. Extra thread_binding tags that belong to the launch nest "
+"rather than to the thread domain, so a backend can extend the launch "
+"vocabulary without this pass knowing about it. Ascend passes "
+"``[\"cthread\"]`` for ``T.MixedKernel``'s sub-block-id dimension."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:292
+msgid ""
+"Adds attribute `tl.readonly_param_indices` listing param indices that are "
+"never written, enabling CUDA codegen to emit `const` qualifiers to unlock "
+"read-only cache loads."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:312
+msgid "* **fpass** (*tvm.transform.Pass*) -- The result pass * *----*"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:312
+msgid "**fpass** (*tvm.transform.Pass*) -- The result pass"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:313
+msgid "*----*"
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:377
+msgid ""
+"This pass transforms high-level device kernel launch and related intrinsics "
+"into lower-level IR suitable for backend code generation and device-side "
+"lowering."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:380
+msgid "The transform pass that performs device kernel launch lowering."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:388
+msgid ""
+"Deprecation shim: ``T.clear`` + read-modify-write stores + in-place "
+"``T.finalize_reducer(acc)`` become ``reducer_init``/``reducer_update``/ out-"
+"of-place finalize with a fresh destination fragment. Unrecognized access "
+"patterns are compile errors, never silently accepted."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:393
+msgid "The canonicalization pass."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:401
+msgid ""
+"Enforces that every ``T.alloc_reducer`` has exactly one ``T.reducer_init``, "
+"updates only inside ``T.Parallel`` between init and finalize, exactly one "
+"out-of-place ``T.finalize_reducer(acc, dst)``, and no ordinary reads/writes/"
+"aliasing of the reducer handle."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:406
+#: ../../../autoapi/tilelang/transform/index.rst:426
+msgid "The verification pass."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:414
+msgid ""
+"Runs after LayoutInference (loop layouts are read-only inputs) and "
+"materializes the first-class reducer ops into ordinary fragment storage, "
+"guarded read-modify-write updates, and an explicit finalize plan."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:418
+msgid "The planning/materialization pass."
+msgstr ""
+
+#: ../../../autoapi/tilelang/transform/index.rst:434
+msgid ""
+"This pass unrolls loops based on configuration options including: - "
+"auto_max_step: Threshold of number of steps to be automatically unrolled - "
+"auto_max_depth: Maximum nested level of loops that can be automatically "
+"unrolled - auto_max_extent: Maximum extent of loop that will be unrolled - "
+"explicit_unroll: Whether to explicitly unroll instead of setting a pragma - "
+"unroll_local_access: Whether to always unroll local access"
+msgstr ""

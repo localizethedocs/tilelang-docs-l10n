@@ -1,0 +1,563 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025-2025, Tile Lang Contributors
+# This file is distributed under the same license as the TileLang <br> package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TileLang <br> 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 05:14+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:2
+msgid "tilelang.language.reduce_op"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:8
+msgid "Reduce operations exposed on the TileLang language surface."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:13
+msgid "Attributes"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:19:<autosummary>:1
+msgid ":py:obj:`ReduceKind <tilelang.language.reduce_op.ReduceKind>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:21
+msgid "Functions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce <tilelang.language.reduce_op.reduce>`\\ \\(buffer\\, out\\, "
+"reduce\\_type\\, dim\\, clear\\[\\, batch\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:51
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform a reduction operation on a buffer along a specified dimension."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_max <tilelang.language.reduce_op.reduce_max>`\\ \\(buffer\\, "
+"out\\[\\, dim\\, clear\\, batch\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:85
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform reduce max on input buffer, store the result to output buffer"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_min <tilelang.language.reduce_op.reduce_min>`\\ \\(buffer\\, "
+"out\\[\\, dim\\, clear\\, batch\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:104
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform reduce min on input buffer, store the result to output buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_sum <tilelang.language.reduce_op.reduce_sum>`\\ \\(buffer\\, "
+"out\\[\\, dim\\, clear\\, batch\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:123
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform reduce sum on input buffer, store the result to output buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_abssum <tilelang.language.reduce_op.reduce_abssum>`\\ \\"
+"(buffer\\, out\\[\\, dim\\, batch\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:157
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+"Perform reduce absolute sum on input buffer, store the result to output "
+"buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_absmax <tilelang.language.reduce_op.reduce_absmax>`\\ \\"
+"(buffer\\, out\\[\\, dim\\, clear\\, batch\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:179
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+"Perform reduce absolute max on input buffer, store the result to output "
+"buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_bitand <tilelang.language.reduce_op.reduce_bitand>`\\ \\"
+"(buffer\\, out\\[\\, dim\\, clear\\, batch\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:196
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+"Perform reduce bitwise-and on input buffer, store the result to output "
+"buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_bitor <tilelang.language.reduce_op.reduce_bitor>`\\ \\"
+"(buffer\\, out\\[\\, dim\\, clear\\, batch\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:213
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+"Perform reduce bitwise-or on input buffer, store the result to output buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reduce_bitxor <tilelang.language.reduce_op.reduce_bitxor>`\\ \\"
+"(buffer\\, out\\[\\, dim\\, clear\\, batch\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:230
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+"Perform reduce bitwise-xor on input buffer, store the result to output "
+"buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reducer_init <tilelang.language.reduce_op.reducer_init>`\\ \\"
+"(reducer\\[\\, init\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:245
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Open a reducer epoch, optionally with a logical starting value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`reducer_update <tilelang.language.reduce_op.reducer_update>`\\ \\"
+"(target\\, value\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:276
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Contribute `value` to one logical output of a reducer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`finalize_reducer <tilelang.language.reduce_op.finalize_reducer>`\\ "
+"\\(reducer\\[\\, dst\\, batch\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:294
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Close a reducer epoch."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`warp_reduce_sum <tilelang.language.reduce_op.warp_reduce_sum>`\\ \\"
+"(value\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:320
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform warp reduction sum on a register value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`warp_reduce_max <tilelang.language.reduce_op.warp_reduce_max>`\\ \\"
+"(value\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:335
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform warp reduction max on a register value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`warp_reduce_min <tilelang.language.reduce_op.warp_reduce_min>`\\ \\"
+"(value\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:350
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform warp reduction min on a register value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`warp_reduce_bitand "
+"<tilelang.language.reduce_op.warp_reduce_bitand>`\\ \\(value\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:365
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform warp reduction bitwise-and on a register value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid ""
+":py:obj:`warp_reduce_bitor "
+"<tilelang.language.reduce_op.warp_reduce_bitor>`\\ \\(value\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:380
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:43:<autosummary>:1
+msgid "Perform warp reduction bitwise-or on a register value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:45
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:53
+msgid "Input buffer to reduce"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:55
+msgid ""
+"Output buffer whose dtype also determines accumulation precision. Sub-byte "
+"numeric dtypes (such as FP4/int4) are unsupported; use float16/float32 or an "
+"integer dtype of at least 8 bits. Boolean reductions are allowed. The input "
+"may use a narrower dtype."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:60
+msgid "Type of reduction ('max', 'min', 'sum', 'abssum')"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:62
+msgid "Dimension along which to perform reduction"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:64
+msgid "Whether to initialize the output buffer before reduction"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:66
+msgid ""
+"Number of output elements per batched AllReduce call (default 1 = scalar, "
+"current behaviour). When batch > 1 the compiler emits ceil(N/batch) batched "
+"AllReduce calls each sharing a single pair of barriers, reducing total "
+"barrier count by batch×. batch must evenly divide the per-thread output "
+"element count N."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:72
+msgid ""
+"Additional lowering controls. The CUDA dialect exposes ``nan_propagate`` on "
+"reduce_max/min/absmax as a typed keyword (lowering to __hmax_nan/"
+"__hmin_nan); it rides here as the ``{\"nan_propagate\": True}`` annotation. "
+"On CUDA SM100+, FP32 sum/abssum reductions accept ``{\"enable_fadd2\": False}"
+"`` to keep the reducer scalar. Packed FP32x2 reduction remains enabled by "
+"default, and can be disabled globally with the "
+"``tl.enable_fp32x2_reduction`` pass config."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:87
+msgid "The input buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:89
+msgid "The output buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:91
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:110
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:129
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:163
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:185
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:202
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:219
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:236
+msgid "The dimension to perform reduce on"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:93
+msgid "If set to True, the output buffer will first be initialized to -inf."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:95
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:114
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:135
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:165
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:187
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:204
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:221
+msgid "Number of output elements per batched AllReduce call (default 1)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:98
+msgid "**handle**"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:106
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:125
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:159
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:181
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:198
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:215
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:232
+msgid "The input buffer"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:108
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:127
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:161
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:183
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:200
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:217
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:234
+msgid "The output buffer"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:112
+msgid "If True, output buffer will be initialized to inf. Defaults to True."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:117
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:151
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:173
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:190
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:207
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:224
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:239
+msgid "Handle to the reduction operation"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:131
+msgid ""
+"If True, output buffer will be cleared before reduction. If False, results "
+"will be accumulated on existing values. Defaults to True."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:137
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:167
+msgid ""
+"On CUDA SM100+, set ``{\"enable_fadd2\": False}`` to disable packed FP32x2 "
+"accumulation for this reduction. It is enabled by default, unless the "
+"``tl.enable_fp32x2_reduction`` pass config is False."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:143
+msgid ""
+"Note: When clear=True, reduce_sum will not compute directly on the output "
+"buffer. This is because"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:144
+msgid ""
+"during warp reduction, the same value would be accumulated multiple times "
+"(number of threads in the warp). Therefore, the implementation with "
+"clear=True follows these steps:"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:146
+msgid "create a temp buffer with same shape and dtype as out"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:147
+msgid "copy out to temp buffer"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:148
+msgid "call reduce_sum with temp buffer and out"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:149
+msgid "Add temp buffer to out"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:247
+msgid ""
+"Must appear exactly once per `T.alloc_reducer` allocation, before any "
+"`T.reducer_update`. The whole epoch (init, updates, finalize) may sit inside "
+"thread-uniform serial loops or conditionals — the epoch then reopens once "
+"per dynamic execution — but init and finalize must share the same enclosing "
+"loop/branch scope. Without `init`, the reduction starts from the combine "
+"identity (sum -> 0, max -> dtype lowest, min -> dtype highest, bitand -> all "
+"ones, bitor/bitxor -> 0)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:255
+msgid ""
+"`init` is a LOGICAL starting value: the result is as if one extra "
+"contribution `init` were combined into every logical output, exactly once. "
+"It is not a physical fill — physical partials always start from the "
+"identity, and the compiler captures `init` at the init site and combines it "
+"once per logical output at finalize time, so physical replication can never "
+"multiply it and later writes to buffers the expression reads cannot change "
+"the epoch's starting value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:263
+msgid "Handle returned by `T.alloc_reducer`."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:265
+msgid ""
+"Optional logical starting value; converted to the reducer's dtype when given "
+"as a Python number."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:270
+msgid "Handle to the reducer_init intrinsic call."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:278
+msgid ""
+"`target` must be written as `acc[indices]` directly in the first argument "
+"position; it is an update-target descriptor, not a read of the reducer's "
+"current value. Each dynamic logical iteration of the enclosing `T.Parallel` "
+"loop contributes exactly once, regardless of how the loop is physically "
+"replicated over threads."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:284
+msgid "`acc[indices]` selecting the logical output."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:286
+msgid "Contribution expression (cast to the reducer dtype if needed)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:288
+msgid "Handle to the reducer_update intrinsic call."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:296
+msgid ""
+"v2 form (``dst`` given): complete the cross-participant communication the "
+"chosen physical plan requires, combine the optional ``T.reducer_init`` "
+"starting value exactly once per logical output, and write the logical result "
+"into the independent destination fragment ``dst``. After this call the "
+"reducer handle is dead; read results from ``dst``."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:302
+msgid ""
+"Legacy v1 form (``dst`` omitted): in-place finalize of a legacy "
+"``alloc_reducer(replication=...)`` fragment reducer. Deprecated."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:305
+msgid "Reducer handle."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:307
+msgid "Destination fragment (v2). Same logical shape and dtype as the reducer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:310
+msgid ""
+"Batched AllReduce width: the collective covers `batch` output elements per "
+"call, sharing one pair of barriers."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:314
+msgid "Handle to the finalize intrinsic call."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:322
+msgid ""
+"This function reduces a value across all threads in a warp using shuffle "
+"operations. Each thread provides a  register `value`, and after the "
+"reduction, all threads will have the sum of all values across the warp."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:326
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:341
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:356
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:371
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:386
+msgid "The input register value to reduce"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:329
+msgid "The reduced sum value (same on all threads in the warp)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:337
+msgid ""
+"This function reduces a value across all threads in a warp using shuffle "
+"operations. Each thread provides a  register `value`, and after the "
+"reduction, all threads will have the max of all values across the warp."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:344
+msgid "The reduced max value (same on all threads in the warp)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:352
+msgid ""
+"This function reduces a value across all threads in a warp using shuffle "
+"operations. Each thread provides a  register `value`, and after the "
+"reduction, all threads will have the min of all values across the warp."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:359
+msgid "The reduced min value (same on all threads in the warp)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:367
+msgid ""
+"This function reduces a value across all threads in a warp using shuffle "
+"operations. Each thread provides a  register `value`, and after the "
+"reduction, all threads will have the bitwise-and of all values across the "
+"warp."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:374
+msgid "The reduced bitwise-and value (same on all threads in the warp)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:382
+msgid ""
+"This function reduces a value across all threads in a warp using shuffle "
+"operations. Each thread provides a  register `value`, and after the "
+"reduction, all threads will have the bitwise-or of all values across the "
+"warp."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/reduce_op/index.rst:389
+msgid "The reduced bitwise-or value (same on all threads in the warp)"
+msgstr ""
