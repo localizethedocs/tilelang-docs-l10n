@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-04-27 15:10:48 +0800",
-      "hash" : "225ead647b1ca403a8042d6cfb9344571821b698",
-      "title" : "[Language][UX] User-friendly error report when incorrectly indexing buffer (#2104)"
+      "date" : "2026-12-07 17:52:25 +0800",
+      "hash" : "58ebb24c905428c8e8516206427e1a35de025d55",
+      "title" : "[CUDA] Fix FMA GEMM indexing for nonzero thread bounds (#5292)"
     }
   },
   "type" : "branch",
