@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-15 08:24+0000\n"
+"POT-Creation-Date: 2026-12-07 21:18+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -37,84 +37,93 @@ msgstr ""
 msgid "Classes"
 msgstr "類別"
 
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:24:<autosummary>:1
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:25:<autosummary>:1
+msgid ":py:obj:`DeviceInfo <tilelang.tools.Analyzer.DeviceInfo>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:35
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:25:<autosummary>:1
+msgid "Minimal hardware descriptor consumed by :class:`Analyzer`."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:25:<autosummary>:1
 msgid ":py:obj:`AnalysisResult <tilelang.tools.Analyzer.AnalysisResult>`\\"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:24:<autosummary>:1
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:25:<autosummary>:1
 msgid "A data class to store the results of the analysis."
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:24:<autosummary>:1
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:25:<autosummary>:1
 msgid ":py:obj:`Analyzer <tilelang.tools.Analyzer.Analyzer>`\\"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:24:<autosummary>:1
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:25:<autosummary>:1
 msgid "A class to analyze the performance of a TVM IR module."
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:26
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:27
 msgid "Module Contents"
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:34
-msgid ""
-"A data class to store the results of the analysis. .. attribute:: total_flops"
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:37
-msgid "Total floating-point operations."
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:41
-msgid "Total bytes transferred to/from global memory."
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:45
-msgid "Estimated execution time (seconds)."
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:49
-msgid "Achieved TFLOPS (trillions of FLOPs per second)."
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:53
-msgid "Achieved memory bandwidth in GB/s."
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:78
-msgid ""
-"A class to analyze the performance of a TVM IR module. It calculates metrics "
-"such as FLOPs, memory bandwidth, and estimated execution time."
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:108
-msgid ""
-"Traverse and transform the IR module to extract performance-related "
-"information. :returns: The Analyzer instance. :rtype: self"
-msgstr ""
-
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:116
-msgid ""
-"Calculate performance metrics based on the analysis. :returns: The "
-"calculated performance metrics. :rtype: AnalysisResult"
 msgstr ""
 
 #: ../../../autoapi/tilelang/tools/Analyzer/index.rst:0
 msgid "Return type"
 msgstr "回傳值型別"
 
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:126
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:55
+msgid ""
+"A data class to store the results of the analysis. .. attribute:: total_flops"
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:58
+msgid "Total floating-point operations."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:62
+msgid "Total bytes transferred to/from global memory."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:66
+msgid "Estimated execution time (seconds)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:70
+msgid "Achieved TFLOPS (trillions of FLOPs per second)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:74
+msgid "Achieved memory bandwidth in GB/s."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:99
+msgid ""
+"A class to analyze the performance of a TVM IR module. It calculates metrics "
+"such as FLOPs, memory bandwidth, and estimated execution time."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:129
+msgid ""
+"Traverse and transform the IR module to extract performance-related "
+"information. :returns: The Analyzer instance. :rtype: self"
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:137
+msgid ""
+"Calculate performance metrics based on the analysis. :returns: The "
+"calculated performance metrics. :rtype: AnalysisResult"
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:147
 msgid ""
 "Perform a full analysis of the given IR module or PrimFunc. :param fn: A TVM "
-"IRModule or PrimFunc to analyze. :param device: The target device "
-"information."
+"IRModule or PrimFunc to analyze. :param device: Optional target device "
+"information (defaults to current device)."
 msgstr ""
 
 #: ../../../autoapi/tilelang/tools/Analyzer/index.rst:0
 msgid "Returns"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:130
+#: ../../../autoapi/tilelang/tools/Analyzer/index.rst:151
 msgid "The calculated performance metrics."
 msgstr ""
