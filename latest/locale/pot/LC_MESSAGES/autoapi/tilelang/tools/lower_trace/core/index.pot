@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -92,7 +93,7 @@ msgid ""
 "<tilelang.tools.lower_trace.core.get_last_session>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:252
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:264
 #: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:50:<autosummary>:1
 msgid "Return the most recent session in the current execution context."
 msgstr ""
@@ -103,7 +104,7 @@ msgid ""
 "<tilelang.tools.lower_trace.core.current_lower_trace_session>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:257
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:269
 #: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:50:<autosummary>:1
 msgid "Return lower trace state for the current compile context, if present."
 msgstr ""
@@ -114,7 +115,7 @@ msgid ""
 "<tilelang.tools.lower_trace.core.create_pass_instrument>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:262
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:274
 #: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:50:<autosummary>:1
 msgid "Create an instrument for the active session (standalone if necessary)."
 msgstr ""
@@ -125,7 +126,7 @@ msgid ""
 "mode\\, trace\\_dir\\, codegen\\_output\\]\\)"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:267
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:279
 #: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:50:<autosummary>:1
 msgid "Enable lower tracing for future compile sessions."
 msgstr ""
@@ -134,7 +135,7 @@ msgstr ""
 msgid ":py:obj:`disable <tilelang.tools.lower_trace.core.disable>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:276
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:288
 #: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:50:<autosummary>:1
 msgid "Stop adding lower trace to future compilations."
 msgstr ""
@@ -143,7 +144,7 @@ msgstr ""
 msgid ":py:obj:`reset <tilelang.tools.lower_trace.core.reset>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:281
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:293
 #: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:50:<autosummary>:1
 msgid "Reset only the compile session active in the current execution context."
 msgstr ""
@@ -173,11 +174,27 @@ msgstr ""
 msgid "Persist snapshots without allowing tracing I/O to fail compilation."
 msgstr ""
 
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:231
+msgid "Create fresh callback state for one TVM PassContext."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:237
+msgid "Return the scope entered around one backend pass pipeline."
+msgstr ""
+
 #: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:246
+msgid "Observe or wrap codegen, delegating to ``next_call`` exactly once."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:252
+msgid "Finalize this tool after its owning compile session exits."
+msgstr ""
+
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:258
 msgid "Clear this session's records; primarily useful to unit tests."
 msgstr ""
 
-#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:269
+#: ../../../autoapi/tilelang/tools/lower_trace/core/index.rst:281
 msgid ""
 "An already-running compilation keeps the immutable configuration snapshot "
 "with which it started.  Calling ``enable`` or ``disable`` therefore never "

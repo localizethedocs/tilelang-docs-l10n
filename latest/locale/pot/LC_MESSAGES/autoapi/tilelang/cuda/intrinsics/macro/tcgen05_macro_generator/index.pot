@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -373,17 +374,46 @@ msgstr ""
 msgid "Build the block-scaled instruction descriptor via FFI."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:367
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:364
+msgid ""
+"Create a layout function for storing MMA results into a fragment buffer. "
+"This layout is used in conjunction with `inverse_mma_store_layout` to map "
+"fragment indices to threads and local indices."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:368
+msgid "The local buffer representing a fragment of a matrix."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:371
+msgid ""
+"A fragment object that describes how threads and indices in `local_buf` are "
+"laid out."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:0
+msgid "Raises"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:375
+msgid "If `local_buf` is not detected to be a fragment buffer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:381
 msgid "Create the TMEM layout of one TCGEN5MMA operand for the layout map."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:369
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:383
 msgid ""
 "Requires ``self.meta`` initialized via ``get_tcgen5_mma_meta()``; the "
 "selected instruction atom decides the fragment."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:372
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:386
 msgid ""
 "``operand=\"A\"`` builds the dense TS ``FrgTypeA`` (CuTe ``tmem_frg_{1,2}"
 "sm<A, A, ...>``): 16-bit A remains expressed in value columns here; two such "
@@ -393,200 +423,200 @@ msgid ""
 "also lives in TMEM."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:383
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:397
 msgid ""
 "Query the FFI for TCGEN5MMA atom metadata (atom_m, atom_n, atom_k, "
 "enable_ws, enable_2cta), and record them in `self.meta`."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:389
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:403
 msgid "Build the 64-bit instruction descriptor for a ``tcgen05.mma`` PTX call."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:397
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:411
 msgid "The selected instruction atom, as named fields."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:399
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:474
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:413
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:488
 msgid "Requires ``self.meta`` to have been set via ``get_tcgen5_mma_meta()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:406
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:420
 msgid "Number of TCGEN05MMA instruction atoms along M (SS variant)."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:413
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:427
 msgid "Number of TCGEN05MMA instruction atoms along N."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:420
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:434
 msgid "Number of K-dimension micro-steps (``chunk // micro_size_k``)."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:425
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:439
 msgid ""
 "Compute B descriptor parameters from the B shared buffer via the CuTe "
 "``make_umma_desc`` port. The returned ``TCGEN05DescriptorParams`` is passed "
 "to ``init_tcgen05_b_desc()`` and ``tcgen05_*_atom()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:429
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:450
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:443
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:464
 msgid "The B operand in shared memory."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:436
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:450
 msgid ""
 "Compute A descriptor parameters from the A shared buffer (SS variant) via "
 "the CuTe ``make_umma_desc`` port."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:439
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:463
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:453
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:477
 msgid "The A operand in shared memory."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:446
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:460
 msgid "Emit TIR to initialize a pre-allocated TCGEN05 B descriptor."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:448
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:461
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:462
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:475
 msgid "A descriptor buffer allocated via ``T.alloc_tcgen05_smem_desc()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:452
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:466
 msgid "Pre-computed parameters from ``compute_tcgen05_b_desc_params()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:459
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:473
 msgid ""
 "Emit TIR to initialize a pre-allocated TCGEN05 A descriptor (SS variant)."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:465
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:479
 msgid "Pre-computed parameters from ``compute_tcgen05_a_desc_params()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:472
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:486
 msgid "Compute the 64-bit instruction descriptor using current meta."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:480
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:494
 msgid "Emit ``tcgen05_mma_arrive(mbar)``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:486
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:500
 msgid ""
 "Emit a single TCGEN05MMA SS instruction for atom ``(inst_m_idx, inst_n_idx, "
 "ki)``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:488
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:502
 msgid ""
 "Must be called after descriptor initialization and before "
 "``tcgen05_atom_arrive()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:490
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:492
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:547
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:549
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:504
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:506
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:561
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:563
 msgid "Initialized A and B descriptors."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:494
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:508
 msgid "M-dimension atom index (0 .. tcgen05_num_inst_m - 1)."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:496
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:510
 msgid "N-dimension atom index (0 .. tcgen05_num_inst_n - 1)."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:498
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:512
 msgid "K-dimension atom index (0 .. tcgen05_num_k_atoms - 1)."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:500
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:514
 msgid "Pre-computed A descriptor parameters."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:502
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:531
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:516
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:545
 msgid "Pre-computed B descriptor parameters."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:504
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:533
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:565
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:518
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:547
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:579
 msgid ""
 "Pre-computed accumulator TMEM parameters from "
 "``compute_tcgen05_c_tmem_params()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:507
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:536
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:521
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:550
 msgid "Instruction descriptor from ``compute_tcgen05_instr_desc()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:509
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:538
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:570
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:523
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:552
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:584
 msgid "Whether to zero the accumulator on the first K atom."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:516
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:530
 msgid ""
 "Emit a single TCGEN05MMA TS instruction for atom ``(inst_m_idx, inst_n_idx, "
 "ki)``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:518
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:532
 msgid "A resides in tensor memory; B in shared memory."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:520
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:534
 msgid "Initialized B descriptor."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:522
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:536
 msgid "M-dimension atom index."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:524
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:538
 msgid "N-dimension atom index."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:526
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:540
 msgid "K-dimension atom index."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:528
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:542
 msgid ""
 "Pre-computed A TMEM parameters from ``compute_tcgen05_a_tmem_params()``."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:545
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:559
 msgid "Emit a single TCGEN05MMA block-scaled SS instruction."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:551
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:553
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:565
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:567
 msgid "Scale factor data pointers in tensor memory."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:555
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:557
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:559
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:569
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:571
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:573
 msgid "Atom indices."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:561
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:563
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:575
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:577
 msgid "Pre-computed descriptor parameters."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:568
+#: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:582
 msgid "Block-scaled instruction descriptor (with SF IDs already encoded)."
 msgstr ""
