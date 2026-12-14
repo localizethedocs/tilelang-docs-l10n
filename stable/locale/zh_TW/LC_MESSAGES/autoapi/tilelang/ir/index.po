@@ -92,7 +92,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ir/index.rst:29
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/ir/index.rst:44:<autosummary>:1
 msgid ":py:obj:`make_span <tilelang.ir.make_span>`\\ \\(file\\, line\\)"
@@ -189,7 +189,7 @@ msgstr "參數"
 
 #: ../../../autoapi/tilelang/ir/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/ir/index.rst:157
 msgid ""

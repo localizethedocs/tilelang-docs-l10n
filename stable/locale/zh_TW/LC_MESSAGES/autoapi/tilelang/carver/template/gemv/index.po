@@ -40,7 +40,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/carver/template/gemv/index.rst:20
 msgid "Bases: :py:obj:`tilelang.carver.template.base.BaseTemplate`"
-msgstr "基底類別：:py:obj:`tilelang.carver.template.base.BaseTemplate`"
+msgstr ""
 
 #: ../../../autoapi/tilelang/carver/template/gemv/index.rst:25
 msgid ""

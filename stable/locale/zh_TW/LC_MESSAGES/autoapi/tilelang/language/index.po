@@ -36,9 +36,3 @@ msgstr ""
 #: ../../../autoapi/tilelang/language/index.rst:18
 msgid "Submodules"
 msgstr "子模組"
-
-#~ msgid "Functions"
-#~ msgstr "函式"
-
-#~ msgid "Parameters"
-#~ msgstr "參數"

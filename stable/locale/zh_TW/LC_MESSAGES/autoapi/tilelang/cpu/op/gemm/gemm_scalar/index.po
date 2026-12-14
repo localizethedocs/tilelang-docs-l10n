@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 05:13+0000\n"
+"POT-Creation-Date: 2026-12-08 13:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,7 +33,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cpu/op/gemm/gemm_scalar/index.rst:16
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cpu/op/gemm/gemm_scalar/index.rst:22:<autosummary>:1
 msgid ":py:obj:`GemmScalar <tilelang.cpu.op.gemm.gemm_scalar.GemmScalar>`\\"
@@ -50,8 +50,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cpu/op/gemm/gemm_scalar/index.rst:32
 msgid "Bases: :py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
-msgstr ""
+msgstr "基底類別：:py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
 
 #: ../../../autoapi/tilelang/cpu/op/gemm/gemm_scalar/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"

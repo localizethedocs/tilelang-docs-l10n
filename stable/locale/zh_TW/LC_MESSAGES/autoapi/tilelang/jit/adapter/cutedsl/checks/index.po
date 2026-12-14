@@ -87,4 +87,4 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/cutedsl/checks/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"

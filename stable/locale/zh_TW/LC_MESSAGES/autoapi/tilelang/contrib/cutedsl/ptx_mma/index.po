@@ -206,4 +206,4 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/cutedsl/ptx_mma/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"

@@ -561,6 +561,3 @@ msgstr ""
 #: ../../../autoapi/tilelang/language/reduce_op/index.rst:389
 msgid "The reduced bitwise-or value (same on all threads in the warp)"
 msgstr ""
-
-#~ msgid "Examples"
-#~ msgstr "範例"

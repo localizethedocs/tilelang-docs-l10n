@@ -266,6 +266,3 @@ msgstr ""
 #: ../../../autoapi/tilelang/language/frame/index.rst:220
 msgid "The bound value if found, None otherwise"
 msgstr ""
-
-#~ msgid "Bases: :py:obj:`tvm.script.ir_builder.tir.frame.TIRFrame`"
-#~ msgstr "基底類別：:py:obj:`tvm.script.ir_builder.tir.frame.TIRFrame`"

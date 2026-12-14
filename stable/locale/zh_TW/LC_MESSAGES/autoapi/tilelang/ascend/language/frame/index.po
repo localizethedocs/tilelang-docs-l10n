@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 05:13+0000\n"
+"POT-Creation-Date: 2026-12-08 13:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:22:<autosummary>:1
 msgid ":py:obj:`CubeFrame <tilelang.ascend.language.frame.CubeFrame>`\\"
@@ -67,7 +67,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:24
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:34:<autosummary>:1
 msgid ":py:obj:`Cube <tilelang.ascend.language.frame.Cube>`\\ \\(\\)"
@@ -134,7 +134,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:58
 msgid "In Mix mode, provides a subblock ID variable via ``as`` binding::"
@@ -149,7 +149,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/ascend/language/frame/index.rst:72
 msgid "Number of AIV cores (1 or 2). Default 2."

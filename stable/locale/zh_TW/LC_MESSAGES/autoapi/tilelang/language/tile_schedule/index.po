@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 05:13+0000\n"
+"POT-Creation-Date: 2026-12-08 13:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -51,7 +51,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/tile_schedule/index.rst:29
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/language/tile_schedule/index.rst:36:<autosummary>:1
 msgid ""
@@ -97,7 +97,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/tile_schedule/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/language/tile_schedule/index.rst:59
 msgid "Current tile row as a scalar ``PrimExpr``."
@@ -218,7 +218,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/tile_schedule/index.rst:157
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../autoapi/tilelang/language/tile_schedule/index.rst:158
 msgid "Plain persistent GEMM (one block per SM)::"

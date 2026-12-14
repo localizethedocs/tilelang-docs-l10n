@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 05:13+0000\n"
+"POT-Creation-Date: 2026-12-08 13:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -152,7 +152,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/layout/mma_sm100_layout/index.rst:49
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/layout/mma_sm100_layout/index.rst:56:<autosummary>:1
 msgid ""
@@ -178,7 +178,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/layout/mma_sm100_layout/index.rst:58
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/layout/mma_sm100_layout/index.rst:69:<autosummary>:1
 msgid ""
@@ -262,11 +262,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/layout/mma_sm100_layout/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/layout/mma_sm100_layout/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/layout/mma_sm100_layout/index.rst:140
 msgid "Each 2SM instruction reads an N/2 shard of B from each CTA."

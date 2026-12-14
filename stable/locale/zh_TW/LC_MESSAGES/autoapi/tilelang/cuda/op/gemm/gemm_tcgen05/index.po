@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 05:13+0000\n"
+"POT-Creation-Date: 2026-12-08 13:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,7 +33,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:16
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:22:<autosummary>:1
 msgid ":py:obj:`GemmTCGEN5 <tilelang.cuda.op.gemm.gemm_tcgen05.GemmTCGEN5>`\\"
@@ -50,7 +50,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:32
 msgid "Bases: :py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
-msgstr ""
+msgstr "基底類別：:py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:37
 msgid ""
@@ -63,7 +63,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:61
 msgid "Infer a standard shared-memory swizzle layout for TCGEN05 operands."
@@ -71,7 +71,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05/index.rst:67
 msgid "Infer swizzled layouts for operands and accumulator."
