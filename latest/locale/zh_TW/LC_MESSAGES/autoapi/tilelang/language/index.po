@@ -49,9 +49,3 @@ msgstr ""
 #: ../../../autoapi/tilelang/language/index.rst:62
 msgid "Package Contents"
 msgstr ""
-
-#~ msgid "Functions"
-#~ msgstr "函式"
-
-#~ msgid "Parameters"
-#~ msgstr "參數"

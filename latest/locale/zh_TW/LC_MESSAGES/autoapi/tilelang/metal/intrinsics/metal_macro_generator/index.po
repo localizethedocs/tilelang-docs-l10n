@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -45,7 +45,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:18
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:24:<autosummary>:1
 msgid ""
@@ -65,7 +65,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:137
 msgid "Return the thread index expression for the current kernel."

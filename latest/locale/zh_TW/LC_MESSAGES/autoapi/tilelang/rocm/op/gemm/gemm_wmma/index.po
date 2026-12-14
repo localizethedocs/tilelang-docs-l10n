@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -36,7 +36,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/rocm/op/gemm/gemm_wmma/index.rst:21
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/rocm/op/gemm/gemm_wmma/index.rst:27:<autosummary>:1
 msgid ":py:obj:`GemmWMMA <tilelang.rocm.op.gemm.gemm_wmma.GemmWMMA>`\\"
@@ -53,11 +53,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/rocm/op/gemm/gemm_wmma/index.rst:37
 msgid "Bases: :py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
-msgstr ""
+msgstr "基底類別：:py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
 
 #: ../../../autoapi/tilelang/rocm/op/gemm/gemm_wmma/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/rocm/op/gemm/gemm_wmma/index.rst:51
 msgid "Return True if both A and B are in shared memory (SS variant)."
@@ -65,7 +65,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/rocm/op/gemm/gemm_wmma/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/rocm/op/gemm/gemm_wmma/index.rst:57
 msgid ""

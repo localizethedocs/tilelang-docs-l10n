@@ -677,9 +677,3 @@ msgid ""
 "**rocProf**, or vendor-specific profilers may be required. Those aspects "
 "will be covered in future documents."
 msgstr ""
-
-#~ msgid "Parameters"
-#~ msgstr "參數"
-
-#~ msgid "Example"
-#~ msgstr "範例"

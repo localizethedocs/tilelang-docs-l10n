@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:18+0000\n"
+"POT-Creation-Date: 2026-12-08 13:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -32,7 +32,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:16
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:22:<autosummary>:1
 msgid ":py:obj:`GemmMMA <tilelang.cuda.op.gemm.gemm_mma.GemmMMA>`\\"
@@ -49,7 +49,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:32
 msgid "Bases: :py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
-msgstr ""
+msgstr "基底類別：:py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:37
 msgid ""
@@ -60,7 +60,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:53
 msgid "Return True if both A and B are in shared memory (SS variant)."
@@ -68,7 +68,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma/index.rst:59
 msgid ""

@@ -44,6 +44,3 @@ msgstr ""
 #: ../../../autoapi/tilelang/tileop/gemm_sp/index.rst:0
 msgid "Parameters"
 msgstr "參數"
-
-#~ msgid "Functions"
-#~ msgstr "函式"

@@ -437,7 +437,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/cutedsl/gemm_tcgen05/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/contrib/cutedsl/gemm_tcgen05/index.rst:131
 msgid ""

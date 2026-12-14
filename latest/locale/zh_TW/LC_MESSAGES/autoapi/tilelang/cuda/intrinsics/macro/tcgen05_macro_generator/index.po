@@ -33,7 +33,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:16
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:24:<autosummary>:1
 msgid ""
@@ -72,7 +72,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:26
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:32:<autosummary>:1
 msgid ""
@@ -159,11 +159,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/tcgen05_macro_generator/index.rst:126
 msgid ""
