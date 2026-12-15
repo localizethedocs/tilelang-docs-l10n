@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 16:46:28 +0800",
-      "hash" : "577fa8bea40300a43cd24ee2c9ed8a01c273a961",
-      "title" : "[Ascend][BugFix] Link aibin with ld.lld to resolve global symbols (#4640)"
+      "date" : "2026-12-14 18:17:19 +0800",
+      "hash" : "d6ae2bc217252c37306c03f58eab57b877e21807",
+      "title" : "[Python] Drop Python 3.10 support (#5343)"
     }
   },
   "type" : "branch",
