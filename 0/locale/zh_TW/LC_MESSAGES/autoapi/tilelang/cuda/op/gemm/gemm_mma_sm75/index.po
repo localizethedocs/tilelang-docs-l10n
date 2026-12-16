@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma_sm75/index.rst:8
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_mma_sm75/index.rst:14:<autosummary>:1
 msgid ""

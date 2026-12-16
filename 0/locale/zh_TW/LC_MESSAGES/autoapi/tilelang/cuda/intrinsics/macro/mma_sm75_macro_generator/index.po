@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_sm75_macro_generator/index.rst:8
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_sm75_macro_generator/index.rst:14:<autosummary>:1
 msgid ""

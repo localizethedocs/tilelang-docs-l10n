@@ -36,7 +36,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:19
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:32:<autosummary>:1
 msgid ":py:obj:`WSSyncKind <tilelang.language.warp_specialize.WSSyncKind>`\\"
@@ -131,11 +131,11 @@ msgstr ""
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:172
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:194
 msgid "Bases: :py:obj:`tvm.ir.Node`"
-msgstr ""
+msgstr "基底類別：:py:obj:`tvm.ir.Node`"
 
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:71
 msgid "Role name; keys the per-role bodies of every scope."
@@ -205,7 +205,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/language/warp_specialize/index.rst:150
 msgid "Signal the full barrier; ends the producer's span."

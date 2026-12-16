@@ -28,7 +28,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/autotuner/report/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/autotuner/report/index.rst:19:<autosummary>:1
 msgid ":py:obj:`TrialReporter <tilelang.autotuner.report.TrialReporter>`\\"
@@ -54,4 +54,4 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/autotuner/report/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"

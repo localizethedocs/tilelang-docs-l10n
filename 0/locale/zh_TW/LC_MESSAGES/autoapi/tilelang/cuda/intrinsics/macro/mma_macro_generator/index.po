@@ -32,7 +32,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:16
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:24:<autosummary>:1
 msgid ""
@@ -68,15 +68,15 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:32
 msgid "Bases: :py:obj:`enum.IntEnum`"
-msgstr ""
+msgstr "基底類別：:py:obj:`enum.IntEnum`"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:177
 msgid ""
@@ -164,7 +164,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:268
 msgid "Bases: :py:obj:`TensorCoreIntrinEmitter`"
-msgstr ""
+msgstr "基底類別：:py:obj:`TensorCoreIntrinEmitter`"
 
 #: ../../../autoapi/tilelang/cuda/intrinsics/macro/mma_macro_generator/index.rst:271
 msgid ""

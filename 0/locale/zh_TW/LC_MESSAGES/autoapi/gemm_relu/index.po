@@ -45,7 +45,7 @@ msgstr ""
 
 #: ../../../autoapi/gemm_relu/index.rst:23
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/gemm_relu/index.rst:29:<autosummary>:1
 msgid ""

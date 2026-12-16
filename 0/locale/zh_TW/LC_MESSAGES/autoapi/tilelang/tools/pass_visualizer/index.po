@@ -37,4 +37,4 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tools/pass_visualizer/index.rst:18
 msgid "Submodules"
-msgstr ""
+msgstr "子模組"

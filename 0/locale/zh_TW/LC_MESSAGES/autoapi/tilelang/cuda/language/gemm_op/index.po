@@ -35,7 +35,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/language/gemm_op/index.rst:18
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/cuda/language/gemm_op/index.rst:31:<autosummary>:1
 msgid ""
@@ -152,7 +152,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/language/gemm_op/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/language/gemm_op/index.rst:49
 msgid "Input buffer A."
@@ -207,7 +207,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/language/gemm_op/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cuda/language/gemm_op/index.rst:77
 msgid ""

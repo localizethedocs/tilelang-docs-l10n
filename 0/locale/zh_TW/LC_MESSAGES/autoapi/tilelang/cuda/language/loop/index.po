@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/language/loop/index.rst:13
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/cuda/language/loop/index.rst:21:<autosummary>:1
 msgid ""
@@ -76,7 +76,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/language/loop/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/language/loop/index.rst:34
 msgid "Extents of the parallel loop nest."
@@ -103,7 +103,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/language/loop/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cuda/language/loop/index.rst:51
 msgid ""

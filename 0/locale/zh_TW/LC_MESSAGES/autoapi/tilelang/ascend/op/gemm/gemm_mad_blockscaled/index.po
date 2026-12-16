@@ -37,7 +37,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/op/gemm/gemm_mad_blockscaled/index.rst:21
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/ascend/op/gemm/gemm_mad_blockscaled/index.rst:27:<autosummary>:1
 msgid ""
@@ -70,8 +70,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/op/gemm/gemm_mad_blockscaled/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/ascend/op/gemm/gemm_mad_blockscaled/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"

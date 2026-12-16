@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/pto/wrapper/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/jit/adapter/pto/wrapper/index.rst:20:<autosummary>:1
 msgid ""
@@ -63,7 +63,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/jit/adapter/pto/wrapper/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/jit/adapter/pto/wrapper/index.rst:51
 msgid "Bases: :py:obj:`tilelang.jit.adapter.wrapper.TLWrapper`"

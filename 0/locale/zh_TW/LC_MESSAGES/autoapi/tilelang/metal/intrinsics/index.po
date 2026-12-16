@@ -27,4 +27,4 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/metal/intrinsics/index.rst:13
 msgid "Submodules"
-msgstr ""
+msgstr "子模組"

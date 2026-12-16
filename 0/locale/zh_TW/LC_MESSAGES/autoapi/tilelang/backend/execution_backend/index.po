@@ -55,7 +55,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/backend/execution_backend/index.rst:24
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/backend/execution_backend/index.rst:30:<autosummary>:1
 msgid ""
@@ -69,8 +69,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/backend/execution_backend/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/backend/execution_backend/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"

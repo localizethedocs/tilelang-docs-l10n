@@ -35,7 +35,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/meta/index.rst:18
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/language/meta/index.rst:25:<autosummary>:1
 msgid ":py:obj:`inline <tilelang.language.meta.inline>`\\ \\(func\\)"
@@ -89,11 +89,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/meta/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/language/meta/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/language/meta/index.rst:51
 msgid ""

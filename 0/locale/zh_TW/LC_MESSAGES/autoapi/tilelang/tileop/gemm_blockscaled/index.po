@@ -27,11 +27,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/index.rst:13
 msgid "Submodules"
-msgstr ""
+msgstr "子模組"
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/index.rst:22
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/index.rst:28:<autosummary>:1
 msgid ""
@@ -67,4 +67,4 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"

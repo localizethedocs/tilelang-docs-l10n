@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/ptodsl/gemm/index.rst:8
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/contrib/ptodsl/gemm/index.rst:15:<autosummary>:1
 msgid ""
@@ -68,7 +68,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/ptodsl/gemm/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/contrib/ptodsl/gemm/index.rst:70
 msgid "Emit GEMM for one L1 A/B tile into ``acc``."

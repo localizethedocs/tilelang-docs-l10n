@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/layout/partial_fragment/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/layout/partial_fragment/index.rst:19:<autosummary>:1
 msgid ""
@@ -42,7 +42,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/layout/partial_fragment/index.rst:21
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/layout/partial_fragment/index.rst:27:<autosummary>:1
 msgid ""
@@ -79,11 +79,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/layout/partial_fragment/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/layout/partial_fragment/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/layout/partial_fragment/index.rst:56
 msgid "The same algebraic map read as a plain Fragment (post-finalize)."

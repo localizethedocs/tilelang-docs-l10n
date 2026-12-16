@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cache/ascend_binary_cache/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cache/ascend_binary_cache/index.rst:20:<autosummary>:1
 msgid ""
@@ -61,11 +61,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cache/ascend_binary_cache/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cache/ascend_binary_cache/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/cache/ascend_binary_cache/index.rst:59
 msgid "Bases: :py:obj:`AscendBinaryCache`"

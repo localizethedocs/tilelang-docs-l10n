@@ -45,7 +45,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:18
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:24:<autosummary>:1
 msgid ""
@@ -65,7 +65,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/metal/intrinsics/metal_macro_generator/index.rst:137
 msgid "Return the thread index expression for the current kernel."

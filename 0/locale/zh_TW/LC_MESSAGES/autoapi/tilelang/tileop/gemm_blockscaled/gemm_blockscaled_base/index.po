@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/gemm_blockscaled_base/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/gemm_blockscaled_base/index.rst:19:<autosummary>:1
 msgid ""
@@ -55,7 +55,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/gemm_blockscaled_base/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/tileop/gemm_blockscaled/gemm_blockscaled_base/index.rst:67
 msgid ""

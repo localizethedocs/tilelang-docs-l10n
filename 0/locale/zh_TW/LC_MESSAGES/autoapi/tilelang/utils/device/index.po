@@ -99,11 +99,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:69
 msgid ""

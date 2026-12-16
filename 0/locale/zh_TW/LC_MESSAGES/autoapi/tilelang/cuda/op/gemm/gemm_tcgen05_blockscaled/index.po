@@ -37,7 +37,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:21
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:27:<autosummary>:1
 msgid ""
@@ -73,7 +73,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:60
 msgid "Lower to TIR containing block-scaled TCGEN5MMA calls."

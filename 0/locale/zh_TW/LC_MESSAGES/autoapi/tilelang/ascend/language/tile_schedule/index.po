@@ -56,7 +56,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/tile_schedule/index.rst:30
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/ascend/language/tile_schedule/index.rst:40:<autosummary>:1
 msgid ""
@@ -152,7 +152,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/tile_schedule/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/ascend/language/tile_schedule/index.rst:69
 #: ../../../autoapi/tilelang/ascend/language/tile_schedule/index.rst:71

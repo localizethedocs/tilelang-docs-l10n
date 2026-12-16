@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/layout/swizzle_mode/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/layout/swizzle_mode/index.rst:19:<autosummary>:1
 msgid ":py:obj:`SwizzleMode <tilelang.layout.swizzle_mode.SwizzleMode>`\\"
@@ -43,7 +43,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/layout/swizzle_mode/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/layout/swizzle_mode/index.rst:58
 msgid ""
@@ -70,4 +70,4 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/layout/swizzle_mode/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"

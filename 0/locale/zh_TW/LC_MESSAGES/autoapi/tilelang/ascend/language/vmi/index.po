@@ -119,7 +119,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/vmi/index.rst:42
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/ascend/language/vmi/index.rst:48:<autosummary>:1
 msgid ":py:obj:`VmiPair <tilelang.ascend.language.vmi.VmiPair>`\\"
@@ -132,7 +132,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/vmi/index.rst:50
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/ascend/language/vmi/index.rst:90:<autosummary>:1
 msgid ""
@@ -438,11 +438,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/language/vmi/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/ascend/language/vmi/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/ascend/language/vmi/index.rst:165
 msgid ""

@@ -305,7 +305,7 @@ msgstr ""
 
 #: ../../../tools/layout_visualization.md:146
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../tools/layout_visualization.md:148
 msgid ""

@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/kernel_cache/index.rst:13
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/ascend/kernel_cache/index.rst:21:<autosummary>:1
 msgid ""

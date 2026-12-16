@@ -39,7 +39,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:17
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:24:<autosummary>:1
 msgid ""
@@ -64,7 +64,7 @@ msgstr ""
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:38
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:62
 msgid "Bases: :py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
-msgstr ""
+msgstr "基底類別：:py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
 
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:43
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:67
@@ -81,8 +81,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"

@@ -107,7 +107,7 @@ msgstr ""
 
 #: ../../../programming_guides/cluster_tma.md:58
 msgid "Example"
-msgstr ""
+msgstr "範例"
 
 #: ../../../programming_guides/cluster_tma.md:60
 msgid ""

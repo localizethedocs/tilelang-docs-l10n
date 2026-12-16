@@ -27,11 +27,11 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/transform/index.rst:13
 msgid "Submodules"
-msgstr ""
+msgstr "子模組"
 
 #: ../../../autoapi/tilelang/ascend/transform/index.rst:22
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/ascend/transform/index.rst:64:<autosummary>:1
 msgid ":py:obj:`InsertNd2Nz <tilelang.ascend.transform.InsertNd2Nz>`\\ \\(\\)"
@@ -560,7 +560,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/transform/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/ascend/transform/index.rst:299
 msgid ""
@@ -610,7 +610,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/ascend/transform/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
 
 #: ../../../autoapi/tilelang/ascend/transform/index.rst:344
 msgid ""

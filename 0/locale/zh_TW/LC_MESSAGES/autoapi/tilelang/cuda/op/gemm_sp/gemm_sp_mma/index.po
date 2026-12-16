@@ -33,7 +33,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm_sp/gemm_sp_mma/index.rst:16
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm_sp/gemm_sp_mma/index.rst:22:<autosummary>:1
 msgid ":py:obj:`GemmSPMMA <tilelang.cuda.op.gemm_sp.gemm_sp_mma.GemmSPMMA>`\\"
@@ -49,8 +49,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/cuda/op/gemm_sp/gemm_sp_mma/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/cuda/op/gemm_sp/gemm_sp_mma/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"

@@ -37,7 +37,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/cutedsl/gemm_v2_sp/index.rst:20
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/contrib/cutedsl/gemm_v2_sp/index.rst:27:<autosummary>:1
 msgid ""
@@ -68,7 +68,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/cutedsl/gemm_v2_sp/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/contrib/cutedsl/gemm_v2_sp/index.rst:40
 msgid "Sparse register A is always K-major, so it takes no trans-a operand."

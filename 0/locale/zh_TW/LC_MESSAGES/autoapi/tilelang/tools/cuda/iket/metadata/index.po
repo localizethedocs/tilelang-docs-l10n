@@ -42,7 +42,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tools/cuda/iket/metadata/index.rst:22
 msgid "Classes"
-msgstr ""
+msgstr "類別"
 
 #: ../../../autoapi/tilelang/tools/cuda/iket/metadata/index.rst:28:<autosummary>:1
 msgid ":py:obj:`Event <tilelang.tools.cuda.iket.metadata.Event>`\\"
@@ -55,7 +55,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tools/cuda/iket/metadata/index.rst:30
 msgid "Functions"
-msgstr ""
+msgstr "函式"
 
 #: ../../../autoapi/tilelang/tools/cuda/iket/metadata/index.rst:37:<autosummary>:1
 msgid ""
@@ -85,8 +85,8 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/tools/cuda/iket/metadata/index.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../autoapi/tilelang/tools/cuda/iket/metadata/index.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
