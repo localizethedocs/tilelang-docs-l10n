@@ -1,0 +1,190 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025-2025, Tile Lang Contributors
+# This file is distributed under the same license as the TileLang <br> package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TileLang <br> 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 05:14+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../deeplearning_operators/matmul_sparse.md:1
+msgid "Sparse Matrix-Matrix Multiplication with Tile Library"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:3
+msgid ""
+"<div style=\"text-align: left;\">\n"
+"    <em>Author:</em> <a href=\"https://github.com/botbw\">botbw</a>\n"
+"</div>\n"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:8
+msgid "This document is still **experimental** and may be incomplete."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:10
+msgid "This feature is still **experimental** and need further optimization."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:12
+msgid "Suggestions and improvements are highly encouraged—please submit a PR!"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:16
+msgid ""
+"It's suggested to go through `docs/deeplearning_operators/matmul.md` first."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:18
+msgid "Example code can be found at `examples/gemm_sp`."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:21
+msgid "Structured sparsity in the NVIDIA Ampere architecture"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:23
+msgid ""
+"Since the Ampere architecture (sm80 and above), sparsity support has been "
+"integrated into Tensor Cores. This allows a 2:4 (or 1:2 for 32-bit data "
+"types) semi-structured matrix to be compressed into its non-zero values "
+"along with associated metadata, which can then be fed into the Tensor Core. "
+"This enables up to **2x throughput** compared to the equivalent dense "
+"computation."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:26
+msgid ""
+"This tutorial primarily focuses on CUDA, as this feature is not yet "
+"supported on ROCm. However, AMD provides a similar capability in the matrix "
+"cores of GPUs such as the MI300X."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:32
+msgid "Figure: Sparse MMA storage example (from PTX doc)"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:35
+msgid "Compress a dense tensor"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:37
+msgid ""
+"To utilize sparse Tensor Cores, a dense tensor must first be **compressed** "
+"into its non-zero values along with the corresponding metadata."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:39
+msgid ""
+"Both `PyTorch` and `vLLM` use `CUTLASS` as their computation backend (see "
+"references [here](https://github.com/pytorch/pytorch/blob/"
+"a8d6afb511a69687bbb2b7e88a3cf67917e1697e/aten/src/ATen/native/sparse/cuda/"
+"SparseSemiStructuredOps.cu#L47) and [here](https://github.com/vllm-project/"
+"vllm/blob/a5dd03c1ebc5e4f56f3c9d3dc0436e9c582c978f/csrc/sparse/cutlass/"
+"sparse_scaled_mm_c3x.cuh#L116)), leveraging `CUTLASS`’s built-in compressor "
+"(or reimplementing it in `PyTorch`)."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:41
+msgid ""
+"A compressor is provided with the sparse GEMM example in `examples/gemm_sp/"
+"sparse_utils.py`. Pass in a dense 2:4-sparse tensor and optionally a "
+"metadata dtype to get back the compressed values and metadata:"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:43
+msgid ""
+"from examples.gemm_sp.sparse_utils import compress\n"
+"\n"
+"A_sparse, E = compress(A)  # default: int16 metadata for fp16/bf16\n"
+"A_sparse, E = compress(A.t().contiguous())  # compress the transposed "
+"layout\n"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:50
+msgid ""
+"Here, `A_sparse` contains all the non-zero elements of `A`, while `E` stores "
+"the corresponding metadata (indexing information) required to reconstruct "
+"the original sparse pattern. The metadata uses a natural row-major layout "
+"that `T.gemm_sp` consumes directly — no additional layout annotation is "
+"needed."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:52
+msgid "`T.gemm_sp`"
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:54
+msgid ""
+"A 2:4 sparse GEMM kernel is similar to its dense counterpart, except that it "
+"also requires loading the metadata into shared memory and passing it to "
+"`T.gemm_sp`."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:56
+msgid ""
+"The default metadata dtype for fp16/bf16 is `int16` with an E-factor of 16 "
+"(one `int16` value covers 16 K-elements). For int8/float8 the default is "
+"`int32` with E-factor 32."
+msgstr ""
+
+#: ../../../deeplearning_operators/matmul_sparse.md:58
+msgid ""
+"import tilelang.language as T\n"
+"from examples.gemm_sp.sparse_utils import get_e_factor\n"
+"\n"
+"\n"
+"def matmul_sp(\n"
+"    M,\n"
+"    N,\n"
+"    K,\n"
+"    block_M,\n"
+"    block_N,\n"
+"    block_K,\n"
+"    in_dtype,\n"
+"    accum_dtype,\n"
+"    e_dtype,\n"
+"    num_stages,\n"
+"    threads,\n"
+"    policy=T.GemmWarpPolicy.Square,\n"
+"):\n"
+"    e_factor = get_e_factor(in_dtype, e_dtype)\n"
+"\n"
+"    @T.prim_func\n"
+"    def main(\n"
+"        A_sparse: T.Tensor((M, K // 2), in_dtype),\n"
+"        E: T.Tensor((M, K // e_factor), e_dtype),\n"
+"        B: T.Tensor((K, N), in_dtype),\n"
+"        C: T.Tensor((M, N), accum_dtype),\n"
+"    ):\n"
+"        with T.Kernel(T.ceildiv(N, block_N), T.ceildiv(M, block_M), "
+"threads=threads) as (bx, by):\n"
+"            A_shared = T.alloc_shared((block_M, block_K // 2), in_dtype)\n"
+"            B_shared = T.alloc_shared((block_K, block_N), in_dtype)\n"
+"            E_shared = T.alloc_shared((block_M, block_K // e_factor), "
+"e_dtype)\n"
+"            C_local = T.alloc_fragment((block_M, block_N), accum_dtype)\n"
+"            C_shared = T.alloc_shared((block_M, block_N), accum_dtype)\n"
+"            T.clear(C_local)\n"
+"            for k in T.Pipelined(T.ceildiv(K, block_K), "
+"num_stages=num_stages):\n"
+"                T.copy(A_sparse[by * block_M, k * block_K // 2], A_shared)\n"
+"                T.copy(E[by * block_M, k * block_K // e_factor], E_shared)\n"
+"                T.copy(B[k * block_K, bx * block_N], B_shared)\n"
+"                T.gemm_sp(A_shared, E_shared, B_shared, C_local, "
+"transpose_A=False, transpose_E=False, transpose_B=False, policy=policy)\n"
+"            T.copy(C_local, C_shared)\n"
+"            T.copy(C_shared, C[by * block_M, bx * block_N])\n"
+"\n"
+"    return main\n"
+msgstr ""
