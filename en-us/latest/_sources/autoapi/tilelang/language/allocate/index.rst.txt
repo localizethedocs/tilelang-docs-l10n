@@ -1,0 +1,284 @@
+tilelang.language.allocate
+==========================
+
+.. py:module:: tilelang.language.allocate
+
+.. autoapi-nested-parse::
+
+   Memory allocation utilities for Tile-AI programs.
+
+   This module provides a set of functions for allocating different types of memory buffers
+   in Tile-AI programs. It wraps TVM's buffer allocation functionality with convenient
+   interfaces for different memory scopes.
+
+   Available allocation functions:
+       - alloc_shared: Allocates shared memory buffers for inter-thread communication
+       - alloc_local: Allocates local memory buffers for thread-private storage
+       - alloc_fragment: Allocates fragment memory buffers for specialized operations
+       - alloc_var: Allocates single-element variable buffers
+       - alloc_global: Allocates global memory buffers as workspace
+
+   Each function takes shape and dtype parameters and returns a TVM buffer object
+   with the appropriate memory scope.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.language.allocate.ReducerOp
+   tilelang.language.allocate.DescKind
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.language.allocate.alloc_shared
+   tilelang.language.allocate.alloc_local
+   tilelang.language.allocate.alloc_fragment
+   tilelang.language.allocate.alloc_var
+   tilelang.language.allocate.alloc_global
+   tilelang.language.allocate.alloc_barrier
+   tilelang.language.allocate.alloc_cluster_barrier
+   tilelang.language.allocate.alloc_tmem
+   tilelang.language.allocate.alloc_reducer
+   tilelang.language.allocate.alloc_descriptor
+   tilelang.language.allocate.alloc_wgmma_desc
+   tilelang.language.allocate.alloc_tcgen05_smem_desc
+   tilelang.language.allocate.alloc_tcgen05_instruction_desc
+   tilelang.language.allocate.alloc_tcgen05_instr_desc
+   tilelang.language.allocate.empty
+
+
+Module Contents
+---------------
+
+.. py:function:: alloc_shared(shape, dtype, scope='shared.dyn')
+
+   Allocate a shared memory buffer for inter-thread communication.
+
+   :param shape: The shape of the buffer to allocate
+   :type shape: tuple
+   :param dtype: The data type of the buffer (e.g., 'float32', 'int32')
+   :type dtype: str
+   :param scope: The memory scope. Defaults to "shared.dyn"
+   :type scope: str, optional
+
+   :returns: A TVM buffer object allocated in shared memory
+   :rtype: T.Buffer
+
+
+.. py:function:: alloc_local(shape, dtype, scope='local')
+
+   Allocate a local memory buffer for thread-private storage.
+
+   :param shape: The shape of the buffer to allocate
+   :type shape: tuple
+   :param dtype: The data type of the buffer (e.g., 'float32', 'int32')
+   :type dtype: str
+   :param scope: The memory scope. Defaults to "local"
+   :type scope: str, optional
+
+   :returns: A TVM buffer object allocated in local memory
+   :rtype: T.Buffer
+
+
+.. py:function:: alloc_fragment(shape, dtype, scope='local.fragment')
+
+   Allocate a fragment memory buffer for specialized operations.
+
+   :param shape: The shape of the buffer to allocate
+   :type shape: tuple
+   :param dtype: The data type of the buffer (e.g., 'float32', 'int32')
+   :type dtype: str
+   :param scope: The memory scope. Defaults to "local.fragment"
+   :type scope: str, optional
+
+   :returns: A TVM buffer object allocated in fragment memory
+   :rtype: T.Buffer
+
+
+.. py:function:: alloc_var(dtype, init = None)
+
+   Allocate a single-element variable buffer in ``local.var`` scope.
+
+   :param dtype: The data type of the buffer (e.g., ``'float32'``, ``'int32'``).
+   :type dtype: DType
+   :param init: Optional initializer value.
+                When provided, the generated code initializes the variable with
+                this value instead of defaulting to zero.
+   :type init: PrimExpr | int | float, optional
+
+   .. rubric:: Examples
+
+   a = T.alloc_var("int32")          # uninitialized scalar var
+   a = T.alloc_var("int32", 1)       # scalar var initialized to 1
+   a = T.alloc_var("int32", init=1)  # scalar var initialized to 1
+
+   :returns: A TVM buffer object allocated as a single-element ``local.var``.
+   :rtype: T.Buffer
+
+
+.. py:function:: alloc_global(shape, dtype, scope='global')
+
+   Allocate a global memory buffer as a global workspace.
+
+   NOTE(chaofan): Memory allocated in this way doesn't go through torch allocator. Instead,
+   it's allocated directly by the corresponding backend APIs, like cudaMalloc. We
+   recommend allocating workspace in Torch side and pass it to the kernel via arguments,
+   which is managed under the hood by the framework. This API is mainly for testing
+   purposes and some specific purposes. The CuTeDSL backend allocates it per call through
+   the Torch caching allocator instead.
+
+   :param shape: The shape of the buffer to allocate
+   :type shape: tuple
+   :param dtype: The data type of the buffer (e.g., 'float32', 'int32')
+   :type dtype: str
+   :param scope: The memory scope. Defaults to "global"
+   :type scope: str, optional
+
+   :returns: A TVM buffer object allocated in global memory
+   :rtype: T.Buffer
+
+
+.. py:function:: alloc_barrier(arrive_count)
+
+   Allocate a barrier buffer.
+
+   :param arrive_count: The number of threads that need to arrive at each barrier.
+                        Every count must be at least 1: an mbarrier arrive count of 0 has no defined meaning,
+                        and a negative count would be reinterpreted as a garbage unsigned value at init.
+   :type arrive_count: int | list[int]
+
+   :returns: A TVM buffer object allocated as a barrier
+   :rtype: T.Buffer
+
+   .. rubric:: Examples
+
+   >>> mbar = alloc_barrier(128)  # allocate a barrier with arrive count 128
+   >>> mbars = alloc_barrier([128] * n)  # allocate n barriers with the same arrive count 128
+
+
+.. py:function:: alloc_cluster_barrier(arrive_count)
+
+   Allocate a cluster barrier buffer.
+
+   :param arrive_count: The number of threads that need to arrive at each barrier.
+                        Every count must be at least 1, as for `alloc_barrier`.
+   :type arrive_count: int | list[int]
+
+   :returns: A TVM buffer object allocated as a cluster barrier
+   :rtype: T.Buffer
+
+
+.. py:function:: alloc_tmem(shape, dtype)
+
+   Allocate a Tensor Memory (TMEM) buffer for use with 5th generation Tensor Core operations (e.g., TCGEN5.MMA).
+
+   TMEM is a dedicated on-chip memory introduced in Blackwell GPUs, designed to reduce register pressure and enable asynchronous, single-threaded MMA operations. It is organized as a 2D array of 512 columns by 128 rows (lanes), with each cell being 32 bits. Allocation is performed in units of columns, and every lane of a column is allocated together.
+
+   Key properties and requirements:
+       - The number of columns allocated must be a power of 2 and at least 32.
+       - TMEM allocations are dynamic. TileLang deallocates them automatically at
+         the end of the allocation block unless you call ``T.deallocate_tmem`` to
+         take manual control of the lifetime.
+       - Both allocation and deallocation must be performed by the same warp.
+       - The base address of the TMEM allocation is stored in shared memory and used as the offset for TCGEN5.MMA accumulator tensors.
+       - Only TCGEN5.MMA and specific TMEM load/store instructions can access TMEM; all pre-processing must occur before data is loaded into TMEM, and all post-processing after data is retrieved.
+       - The number of columns allocated should not increase between any two allocations in the execution order within the CTA.
+
+   :param shape: Logical buffer shape.  The last two modes are the
+                 matrix modes; any leading modes are batch dimensions that repeat
+                 the buffer along TMEM columns.
+   :type shape: ShapeType
+   :param dtype: Element data type.
+   :type dtype: DType
+
+   :returns: A TVM buffer object allocated in TMEM scope, suitable for use as an accumulator or operand in TCGEN5.MMA operations.
+   :rtype: T.Buffer
+
+   .. note::
+
+      - TMEM is only available on supported architectures (e.g., Blackwell and later).
+      - The buffer returned should be used according to TMEM access restrictions.
+        Use ``T.deallocate_tmem`` only when you need an earlier, explicit release.
+
+
+.. py:data:: ReducerOp
+
+.. py:function:: alloc_reducer(shape, dtype, op = 'sum', replication=None)
+
+   Allocate a reducer: a first-class deferred reduction epoch handle.
+
+   The reducer lives in the virtual ``local.reducer`` scope and may only be
+   accessed through the epoch operations::
+
+       acc = T.alloc_reducer(shape, dtype, op="sum")
+       T.reducer_init(acc)          # or T.reducer_init(acc, init_value)
+       for ...:
+           T.reducer_update(acc[indices], contribution)
+       dst = T.alloc_fragment(shape, dtype)
+       T.finalize_reducer(acc, dst)
+
+   Ordinary reads/writes, ``T.clear``/``T.fill``, aliasing, and in-place
+   finalize are rejected at compile time. Physical storage and the
+   cross-thread communication plan are chosen by the compiler; the physical
+   layout can never change how many times a logical contribution is combined.
+
+   :param shape: Logical shape of the reduction result.
+   :type shape: tuple
+   :param dtype: Accumulator data type (e.g., 'float32', 'int32'). Sub-byte
+                 numeric dtypes (such as FP4/int4) are unsupported; use float16/float32
+                 or an integer dtype of at least 8 bits. Boolean reductions are allowed.
+   :type dtype: str
+   :param op: Combine op: "sum", "max", "min", "bitand", "bitor" or
+              "bitxor" (the bitwise ops require an integer dtype).
+   :type op: str
+   :param replication: Deprecated legacy (v1) knob. Passing "all"
+                       or "none" selects the legacy fragment-based reducer for backward
+                       compatibility; it will be removed together with the v1 lowering.
+   :type replication: str | None
+
+   :returns: The reducer handle.
+   :rtype: T.Buffer
+
+
+.. py:data:: DescKind
+
+.. py:function:: alloc_descriptor(kind = 'wgmma', dtype = _dtypes.uint64)
+
+   Allocate a descriptor buffer for WGMMA and TCGEN5.MMA.
+
+   :param kind: The descriptor kind, one of "wgmma", "tcgen05" ("utcmma" as alias).
+
+   :returns: A TVM buffer object allocated as a descriptor
+   :rtype: T.Buffer
+
+
+.. py:function:: alloc_wgmma_desc(dtype = _dtypes.uint64)
+
+.. py:function:: alloc_tcgen05_smem_desc(dtype = _dtypes.uint64)
+
+.. py:function:: alloc_tcgen05_instruction_desc(dtype = _dtypes.uint32)
+
+.. py:function:: alloc_tcgen05_instr_desc(dtype = _dtypes.uint32)
+
+.. py:function:: empty(shape, dtype = _dtypes.float32)
+
+   Declare the output tensor used in eager-style JIT.
+
+   Tensors allocated in this way should be returned as the output of the function.
+
+   :param shape: The shape of the tensor to allocate
+   :type shape: tuple
+   :param dtype: The data type of the tensor (e.g., 'float32', 'int32')
+   :type dtype: str
+
+   :returns: The declared OutTensor object.
+   :rtype: Tensor
+
+

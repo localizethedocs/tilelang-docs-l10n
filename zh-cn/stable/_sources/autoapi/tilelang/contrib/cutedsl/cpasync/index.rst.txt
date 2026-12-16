@@ -1,0 +1,194 @@
+tilelang.contrib.cutedsl.cpasync
+================================
+
+.. py:module:: tilelang.contrib.cutedsl.cpasync
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.contrib.cutedsl.cpasync.cp_async_commit
+   tilelang.contrib.cutedsl.cpasync.cp_async_wait
+   tilelang.contrib.cutedsl.cpasync.mbarrier_init
+   tilelang.contrib.cutedsl.cpasync.mbarrier_expect_tx
+   tilelang.contrib.cutedsl.cpasync.arrive_and_expect_tx
+   tilelang.contrib.cutedsl.cpasync.mbarrier_arrive
+   tilelang.contrib.cutedsl.cpasync.mbarrier_cp_async_arrive_noinc
+   tilelang.contrib.cutedsl.cpasync.cp_async_gs
+   tilelang.contrib.cutedsl.cpasync.cp_async_gs_conditional
+   tilelang.contrib.cutedsl.cpasync.extract_tensormap_ptr
+   tilelang.contrib.cutedsl.cpasync.tma_load
+   tilelang.contrib.cutedsl.cpasync.tma_load_multicast
+   tilelang.contrib.cutedsl.cpasync.tma_load_gather4
+   tilelang.contrib.cutedsl.cpasync.tma_store
+   tilelang.contrib.cutedsl.cpasync.tma_store_scatter4
+   tilelang.contrib.cutedsl.cpasync.tma_store_cluster
+   tilelang.contrib.cutedsl.cpasync.tma_reduce
+   tilelang.contrib.cutedsl.cpasync.tma_store_arrive
+   tilelang.contrib.cutedsl.cpasync.tma_store_wait
+   tilelang.contrib.cutedsl.cpasync.cp_async_shared_global
+   tilelang.contrib.cutedsl.cpasync.prefetch_tma_descriptor
+   tilelang.contrib.cutedsl.cpasync.mbarrier_wait
+   tilelang.contrib.cutedsl.cpasync.mbarrier_cp_async_arrive
+   tilelang.contrib.cutedsl.cpasync.fence_proxy_async
+   tilelang.contrib.cutedsl.cpasync.fence_barrier_init
+
+
+Module Contents
+---------------
+
+.. py:function:: cp_async_commit(*, loc=None, ip=None)
+
+.. py:function:: cp_async_wait(n, *, loc=None, ip=None)
+
+.. py:function:: mbarrier_init(mbar_ptr, arrive_count, *, loc=None, ip=None)
+
+.. py:function:: mbarrier_expect_tx(mbar_ptr, tx_count, *, loc=None, ip=None)
+
+.. py:function:: arrive_and_expect_tx(mbar_ptr, tx_count, *, loc=None, ip=None)
+
+.. py:function:: mbarrier_arrive(mbar_ptr, cta_id = None, *, loc=None, ip=None)
+
+.. py:function:: mbarrier_cp_async_arrive_noinc(mbar_ptr, *, loc=None, ip=None)
+
+.. py:function:: cp_async_gs(size, dst, src)
+
+.. py:function:: cp_async_gs_conditional(size, dst, src, cond)
+
+.. py:function:: extract_tensormap_ptr(tma_atom, *, loc=None, ip=None)
+
+   extract the tensormap pointer from a TMA Copy Atom.
+   :param tma_atom:      The TMA Copy Atom
+   :type tma_atom:       CopyAtom
+
+
+.. py:function:: tma_load(tma_desc, mbar, smem_ptr, crd, use_2cta = False, im2col_offsets=None, *, eviction_kind = 'EVICT_NORMAL', loc=None, ip=None)
+
+   Load data from global memory to shared memory using TMA (Tensor Memory Access).
+
+   :param tma_desc:                 TMA descriptor for the tensor
+   :type tma_desc:                  CopyAtom or tensormap_ptr or Tensor of tensormap_ptr
+   :param mbar:                     Mbarrier pointer in shared memory
+   :type mbar:                      Pointer
+   :param smem_ptr:                 Destination pointer in shared memory
+   :type smem_ptr:                  Pointer
+   :param crd:                      Coordinates tuple for the tensor access
+   :type crd:                       tuple[Int, ...]
+   :param eviction_kind:            L2 eviction policy: EVICT_NORMAL, EVICT_FIRST
+                                    or EVICT_LAST
+   :type eviction_kind:             str
+
+
+.. py:function:: tma_load_multicast(tma_desc, mbar, smem_ptr, multicast_mask, crd, *, eviction_kind = 'EVICT_NORMAL', loc=None, ip=None)
+
+   Load one tile from global memory into every CTA of a cluster at once.
+
+   Every receiving CTA waits on its own mbarrier at the same shared-memory
+   offset, which the hardware signals with ``complete_tx``.
+
+   :param multicast_mask: bit per CTA rank selecting the receivers
+   :type multicast_mask: Int
+
+
+.. py:function:: tma_load_gather4(tma_desc, mbar, smem_ptr, col, rows, *, eviction_kind = 'EVICT_NORMAL', loc=None, ip=None)
+
+   Load four rows of one 2-D tile with ``.tile::gather4`` (sm_100+).
+
+
+.. py:function:: tma_store(tma_desc, smem_ptr, crd, *, eviction_kind = 'EVICT_NORMAL', loc=None, ip=None)
+
+   Store data from shared memory to global memory using TMA (Tensor Memory Access).
+
+   :param tma_desc:                 TMA descriptor for the tensor
+   :type tma_desc:                  TMA descriptor
+   :param smem_ptr:                 Source pointer in shared memory
+   :type smem_ptr:                  Pointer
+   :param crd:                      Coordinates tuple for the tensor access
+   :type crd:                       tuple[Int, ...]
+   :param eviction_kind:            L2 eviction policy: EVICT_NORMAL, EVICT_FIRST
+                                    or EVICT_LAST
+   :type eviction_kind:             str
+
+
+.. py:function:: tma_store_scatter4(tma_desc, smem_ptr, col, rows, *, eviction_kind = 'EVICT_NORMAL', loc=None, ip=None)
+
+   Store four rows of one 2-D tile with ``.tile::scatter4`` (sm_100a+).
+
+
+.. py:function:: tma_store_cluster(dst, src, dst_cta, size_bytes, mbar, *, loc=None, ip=None)
+
+   Copy a byte range into a peer CTA's shared memory with ``cp.async.bulk``.
+
+   The completion barrier announced to the peer is the one at the same
+   shared-memory offset as ``mbar``. Call from a single thread.
+
+
+.. py:function:: tma_reduce(tma_desc, smem_ptr, crd, *, eviction_kind = 'EVICT_NORMAL', loc=None, ip=None)
+
+   Reduce data from shared memory to global memory using TMA with atomic ADD reduction.
+
+   This performs an atomic add of shared memory data to global memory using
+   the TMA unit's reduce capability.
+
+   :param tma_desc:                 TMA descriptor for the tensor
+   :type tma_desc:                  TMA descriptor
+   :param smem_ptr:                 Source pointer in shared memory
+   :type smem_ptr:                  Pointer
+   :param crd:                      Coordinates tuple for the tensor access
+   :type crd:                       tuple[Int, ...]
+
+
+.. py:function:: tma_store_arrive(*, loc=None, ip=None)
+
+   Indicate arrival of warp issuing TMA_STORE.
+   Corresponds to PTX instruction: cp.async.bulk.commit_group;
+
+
+.. py:function:: tma_store_wait(count, *, read=None, loc=None, ip=None)
+
+   Wait for TMA_STORE operations to complete.
+   Corresponds to PTX instruction: cp.async.bulk.wait_group{.read} <count>;
+
+   :param count: The number of outstanding bulk async groups to wait for
+   :type count: Int
+   :param read: Whether to use the PTX .read modifier
+   :type read: Optional[bool]
+
+
+.. py:function:: cp_async_shared_global(dst, src, cp_size, modifier, *, src_size = None, loc=None, ip=None)
+
+   Asynchronously copy data from global memory to shared memory.
+
+   :param dst: Destination pointer in shared memory
+   :type dst: Pointer
+   :param src: Source pointer in global memory
+   :type src: Pointer
+   :param size: Size of the copy in bytes
+   :type size: Int
+   :param modifier: Cache modifier
+   :type modifier: Int
+   :param cp_size: Optional copy size override
+   :type cp_size: Int
+
+
+.. py:function:: prefetch_tma_descriptor(tma_desc, *, loc=None, ip=None)
+
+   Prefetch a TMA descriptor.
+   Corresponds to PTX instruction: prefetch.tensormap;
+
+
+.. py:function:: mbarrier_wait(mbar_ptr, phase, timeout_ns = 10000000)
+
+   Waits on a mbarrier with a specified phase (blocking loop).
+
+   Uses the primitive try-wait wrapper in a spin loop.
+
+
+.. py:function:: mbarrier_cp_async_arrive(mbar_ptr, *, loc=None, ip=None)
+
+.. py:function:: fence_proxy_async()
+
+.. py:function:: fence_barrier_init()
+

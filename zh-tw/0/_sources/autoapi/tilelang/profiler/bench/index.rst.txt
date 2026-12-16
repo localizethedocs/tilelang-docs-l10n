@@ -1,0 +1,69 @@
+tilelang.profiler.bench
+=======================
+
+.. py:module:: tilelang.profiler.bench
+
+.. autoapi-nested-parse::
+
+   Common entry point for GPU and wall-clock benchmarking.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.profiler.bench.logger
+   tilelang.profiler.bench.device
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.profiler.bench.do_bench
+
+
+Module Contents
+---------------
+
+.. py:data:: logger
+
+.. py:data:: device
+   :value: 'cuda'
+
+
+.. py:function:: do_bench(fn, warmup = 25, rep = 100, _n_warmup = 0, _n_repeat = 0, quantiles = None, backend = 'event', return_mode = 'mean', device = None, cache_size = 256, early_stop_baseline = None)
+
+   Benchmark a callable with GPU timing or host wall-clock timing.
+
+   The existing GPU timing methods provide accurate kernel timing by:
+   - Clearing L2 cache between runs for consistent measurements
+   - Auto-calculating warmup and repeat counts based on kernel runtime
+   - Supporting multiple profiling backends (CUDA/MPS events, CUPTI, or CUDA graph replay)
+   - Offering flexible result aggregation (mean/median/min/max/quantiles)
+
+   Wall timing measures host elapsed time without cache flushing. With no
+   device or a CPU device, the callable is assumed to be synchronous. An
+   explicit CUDA/HIP, MPS, or NPU device enables synchronization before and after
+   each wall-clock sample, including launch and synchronization overhead.
+
+   :param fn: Function to benchmark
+   :param warmup: Target warmup time in milliseconds (default: 25)
+   :param rep: Target total benchmark time in milliseconds (default: 100)
+   :param _n_warmup: Manual override for warmup iterations (default: 0 = auto)
+   :param _n_repeat: Manual override for benchmark iterations (default: 0 = auto)
+   :param quantiles: Performance percentiles to compute (e.g., [0.5, 0.95])
+   :param backend: Timing method - "event", "cupti", "cudagraph", "wall", "msprof", or "msprof_detail" (default: "event")
+   :param return_mode: Result aggregation method - "mean", "median", "min", or "max"
+   :param device: Optional device to benchmark on. CUDA/HIP events, streams,
+                  cache buffers, and synchronization are scoped to that device.
+                  Event timing also accepts MPS and NPU; wall timing accepts CPU, MPS, and NPU.
+                  Integer device indices select CUDA/HIP; use an NPU device object for NPU selection.
+   :param cache_size: GPU L2 cache flush buffer size in MB (default: 256); ignored by "wall" and NPU timing
+
+   :returns: Runtime in milliseconds (float) or list of quantile values if quantiles specified
+
+

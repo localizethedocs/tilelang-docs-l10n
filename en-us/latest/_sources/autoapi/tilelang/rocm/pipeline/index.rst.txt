@@ -1,0 +1,19 @@
+tilelang.rocm.pipeline
+======================
+
+.. py:module:: tilelang.rocm.pipeline
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.rocm.pipeline.ROCMPassPipelineBody
+
+
+Module Contents
+---------------
+
+.. py:function:: ROCMPassPipelineBody(mod, target)
+

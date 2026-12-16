@@ -1,0 +1,91 @@
+tilelang.language.customize
+===========================
+
+.. py:module:: tilelang.language.customize
+
+.. autoapi-nested-parse::
+
+   Some customized operations frequently used in tensor programming, exposed on the TileLang language surface.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.language.customize.dp4a
+   tilelang.language.customize.clamp
+   tilelang.language.customize.reshape
+   tilelang.language.customize.view
+   tilelang.language.customize.loop_break
+
+
+Module Contents
+---------------
+
+.. py:function:: dp4a(A, B, C)
+
+   Perform a four-element signed int8 dot product accumulated into int32.
+
+   :param A: First int8 input buffer.
+   :param B: Second int8 input buffer.
+   :param C: Int32 accumulator buffer.
+
+   :returns: Handle to the DP4A operation.
+
+   :raises ValueError: If A or B is not int8, or C is not int32.
+
+
+.. py:function:: clamp(dst, min_val, max_val)
+
+   Clamps the input value dst between [min_val, max_val]
+
+   Equivalent to ``T.min(T.max(dst, min_val), max_val)``. NaN behavior follows
+   the target's min/max operations without additional checks.
+
+   :param dst: Input value to be clamped
+   :param min_val: Minimum value
+   :param max_val: Maximum value
+
+   :returns: Value clamped to the specified range
+
+
+.. py:function:: reshape(src, shape)
+
+   Reshapes the input buffer to the specified shape.
+
+   :param src: Input buffer to be reshaped
+   :type src: Buffer
+   :param shape: New shape for the buffer
+   :type shape: ShapeType
+
+   :returns: A new buffer view with the specified shape
+   :rtype: Buffer
+
+
+.. py:function:: view(src, shape = None, dtype = None, strides = None)
+
+   Return a Tensor view with an optional new shape, dtype, and explicit strides.
+
+   If ``shape`` is None, the source buffer's shape is used. If ``dtype`` is None,
+   the source buffer's dtype is used. The returned buffer shares its data with
+   ``src`` without copying.
+
+   Without ``strides``, ``src`` must be densely packed and the result uses a dense
+   layout. A non-contiguous source requires explicit ``strides``. Explicit strides are
+   expressed in units of ``dtype`` elements and allow rank changes.
+
+   The source must have zero ``elem_offset``. The caller must guarantee that explicit
+   strides are valid for the backing storage, including dtype alignment and physical
+   contiguity between any source dimensions merged by a rank-changing view.
+
+
+.. py:function:: loop_break()
+
+   Break out of the current loop.
+
+   :returns: A call to the `tl.loop_break` intrinsic.
+   :rtype: tir.Call
+
+
