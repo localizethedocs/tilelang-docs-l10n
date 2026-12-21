@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 16:46:28 +0800",
-      "hash" : "577fa8bea40300a43cd24ee2c9ed8a01c273a961",
-      "title" : "[Ascend][BugFix] Link aibin with ld.lld to resolve global symbols (#4640)"
+      "date" : "2026-12-21 12:33:46 +0800",
+      "hash" : "a9748cff302e4e604aa1d96e7339e0def98559e2",
+      "title" : "[Docs][Example] Clarify attention sink gradient notation (#5361)"
     }
   },
   "type" : "branch",

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 13:01+0000\n"
+"POT-Creation-Date: 2026-12-21 17:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -47,12 +47,6 @@ msgid ""
 "<tilelang.metal.op.gemm.gemm_metal.GemmMetalSimdGroup>`\\"
 msgstr ""
 
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:41
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:65
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:24:<autosummary>:1
-msgid "Base class for GEMM tile operators."
-msgstr ""
-
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:24:<autosummary>:1
 msgid ":py:obj:`GemmMetal <tilelang.metal.op.gemm.gemm_metal.GemmMetal>`\\"
 msgstr ""
@@ -62,21 +56,8 @@ msgid "Module Contents"
 msgstr ""
 
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:38
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:62
+#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:52
 msgid "Bases: :py:obj:`tilelang.tileop.gemm.gemm_base.GemmBase`"
-msgstr ""
-
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:43
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:67
-msgid ""
-"Classifies the GEMM variant by the memory scopes of operands A and B (SS, "
-"SR, RS, TS, RR) and provides common property accessors for the underlying "
-"``gemm_node`` IR node."
-msgstr ""
-
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:50
-#: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:74
-msgid "Return True if both A and B are in shared memory (SS variant)."
 msgstr ""
 
 #: ../../../autoapi/tilelang/metal/op/gemm/gemm_metal/index.rst:0
