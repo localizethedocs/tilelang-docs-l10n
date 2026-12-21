@@ -39,7 +39,7 @@ msgstr ":py:obj:`IS_MPS <tilelang.utils.device.IS_MPS>`\\"
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:19:<autosummary>:1
 msgid ":py:obj:`Event <tilelang.utils.device.Event>`\\"
-msgstr ""
+msgstr ":py:obj:`Event <tilelang.utils.device.Event>`\\"
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:21
 msgid "Functions"
@@ -50,12 +50,16 @@ msgid ""
 ":py:obj:`get_current_device <tilelang.utils.device.get_current_device>`\\ \\"
 "(\\)"
 msgstr ""
+":py:obj:`get_current_device <tilelang.utils.device.get_current_device>`\\ \\"
+"(\\)"
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:30:<autosummary>:1
 msgid ""
 ":py:obj:`get_max_dynamic_shared_memory "
 "<tilelang.utils.device.get_max_dynamic_shared_memory>`\\ \\(\\[device\\]\\)"
 msgstr ""
+":py:obj:`get_max_dynamic_shared_memory "
+"<tilelang.utils.device.get_max_dynamic_shared_memory>`\\ \\(\\[device\\]\\)"
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:54
 #: ../../../autoapi/tilelang/utils/device/index.rst:30:<autosummary>:1
@@ -69,6 +73,8 @@ msgid ""
 ":py:obj:`device_synchronize <tilelang.utils.device.device_synchronize>`\\ \\"
 "(\\[device\\]\\)"
 msgstr ""
+":py:obj:`device_synchronize <tilelang.utils.device.device_synchronize>`\\ \\"
+"(\\[device\\]\\)"
 
 #: ../../../autoapi/tilelang/utils/device/index.rst:62
 #: ../../../autoapi/tilelang/utils/device/index.rst:30:<autosummary>:1

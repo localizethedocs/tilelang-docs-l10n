@@ -320,7 +320,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/nvcc/index.rst:74
 msgid "The cuda architecture."
-msgstr ""
+msgstr "CUDA 架構。"
 
 #: ../../../autoapi/tilelang/contrib/nvcc/index.rst:76
 msgid "The additional options."

@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../index.md:20
 msgid "TUTORIALS"
-msgstr ""
+msgstr "教學課程"
 
 #: ../../../index.md:29
 msgid "TOOLS"
