@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TileLang <br> latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 13:01+0000\n"
+"POT-Creation-Date: 2026-12-21 17:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -71,15 +71,25 @@ msgid ""
 "the block-scaled MMA issue."
 msgstr ""
 
+#: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:57
+msgid "Infer swizzled layouts for operands and accumulator."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:59
+msgid ""
+"For SS: both A and B get swizzled shared-memory layouts. For TS: A and C get "
+"TMEM store layouts, B gets a swizzled shared-memory layout."
+msgstr ""
+
 #: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:0
 msgid "Parameters"
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:60
+#: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:66
 msgid "Lower to TIR containing block-scaled TCGEN5MMA calls."
 msgstr ""
 
-#: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:62
+#: ../../../autoapi/tilelang/cuda/op/gemm/gemm_tcgen05_blockscaled/index.rst:68
 msgid ""
 "Follows the same completion protocol as the dense TCGEN05 lowering: the "
 "synchronous `T.gemm_blockscaled` posts completion to `mbar` and waits on it "
