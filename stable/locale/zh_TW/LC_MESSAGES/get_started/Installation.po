@@ -36,7 +36,7 @@ msgstr ""
 #: ../../../get_started/Installation.md:8
 #: ../../../get_started/Installation.md:75
 msgid "**Python Version**: >= 3.10"
-msgstr ""
+msgstr "**Python 版本**：>= 3.10"
 
 #: ../../../get_started/Installation.md:9
 msgid ""
@@ -58,7 +58,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:14
 msgid "pip install tilelang\n"
-msgstr ""
+msgstr "pip install tilelang\n"
 
 #: ../../../get_started/Installation.md:18
 msgid ""
@@ -71,6 +71,8 @@ msgid ""
 "pip install tilelang-0.1.15-cp39-abi3-"
 "manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\n"
 msgstr ""
+"pip install tilelang-0.1.15-cp39-abi3-"
+"manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\n"
 
 #: ../../../get_started/Installation.md:24
 msgid ""
@@ -177,7 +179,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:74
 msgid "**Operating System**: Linux or Windows"
-msgstr ""
+msgstr "**作業系統**：Linux 或 Windows"
 
 #: ../../../get_started/Installation.md:76
 msgid ""
@@ -230,7 +232,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:93
 msgid "With host CUDA toolchain"
-msgstr ""
+msgstr "使用主機 CUDA 工具鏈"
 
 #: ../../../get_started/Installation.md:95
 msgid ""
@@ -241,13 +243,13 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:101
 msgid "With pip-provided CUDA toolchain (no host CUDA required)"
-msgstr ""
+msgstr "使用 pip 提供的 CUDA 工具鏈（不需要主機 CUDA）"
 
 #: ../../../get_started/Installation.md:103
 msgid ""
 "If you don't have CUDA installed on the host, you can use pip-provided CUDA "
 "packages instead."
-msgstr ""
+msgstr "如果主機上沒有安裝 CUDA，您可以改用 pip 提供的 CUDA 軟體包。"
 
 #: ../../../get_started/Installation.md:105
 msgid ""
@@ -286,7 +288,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:125
 msgid "pip install -e . -v\n"
-msgstr ""
+msgstr "pip install -e . -v\n"
 
 #: ../../../get_started/Installation.md:129
 msgid ""
@@ -316,22 +318,28 @@ msgid ""
 "cmake .. -DUSE_CUDA=ON\n"
 "make -j\n"
 msgstr ""
+"mkdir -p build\n"
+"cd build\n"
+"cmake .. -DUSE_CUDA=ON\n"
+"make -j\n"
 
 #: ../../../get_started/Installation.md:144
 msgid "We also recommend using `ninja` to speed up compilation:"
-msgstr ""
+msgstr "我們也建議使用 `ninja` 加快編譯速度："
 
 #: ../../../get_started/Installation.md:146
 msgid ""
 "cmake .. -DUSE_CUDA=ON -G Ninja\n"
 "ninja\n"
 msgstr ""
+"cmake .. -DUSE_CUDA=ON -G Ninja\n"
+"ninja\n"
 
 #: ../../../get_started/Installation.md:151
 msgid ""
 "Then add the repository root to `PYTHONPATH` before importing `tilelang`, "
 "for example:"
-msgstr ""
+msgstr "接著，請在匯入 `tilelang` 前，將倉儲根目錄加入 `PYTHONPATH`，例如："
 
 #: ../../../get_started/Installation.md:153
 msgid ""
@@ -401,7 +409,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:184
 msgid "Docker installed on your system"
-msgstr ""
+msgstr "安裝在您的系統上的 Docker"
 
 #: ../../../get_started/Installation.md:185
 msgid ""
@@ -439,7 +447,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:203
 msgid "Available Dockerfiles:"
-msgstr ""
+msgstr "可用的 Dockerfile："
 
 #: ../../../get_started/Installation.md:204
 msgid "`Dockerfile.cu120` - For CUDA 12.0"
@@ -451,7 +459,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:207
 msgid "**Run Docker Container**:"
-msgstr ""
+msgstr "**執行 Docker 容器**："
 
 #: ../../../get_started/Installation.md:209
 msgid "Start the container with GPU access and volume mounting:"
@@ -660,7 +668,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:342
 msgid "Install Configs"
-msgstr ""
+msgstr "安裝組態"
 
 #: ../../../get_started/Installation.md:344
 msgid "Build-time environment variables"
@@ -785,7 +793,7 @@ msgstr ""
 
 #: ../../../get_started/Installation.md:391
 msgid "Faster Rebuild for Developers"
-msgstr ""
+msgstr "加快開發者的重新建置速度"
 
 #: ../../../get_started/Installation.md:393
 msgid ""

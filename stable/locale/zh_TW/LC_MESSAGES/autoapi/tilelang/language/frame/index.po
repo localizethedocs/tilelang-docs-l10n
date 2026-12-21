@@ -31,7 +31,7 @@ msgstr "類別"
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:20:<autosummary>:1
 msgid ":py:obj:`FrameStack <tilelang.language.frame.FrameStack>`\\"
-msgstr ""
+msgstr ":py:obj:`FrameStack <tilelang.language.frame.FrameStack>`\\"
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:37
 #: ../../../autoapi/tilelang/language/frame/index.rst:20:<autosummary>:1
@@ -42,7 +42,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:20:<autosummary>:1
 msgid ":py:obj:`LetFrame <tilelang.language.frame.LetFrame>`\\"
-msgstr ""
+msgstr ":py:obj:`LetFrame <tilelang.language.frame.LetFrame>`\\"
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:137
 #: ../../../autoapi/tilelang/language/frame/index.rst:20:<autosummary>:1
@@ -59,6 +59,8 @@ msgid ""
 ":py:obj:`register_let_value <tilelang.language.frame.register_let_value>`\\ "
 "\\(var\\, value\\)"
 msgstr ""
+":py:obj:`register_let_value <tilelang.language.frame.register_let_value>`\\ "
+"\\(var\\, value\\)"
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:120
 #: ../../../autoapi/tilelang/language/frame/index.rst:31:<autosummary>:1
@@ -70,6 +72,8 @@ msgid ""
 ":py:obj:`clear_let_values <tilelang.language.frame.clear_let_values>`\\ \\"
 "(\\)"
 msgstr ""
+":py:obj:`clear_let_values <tilelang.language.frame.clear_let_values>`\\ \\"
+"(\\)"
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:129
 #: ../../../autoapi/tilelang/language/frame/index.rst:31:<autosummary>:1
@@ -80,6 +84,7 @@ msgstr ""
 msgid ""
 ":py:obj:`has_let_value <tilelang.language.frame.has_let_value>`\\ \\(var\\)"
 msgstr ""
+":py:obj:`has_let_value <tilelang.language.frame.has_let_value>`\\ \\(var\\)"
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:204
 #: ../../../autoapi/tilelang/language/frame/index.rst:31:<autosummary>:1
@@ -90,6 +95,7 @@ msgstr ""
 msgid ""
 ":py:obj:`get_let_value <tilelang.language.frame.get_let_value>`\\ \\(var\\)"
 msgstr ""
+":py:obj:`get_let_value <tilelang.language.frame.get_let_value>`\\ \\(var\\)"
 
 #: ../../../autoapi/tilelang/language/frame/index.rst:215
 #: ../../../autoapi/tilelang/language/frame/index.rst:31:<autosummary>:1
