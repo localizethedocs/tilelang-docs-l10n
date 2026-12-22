@@ -58,7 +58,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/contrib/hipcc/index.rst:31
 msgid "The AMD GPU architecture."
-msgstr ""
+msgstr "AMD GPU 架構。"
 
 #: ../../../autoapi/tilelang/contrib/hipcc/index.rst:33
 msgid "The additional options."

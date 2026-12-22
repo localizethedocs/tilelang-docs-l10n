@@ -57,6 +57,8 @@ msgid ""
 ":py:obj:`kernel_launch_factory "
 "<tilelang.language.kernel.kernel_launch_factory>`\\ \\(func\\)"
 msgstr ""
+":py:obj:`kernel_launch_factory "
+"<tilelang.language.kernel.kernel_launch_factory>`\\ \\(func\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:47:<autosummary>:1
 msgid ""
@@ -68,12 +70,16 @@ msgid ""
 ":py:obj:`is_kernel_launch_factory "
 "<tilelang.language.kernel.is_kernel_launch_factory>`\\ \\(obj\\)"
 msgstr ""
+":py:obj:`is_kernel_launch_factory "
+"<tilelang.language.kernel.is_kernel_launch_factory>`\\ \\(obj\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`launch_kernel <tilelang.language.kernel.launch_kernel>`\\ \\"
 "(blocks\\, \\*\\[\\, threads\\, prelude\\, ...\\]\\)"
 msgstr ""
+":py:obj:`launch_kernel <tilelang.language.kernel.launch_kernel>`\\ \\"
+"(blocks\\, \\*\\[\\, threads\\, prelude\\, ...\\]\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:280
 #: ../../../autoapi/tilelang/language/kernel/index.rst:47:<autosummary>:1
@@ -82,7 +88,7 @@ msgstr ""
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:47:<autosummary>:1
 msgid ":py:obj:`Kernel <tilelang.language.kernel.Kernel>`\\ \\(\\*blocks\\)"
-msgstr ""
+msgstr ":py:obj:`Kernel <tilelang.language.kernel.Kernel>`\\ \\(\\*blocks\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:291
 #: ../../../autoapi/tilelang/language/kernel/index.rst:47:<autosummary>:1
@@ -94,6 +100,8 @@ msgid ""
 ":py:obj:`ClusterKernel <tilelang.language.kernel.ClusterKernel>`\\ \\"
 "(\\*blocks\\, cluster\\_dims\\[\\, threads\\, ...\\]\\)"
 msgstr ""
+":py:obj:`ClusterKernel <tilelang.language.kernel.ClusterKernel>`\\ \\"
+"(\\*blocks\\, cluster\\_dims\\[\\, threads\\, ...\\]\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:47:<autosummary>:1
 msgid "Construct a kernel launch frame with a CUDA thread block cluster"
@@ -257,6 +265,7 @@ msgstr ""
 msgid ""
 ":py:obj:`get_cluster_ids <tilelang.language.kernel.get_cluster_ids>`\\ \\(\\)"
 msgstr ""
+":py:obj:`get_cluster_ids <tilelang.language.kernel.get_cluster_ids>`\\ \\(\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:231
 #: ../../../autoapi/tilelang/language/kernel/index.rst:435
@@ -269,6 +278,8 @@ msgid ""
 ":py:obj:`get_cluster_extent <tilelang.language.kernel.get_cluster_extent>`\\ "
 "\\(\\[dim\\]\\)"
 msgstr ""
+":py:obj:`get_cluster_extent <tilelang.language.kernel.get_cluster_extent>`\\ "
+"\\(\\[dim\\]\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:440
 #: ../../../autoapi/tilelang/language/kernel/index.rst:47:<autosummary>:1
@@ -280,6 +291,8 @@ msgid ""
 ":py:obj:`get_cluster_extents "
 "<tilelang.language.kernel.get_cluster_extents>`\\ \\(\\)"
 msgstr ""
+":py:obj:`get_cluster_extents "
+"<tilelang.language.kernel.get_cluster_extents>`\\ \\(\\)"
 
 #: ../../../autoapi/tilelang/language/kernel/index.rst:243
 #: ../../../autoapi/tilelang/language/kernel/index.rst:445
