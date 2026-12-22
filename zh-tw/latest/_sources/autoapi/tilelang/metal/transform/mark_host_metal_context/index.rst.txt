@@ -1,0 +1,24 @@
+tilelang.metal.transform.mark_host_metal_context
+================================================
+
+.. py:module:: tilelang.metal.transform.mark_host_metal_context
+
+.. autoapi-nested-parse::
+
+   Mark host-side Metal kernel calls for MPS synchronization.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.metal.transform.mark_host_metal_context.MarkHostMetalContext
+
+
+Module Contents
+---------------
+
+.. py:function:: MarkHostMetalContext()
+

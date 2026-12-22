@@ -1,0 +1,95 @@
+tilelang.language.gemm_op
+=========================
+
+.. py:module:: tilelang.language.gemm_op
+
+.. autoapi-nested-parse::
+
+   GEMM (General Matrix Multiplication) operators exposed on the TileLang language surface.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.language.gemm_op.gemm
+   tilelang.language.gemm_op.gemm_blockscaled
+
+
+Module Contents
+---------------
+
+.. py:function:: gemm(A, B, C, transpose_A = False, transpose_B = False, policy = GemmWarpPolicy.Square, clear_accum = False, annotations = None)
+
+   TileLang GEMM operator.
+
+   This is the default synchronous GEMM interface. On Hopper, if the compiler
+   selects WGMMA lowering, TileLang inserts the corresponding wait implicitly.
+   On Blackwell TCGEN5MMA, TileLang inserts the corresponding
+   `mbarrier_wait_parity(...)` implicitly after issue.
+
+   For manual asynchronous scheduling, use `T.wgmma_gemm(...)` with
+   `T.wait_wgmma(...)` on Hopper, or `T.tcgen05_gemm(...)` with
+   `T.mbarrier_wait_parity(...)` on Blackwell.
+
+   :param A: Input buffer A.
+   :type A: BufferLikeType, i.e. Buffer | BufferLoad | BufferRegion, or Var
+   :param B: Input buffer B.
+   :type B: BufferLikeType
+   :param C: Output buffer C.
+   :type C: BufferLikeType
+   :param transpose_A: Whether to transpose A. Defaults to False.
+   :type transpose_A: bool
+   :param transpose_B: Whether to transpose B. Defaults to False.
+   :type transpose_B: bool
+   :param policy: GEMM warp partition policy.
+   :type policy: GemmWarpPolicy
+   :param clear_accum: Whether to clear the accumulator.
+   :type clear_accum: bool
+   :param annotations: Additional annotations.
+   :type annotations: Optional[dict]
+
+   Backend dialects extend this signature with their hardware's knobs:
+   ``tilelang.cuda.language.gemm`` adds ``mbar`` (Blackwell TCGEN5MMA
+   barrier), ``tilelang.rocm.language.gemm`` adds ``k_pack`` (packed MFMA),
+   ``tilelang.ascend.language.gemm`` adds ``unit_flag_ctrl`` (Cube unit flag).
+
+   :returns: A handle to the GEMM operation.
+   :rtype: tirx.Call
+
+
+.. py:function:: gemm_blockscaled(A, B, C, SFA, SFB, transpose_A = False, transpose_B = False, policy = GemmWarpPolicy.Square, clear_accum = False, *, k_start, sf_a_granularity_k, sf_b_granularity_k, annotations = None)
+
+   Target-neutral block-scaled GEMM: ``C (+)= (A * SFA) @ (B * SFB)``.
+
+   Scale factors apply to blocks along the reduction axis: ``k_start`` is
+   the logical K-axis start of this tile and ``sf_*_granularity_k`` gives
+   the number of K elements covered by one scale factor. The backend owns
+   the supported dtypes, operand scopes, scale representation and lowering.
+   Compilation fails when the backend has no block-scaled implementation;
+   lowering to an unscaled GEMM would change the result.
+
+   Like `T.gemm(...)`, this is the synchronous interface: the result is
+   complete when the call returns. On Blackwell TCGEN5MMA, TileLang inserts
+   the corresponding `mbarrier_wait_parity(...)` implicitly after issue, so
+   that path needs a completion barrier, which the CUDA dialect accepts as
+   ``mbar`` (it also adds ``use_2cta`` and ``sf_layout``). For manual
+   asynchronous scheduling use `T.tcgen05_gemm_blockscaled(...)`.
+
+   :param A: Left operand tile.
+   :param B: Right operand tile.
+   :param C: Accumulator tile.
+   :param SFA: Scale factors for A.
+   :param SFB: Scale factors for B.
+   :param transpose_A: Whether to transpose A. Defaults to False.
+   :param transpose_B: Whether to transpose B. Defaults to False.
+   :param policy: GEMM warp partition policy.
+   :param clear_accum: Whether to zero the accumulator before accumulating.
+   :param k_start: Logical K-axis start offset for this tile.
+   :param sf_a_granularity_k: K elements covered by one A scale factor.
+   :param sf_b_granularity_k: K elements covered by one B scale factor.
+   :param annotations: Additional annotations.
+
+

@@ -1,0 +1,112 @@
+tilelang.tileop.gemm_sp
+=======================
+
+.. py:module:: tilelang.tileop.gemm_sp
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /autoapi/tilelang/tileop/gemm_sp/gemm_sp_base/index
+   /autoapi/tilelang/tileop/gemm_sp/registry/index
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.tileop.gemm_sp.GemmSP
+
+
+Package Contents
+----------------
+
+.. py:class:: GemmSP
+
+   Bases: :py:obj:`tvm.ir.base.Node`, :py:obj:`tvm.runtime.Scriptable`
+
+
+   .. py:attribute:: A
+      :type:  tvm.tirx.Buffer
+
+
+   .. py:attribute:: E
+      :type:  tvm.tirx.Buffer
+
+
+   .. py:attribute:: B
+      :type:  tvm.tirx.Buffer
+
+
+   .. py:attribute:: C
+      :type:  tvm.tirx.Buffer
+
+
+   .. py:attribute:: aRegion
+      :type:  tvm.tirx.BufferRegion
+
+
+   .. py:attribute:: eRegion
+      :type:  tvm.tirx.BufferRegion
+
+
+   .. py:attribute:: bRegion
+      :type:  tvm.tirx.BufferRegion
+
+
+   .. py:attribute:: cRegion
+      :type:  tvm.tirx.BufferRegion
+
+
+   .. py:attribute:: M
+      :type:  int
+
+
+   .. py:attribute:: N
+      :type:  int
+
+
+   .. py:attribute:: K
+      :type:  int
+
+
+   .. py:attribute:: trans_A
+      :type:  bool
+
+
+   .. py:attribute:: trans_B
+      :type:  bool
+
+
+   .. py:attribute:: trans_E
+      :type:  bool
+
+
+   .. py:attribute:: clear_accum
+      :type:  bool
+
+
+   .. py:attribute:: wg_wait
+      :type:  int
+
+
+   .. py:attribute:: policy
+      :type:  tilelang.ir.GemmSPWarpPolicy
+
+
+   .. py:method:: gemm_sp_infer_layout(target, thread_bounds)
+
+
+   .. py:method:: gemm_sp_lower(target, layout_map, thread_bounds, thread_index)
+
+
+   .. py:method:: infer_layout(target, thread_nums)
+
+
+   .. py:method:: lower(target, layout_map, thread_bounds, thread_index)
+
+
