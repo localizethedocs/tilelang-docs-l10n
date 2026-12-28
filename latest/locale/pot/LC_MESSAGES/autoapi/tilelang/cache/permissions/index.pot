@@ -1,0 +1,116 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025-2025, Tile Lang Contributors
+# This file is distributed under the same license as the TileLang <br> package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TileLang <br> latest\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 18:32+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:2
+msgid "tilelang.cache.permissions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:8
+msgid "Shared-cache POSIX permission helpers for SGID cache roots."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:13
+msgid "Functions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid ""
+":py:obj:`is_within_dir <tilelang.cache.permissions.is_within_dir>`\\ \\"
+"(path\\, root\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:29
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid "Return True when *path* is equal to or nested beneath *root*."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid ""
+":py:obj:`shared_cache_dir_mode "
+"<tilelang.cache.permissions.shared_cache_dir_mode>`\\ \\(\\[write\\_root\\]"
+"\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:34
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid ""
+"Return the mode for newly created shared-cache directories, or ``None``."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid ""
+":py:obj:`makedirs_shared <tilelang.cache.permissions.makedirs_shared>`\\ \\"
+"(path\\, mode\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:42
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid "Create *path* and missing parents, chmodding only newly created dirs."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid ""
+":py:obj:`legalize_shared_file "
+"<tilelang.cache.permissions.legalize_shared_file>`\\ \\(path\\[\\, "
+"write\\_root\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:47
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid "Make a newly created cache file group/other readable on an SGID root."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid ""
+":py:obj:`legalize_staged_entry "
+"<tilelang.cache.permissions.legalize_staged_entry>`\\ \\(staging\\_path\\"
+"[\\, write\\_root\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:52
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:23:<autosummary>:1
+msgid "Make a staged entry group/other readable before it is published."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:25
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:36
+msgid ""
+"Returns ``0o2755 | (root_mode & stat.S_IWGRP)`` when *write_root* carries "
+"the SGID bit. Returns ``None`` for private roots and filesystems without "
+"SGID."
+msgstr ""
+
+#: ../../../autoapi/tilelang/cache/permissions/index.rst:54
+msgid ""
+"Only a group-shared cache (SGID on the writable cache root) is adjusted. "
+"Cache roots without SGID, including filesystems that do not support the bit "
+"(e.g. Windows), are left untouched and keep the normal umask-derived "
+"permissions. Only the entry directory carries the SGID bit: files get 0o644 "
+"(or 0o755 when executable)."
+msgstr ""
