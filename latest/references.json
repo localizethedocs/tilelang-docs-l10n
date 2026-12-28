@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 16:46:28 +0800",
-      "hash" : "577fa8bea40300a43cd24ee2c9ed8a01c273a961",
-      "title" : "[Ascend][BugFix] Link aibin with ld.lld to resolve global symbols (#4640)"
+      "date" : "2026-12-28 14:41:23 +0800",
+      "hash" : "8dfa6359906ddbdd313f14ac6458ab9ca371cb42",
+      "title" : "[Build] Align pip nvcc with the CUDA version pinned by torch (#5400)"
     }
   },
   "type" : "branch",
