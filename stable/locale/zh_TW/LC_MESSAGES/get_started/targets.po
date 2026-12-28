@@ -309,7 +309,7 @@ msgstr "架構"
 
 #: ../../../get_started/targets.md:0
 msgid "GPUs (examples)"
-msgstr ""
+msgstr "GPU（範例）"
 
 #: ../../../get_started/targets.md:0
 msgid "`sm_20`"
