@@ -1,0 +1,851 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025-2025, Tile Lang Contributors
+# This file is distributed under the same license as the TileLang <br> package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TileLang <br> 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 05:14+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:2
+msgid "tilelang.language.tir.op"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:8
+msgid "Attributes"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`call_packed <tilelang.language.tir.op.call_packed>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`call_cpacked <tilelang.language.tir.op.call_cpacked>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`call_packed_lowered "
+"<tilelang.language.tir.op.call_packed_lowered>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`call_cpacked_lowered "
+"<tilelang.language.tir.op.call_cpacked_lowered>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`call_llvm_intrin <tilelang.language.tir.op.call_llvm_intrin>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`call_llvm_pure_intrin "
+"<tilelang.language.tir.op.call_llvm_pure_intrin>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_stack_alloca <tilelang.language.tir.op.tvm_stack_alloca>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_stack_make_shape "
+"<tilelang.language.tir.op.tvm_stack_make_shape>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_stack_make_array "
+"<tilelang.language.tir.op.tvm_stack_make_array>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`assume <tilelang.language.tir.op.assume>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`undef <tilelang.language.tir.op.undef>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`start_profile_intrinsic "
+"<tilelang.language.tir.op.start_profile_intrinsic>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`end_profile_intrinsic "
+"<tilelang.language.tir.op.end_profile_intrinsic>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`tvm_tuple <tilelang.language.tir.op.tvm_tuple>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`tvm_struct_get <tilelang.language.tir.op.tvm_struct_get>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`tvm_struct_set <tilelang.language.tir.op.tvm_struct_set>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`address_of <tilelang.language.tir.op.address_of>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`lookup_param <tilelang.language.tir.op.lookup_param>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_thread_allreduce "
+"<tilelang.language.tir.op.tvm_thread_allreduce>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_thread_invariant "
+"<tilelang.language.tir.op.tvm_thread_invariant>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_storage_sync <tilelang.language.tir.op.tvm_storage_sync>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_warp_shuffle <tilelang.language.tir.op.tvm_warp_shuffle>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_warp_shuffle_up "
+"<tilelang.language.tir.op.tvm_warp_shuffle_up>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_warp_shuffle_down "
+"<tilelang.language.tir.op.tvm_warp_shuffle_down>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_warp_activemask "
+"<tilelang.language.tir.op.tvm_warp_activemask>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_throw_last_error "
+"<tilelang.language.tir.op.tvm_throw_last_error>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_load_matrix_sync "
+"<tilelang.language.tir.op.tvm_load_matrix_sync>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`tvm_mma_sync <tilelang.language.tir.op.tvm_mma_sync>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`tvm_bmma_sync <tilelang.language.tir.op.tvm_bmma_sync>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_fill_fragment <tilelang.language.tir.op.tvm_fill_fragment>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`tvm_store_matrix_sync "
+"<tilelang.language.tir.op.tvm_store_matrix_sync>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`ptx_commit_group <tilelang.language.tir.op.ptx_commit_group>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`ptx_wait_group <tilelang.language.tir.op.ptx_wait_group>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`ptx_cp_async_barrier "
+"<tilelang.language.tir.op.ptx_cp_async_barrier>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`ptx_init_barrier_thread_count "
+"<tilelang.language.tir.op.ptx_init_barrier_thread_count>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`ptx_arrive_barrier <tilelang.language.tir.op.ptx_arrive_barrier>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`create_barriers <tilelang.language.tir.op.create_barriers>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`vectorlow <tilelang.language.tir.op.vectorlow>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`vectorhigh <tilelang.language.tir.op.vectorhigh>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`vectorcombine <tilelang.language.tir.op.vectorcombine>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`ret <tilelang.language.tir.op.ret>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`min_value <tilelang.language.tir.op.min_value>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`max_value <tilelang.language.tir.op.max_value>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`exp <tilelang.language.tir.op.exp>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`exp2 <tilelang.language.tir.op.exp2>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`exp10 <tilelang.language.tir.op.exp10>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`erf <tilelang.language.tir.op.erf>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`tanh <tilelang.language.tir.op.tanh>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`sigmoid <tilelang.language.tir.op.sigmoid>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`log <tilelang.language.tir.op.log>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`log2 <tilelang.language.tir.op.log2>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`log10 <tilelang.language.tir.op.log10>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`log1p <tilelang.language.tir.op.log1p>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`tan <tilelang.language.tir.op.tan>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`cos <tilelang.language.tir.op.cos>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`cosh <tilelang.language.tir.op.cosh>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`acos <tilelang.language.tir.op.acos>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`acosh <tilelang.language.tir.op.acosh>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`sin <tilelang.language.tir.op.sin>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`sinh <tilelang.language.tir.op.sinh>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`asin <tilelang.language.tir.op.asin>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`asinh <tilelang.language.tir.op.asinh>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`atan <tilelang.language.tir.op.atan>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`atanh <tilelang.language.tir.op.atanh>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`atan2 <tilelang.language.tir.op.atan2>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`sqrt <tilelang.language.tir.op.sqrt>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`rsqrt <tilelang.language.tir.op.rsqrt>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`clz <tilelang.language.tir.op.clz>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`floor <tilelang.language.tir.op.floor>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`ceil <tilelang.language.tir.op.ceil>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`trunc <tilelang.language.tir.op.trunc>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`abs <tilelang.language.tir.op.abs>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`bitwise_and <tilelang.language.tir.op.bitwise_and>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`bitwise_not <tilelang.language.tir.op.bitwise_not>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`bitwise_or <tilelang.language.tir.op.bitwise_or>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`bitwise_xor <tilelang.language.tir.op.bitwise_xor>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`nearbyint <tilelang.language.tir.op.nearbyint>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`nextafter <tilelang.language.tir.op.nextafter>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`hypot <tilelang.language.tir.op.hypot>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`copysign <tilelang.language.tir.op.copysign>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`ldexp <tilelang.language.tir.op.ldexp>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`likely <tilelang.language.tir.op.likely>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`isnan <tilelang.language.tir.op.isnan>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`isnullptr <tilelang.language.tir.op.isnullptr>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`isfinite <tilelang.language.tir.op.isfinite>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`isinf <tilelang.language.tir.op.isinf>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`popcount <tilelang.language.tir.op.popcount>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`q_multiply_shift <tilelang.language.tir.op.q_multiply_shift>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`q_multiply_shift_per_axis "
+"<tilelang.language.tir.op.q_multiply_shift_per_axis>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`shift_left <tilelang.language.tir.op.shift_left>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`shift_right <tilelang.language.tir.op.shift_right>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`fmod <tilelang.language.tir.op.fmod>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`if_then_else <tilelang.language.tir.op.if_then_else>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`truncdiv <tilelang.language.tir.op.truncdiv>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`truncmod <tilelang.language.tir.op.truncmod>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`floordiv <tilelang.language.tir.op.floordiv>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`floormod <tilelang.language.tir.op.floormod>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`ceildiv <tilelang.language.tir.op.ceildiv>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`TVMBackendAllocWorkspace "
+"<tilelang.language.tir.op.TVMBackendAllocWorkspace>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`TVMBackendFreeWorkspace "
+"<tilelang.language.tir.op.TVMBackendFreeWorkspace>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`anylist_getitem <tilelang.language.tir.op.anylist_getitem>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`anylist_resetitem <tilelang.language.tir.op.anylist_resetitem>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`anylist_setitem_call_packed "
+"<tilelang.language.tir.op.anylist_setitem_call_packed>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ""
+":py:obj:`anylist_setitem_call_cpacked "
+"<tilelang.language.tir.op.anylist_setitem_call_cpacked>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:118:<autosummary>:1
+msgid ":py:obj:`vscale <tilelang.language.tir.op.vscale>`\\"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:120
+msgid "Functions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`extract_lane <tilelang.language.tir.op.extract_lane>`\\ \\"
+"(vector\\, lane\\[\\, span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:353
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Extract one scalar lane from a fixed-width vector expression."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`call_intrin <tilelang.language.tir.op.call_intrin>`\\ \\(dtype\\, "
+"func\\_name\\, \\*args\\[\\, annotations\\, span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:368
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Build expression by calling an intrinsic function."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`call_pure_extern <tilelang.language.tir.op.call_pure_extern>`\\ \\"
+"(dtype\\, func\\_name\\, \\*args\\[\\, span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:388
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Build expression by calling a pure extern function."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`call_extern <tilelang.language.tir.op.call_extern>`\\ \\(dtype\\, "
+"func\\_name\\, \\*args\\[\\, span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:405
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Build expression by calling a extern function."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`tvm_access_ptr <tilelang.language.tir.op.tvm_access_ptr>`\\ \\"
+"(ptype\\, data\\, offset\\, extent\\, rw\\_mask\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:422
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Get head access address with memory access pattern info"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`ptx_cp_async <tilelang.language.tir.op.ptx_cp_async>`\\ \\"
+"(dst\\_access\\_ptr\\, src\\_access\\_ptr\\, num\\_elems\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+"TVM intrinsic for ptx async copy from global to shared memory using cp.async"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`ptx_arrive_barrier_expect_tx "
+"<tilelang.language.tir.op.ptx_arrive_barrier_expect_tx>`\\ \\"
+"(barrier\\_id\\, byte\\_count\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+"TVM intrinsic for ptx barrier arrival with expect tx using "
+"mbarrier.arrive.expect_tx"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`infinity <tilelang.language.tir.op.infinity>`\\ \\(dtype\\[\\, "
+"span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:500
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "infinity value of dtype"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`reinterpret <tilelang.language.tir.op.reinterpret>`\\ \\(value\\, "
+"dtype\\[\\, span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:513
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Reinterpret cast a value to dtype."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`round <tilelang.language.tir.op.round>`\\ \\(x\\[\\, "
+"rounding\\_mode\\, span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:528
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Round elements of the array to the nearest integer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`pow_of_int <tilelang.language.tir.op.pow_of_int>`\\ \\(x\\, y\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:545
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "Fast power operation than pow(float, float)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid ""
+":py:obj:`pow <tilelang.language.tir.op.pow>`\\ \\(x\\, y\\[\\, span\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:555
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:137:<autosummary>:1
+msgid "x power y"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:139
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:355
+msgid "The vector expression to extract from."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:357
+msgid "The zero-based lane index. The index must be known at compile time."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:359
+msgid "The location of this expression in the source code."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:362
+msgid "**result** -- A scalar expression with the vector's element dtype."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:370
+msgid ""
+"Intrinsics can be overloaded with multiple data types via the intrinsic "
+"translation rule."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:373
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:390
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:407
+msgid "The data type of the result."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:375
+msgid "The intrinsic function name."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:377
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:394
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:411
+msgid "Positional arguments."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:379
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:396
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:413
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:504
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:519
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:536
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:561
+msgid "The location of this operator in the source code."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:382
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:399
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:416
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:435
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:461
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:494
+msgid "**call** -- The call expression."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:392
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:409
+msgid "The extern function name."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:424
+msgid "The data type of pointer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:426
+msgid "The data of pointer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:428
+msgid "The offset of pointer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:430
+msgid "The extent of pointer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:432
+msgid "The read write mask."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:441
+msgid ""
+"TVM intrinsic for ptx async copy from global to shared memory using cp.async "
+"https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#data-"
+"movement-and-conversion-instructions-cp-async"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:444
+msgid ""
+"The destination (shared memory) access pointer created by tvm_access_ptr. "
+"Should include pointer, offset, extent, and write access flag (rw_mask=2)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:447
+msgid ""
+"The source (global memory) access pointer created by tvm_access_ptr. Should "
+"include pointer, offset, extent, and read access flag (rw_mask=1)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:450
+msgid ""
+"The number of logical elements to copy.  For TileLang's ``tl.ptx_cp_async`` "
+"frontend op, the final PTX byte width is derived later from ``num_elems * "
+"element_bits(access_ptr)`` and must eventually land on a legal ``cp.async`` "
+"width of 4, 8, or 16 bytes."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:450
+msgid "The number of logical elements to copy."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:452
+msgid ""
+"For TileLang's ``tl.ptx_cp_async`` frontend op, the final PTX byte width is "
+"derived later from ``num_elems * element_bits(access_ptr)`` and must "
+"eventually land on a legal ``cp.async`` width of 4, 8, or 16 bytes."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:456
+msgid ""
+"Optional predicate condition for conditional cp.async. When provided, the "
+"copy will only be performed if the predicate evaluates to true. Otherwise, "
+"the destination will be filled with zeros (default behavior of cp.async)."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:465
+msgid "Examples"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:484
+msgid ""
+"TVM intrinsic for ptx barrier arrival with expect tx using "
+"mbarrier.arrive.expect_tx https://docs.nvidia.com/cuda/parallel-thread-"
+"execution/index.html#parallel-synchronization-and-communication-instructions-"
+"mbarrier-arrive https://docs.nvidia.com/cuda/parallel-thread-execution/"
+"index.html#parallel-synchronization-and-communication-instructions-mbarrier-"
+"expect-tx-operation"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:488
+msgid "The ID of the barrier shared memory pointer."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:490
+msgid ""
+"Increases the tx count of the mbarrier object to track completion of "
+"additional async transactions."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:502
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:517
+msgid "The data type."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:507
+msgid "**value** -- The infinity value of dtype."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:515
+msgid "The input value."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:522
+msgid "**value** -- The reinterpret cast value of dtype."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:530
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:557
+msgid "Input argument."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:532
+msgid ""
+"Rounding mode to use. Supported values are ``\"ties-to-even\"`` and ``\"ties-"
+"away-from-zero\"``. ``\"ties-to-even\"`` is the default and matches the "
+"existing TileLang/TVM semantics."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:539
+msgid "**y** -- The result."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:547
+msgid "Base value"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:549
+msgid "Exponent value"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:559
+msgid "The exponent"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/tir/op/index.rst:564
+msgid "**z** -- The result."
+msgstr ""

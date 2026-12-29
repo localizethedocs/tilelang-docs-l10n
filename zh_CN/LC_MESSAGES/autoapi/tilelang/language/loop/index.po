@@ -1,0 +1,321 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025-2025, Tile Lang Contributors
+# This file is distributed under the same license as the TileLang <br> package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TileLang <br> 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 05:14+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:2
+msgid "tilelang.language.loop"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:8
+msgid "Loop related language interfaces in TileLang."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:13
+msgid "Functions"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`Parallel <tilelang.language.loop.Parallel>`\\ \\(\\*extents\\[\\, "
+"coalesced\\_width\\, loop\\_layout\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:33
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "Tools to construct nested parallel for loop."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`Persistent <tilelang.language.loop.Persistent>`\\ \\(domain\\, "
+"wave\\_size\\, index\\[\\, group\\_size\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:80
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "Tools to construct persistent for loop."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`Pipelined <tilelang.language.loop.Pipelined>`\\ \\(start\\[\\, "
+"stop\\, num\\_stages\\, order\\, stage\\, ...\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:97
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "Tools to construct pipelined for loop."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`serial <tilelang.language.loop.serial>`\\ \\(start\\[\\, stop\\, "
+"step\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:153
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "The serial For statement."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`unroll <tilelang.language.loop.unroll>`\\ \\(start\\[\\, stop\\, "
+"step\\, explicit\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:170
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "The unrolled For statement."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`Serial <tilelang.language.loop.Serial>`\\ \\(start\\[\\, stop\\, "
+"step\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:191
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "Alias of T.serial."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`Unroll <tilelang.language.loop.Unroll>`\\ \\(start\\[\\, stop\\, "
+"step\\, explicit\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:196
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "Alias of T.unroll."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`vectorized <tilelang.language.loop.vectorized>`\\ \\(start\\[\\, "
+"stop\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:201
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "The vectorized For statement."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid ""
+":py:obj:`Vectorized <tilelang.language.loop.Vectorized>`\\ \\(start\\[\\, "
+"stop\\, annotations\\]\\)"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:216
+#: ../../../autoapi/tilelang/language/loop/index.rst:27:<autosummary>:1
+msgid "Alias of T.vectorized."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:29
+msgid "Module Contents"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:34
+msgid "This can be used to create element-wise tensor expression."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:36
+msgid "The extents of the iteration."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:38
+msgid "The coalesced width of the parallel loop."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:40
+msgid ""
+"A layout annotation for the parallel loop nest, expressed as a "
+"``T.Fragment``. When provided, it is attached as the "
+"``\"parallel_loop_layout\"`` annotation on the outermost parallel loop. For "
+"a k-dimensional ``T.Parallel(...)`` nest, the fragment's ``InputDim`` must "
+"equal ``k``."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:46
+msgid ""
+"Optional user-provided loop annotations attached to the outermost generated "
+"parallel loop. Backend hints ride through this dict; the CUDA dialect "
+"(``tilelang.cuda.language.Parallel``) exposes ``prefer_async`` (PTX cp.async "
+"rewrite) as a typed keyword instead."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:56
+msgid ""
+"layout inference. For a nested parallel nest, this annotation must live on "
+"the outermost loop; inner parallel loops must not carry the layout "
+"annotation themselves."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:59
+#: ../../../autoapi/tilelang/language/loop/index.rst:60
+msgid "``InputDim == k``."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:61
+#: ../../../autoapi/tilelang/language/loop/index.rst:62
+msgid "inner loops, or mismatched ``InputDim``) cause a compilation error."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:74
+#: ../../../autoapi/tilelang/language/loop/index.rst:147
+#: ../../../autoapi/tilelang/language/loop/index.rst:164
+#: ../../../autoapi/tilelang/language/loop/index.rst:185
+#: ../../../autoapi/tilelang/language/loop/index.rst:210
+msgid "**res** -- The ForFrame."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:82
+msgid "The list of dominators."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:84
+msgid "The wave size."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:86
+msgid "The tile index in one wave."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:88
+msgid "The group size."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:90
+msgid ""
+"The number of pipeline stages for double buffering. If 0, pipeline is "
+"disabled."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:99
+#: ../../../autoapi/tilelang/language/loop/index.rst:155
+#: ../../../autoapi/tilelang/language/loop/index.rst:172
+#: ../../../autoapi/tilelang/language/loop/index.rst:203
+msgid "The minimum value of iteration."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:101
+#: ../../../autoapi/tilelang/language/loop/index.rst:157
+#: ../../../autoapi/tilelang/language/loop/index.rst:174
+#: ../../../autoapi/tilelang/language/loop/index.rst:205
+msgid "The maximum value of iteration."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:103
+msgid ""
+"The max number of buffer used between pipeline producers and consumers. For "
+"compiler-inferred pipelines, if ``num_stages`` is 0, pipeline will not be "
+"enabled. For manually scheduled pipelines, prefer specifying ``order`` and "
+"``stage`` without ``num_stages``; the pipeline depth is inferred as "
+"``max(stage) + 1``."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:109
+msgid ""
+"Optional manual emission order for scheduled statements in the loop body. "
+"This list should describe executable pipeline statements such as copies, "
+"fills, GEMMs, reductions, stores, waits, or commits."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:113
+msgid ""
+"Optional manual pipeline stage for each scheduled statement in the loop "
+"body. The list is aligned with ``order`` and follows the same statement "
+"counting rule."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:117
+msgid "Additional loop annotations."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:121
+msgid "Notes"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:122
+msgid ""
+"Replayable scalar ``Bind`` statements created by local aliases are not "
+"scheduled pipeline operations and should not consume entries in ``order`` or "
+"``stage``. For example, in the body below only the copy and store need "
+"annotation entries; ``base`` is replayed automatically at each use:"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:127
+msgid ""
+"for i in T.Pipelined(n, order=[1, 0], stage=[0, 1]):\n"
+"    base: T.int32 = i * block\n"
+"    T.copy(A[base], shared)\n"
+"    T.copy(shared, B[base])"
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:134
+msgid ""
+"A replayable ``Bind`` may also read a buffer that is not written by the "
+"pipeline body, such as ``idx = Ids[i]``. If a ``Bind`` reads a buffer that "
+"is written inside the same pipeline body, it is kept as a scheduled "
+"statement because the load has a pipeline dependency and cannot be freely "
+"replayed."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:140
+msgid ""
+"Older code that included replayable scalar ``Bind`` entries in ``order``/"
+"``stage`` is accepted for compatibility, but those entries are ignored by "
+"the pipeline passes. New code should annotate only the scheduled statements. "
+"Avoid setting ``num_stages`` together with manual ``order``/``stage`` unless "
+"you intentionally need an explicit depth override."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:159
+#: ../../../autoapi/tilelang/language/loop/index.rst:176
+msgid "The step size of the iteration."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:161
+#: ../../../autoapi/tilelang/language/loop/index.rst:207
+msgid "The optional annotations of the For statement."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:178
+msgid "Whether to explicitly unroll the loop."
+msgstr ""
+
+#: ../../../autoapi/tilelang/language/loop/index.rst:180
+msgid ""
+"The optional annotations of the For statement. The CUDA dialect "
+"(``tilelang.cuda.language.unroll``) additionally exposes ``unroll_factor`` "
+"(``#pragma unroll N``, honored by CUDA codegen only)."
+msgstr ""
