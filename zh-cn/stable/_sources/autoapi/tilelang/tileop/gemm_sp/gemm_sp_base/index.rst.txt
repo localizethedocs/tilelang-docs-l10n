@@ -1,0 +1,146 @@
+tilelang.tileop.gemm_sp.gemm_sp_base
+====================================
+
+.. py:module:: tilelang.tileop.gemm_sp.gemm_sp_base
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.tileop.gemm_sp.gemm_sp_base.GemmSPBase
+
+
+Module Contents
+---------------
+
+.. py:class:: GemmSPBase
+
+   .. py:attribute:: gemm_sp_node
+      :type:  tvm.ir.base.Node
+
+
+   .. py:method:: infer_layout(target, thread_nums)
+      :abstractmethod:
+
+
+
+   .. py:method:: lower(layout_map, target, thread_bounds, thread_index)
+      :abstractmethod:
+
+
+
+   .. py:method:: is_gemm_ss()
+
+
+   .. py:method:: is_gemm_sr()
+
+
+   .. py:method:: is_gemm_rs()
+
+
+   .. py:method:: is_gemm_rr()
+
+
+   .. py:property:: M
+      :type: int
+
+
+
+   .. py:property:: N
+      :type: int
+
+
+
+   .. py:property:: K
+      :type: int
+
+
+
+   .. py:property:: trans_A
+      :type: bool
+
+
+
+   .. py:property:: trans_B
+      :type: bool
+
+
+
+   .. py:property:: trans_E
+      :type: bool
+
+
+
+   .. py:property:: e_dtype
+      :type: str
+
+
+
+   .. py:property:: a_dtype
+
+
+   .. py:property:: b_dtype
+
+
+   .. py:property:: accum_dtype
+      :type: str
+
+
+
+   .. py:property:: A
+      :type: tvm.tirx.Buffer
+
+
+
+   .. py:property:: E
+      :type: tvm.tirx.Buffer
+
+
+
+   .. py:property:: B
+      :type: tvm.tirx.Buffer
+
+
+
+   .. py:property:: C
+      :type: tvm.tirx.Buffer
+
+
+
+   .. py:property:: ARegion
+      :type: tvm.tirx.PrimExpr
+
+
+
+   .. py:property:: ERegion
+      :type: tvm.tirx.PrimExpr
+
+
+
+   .. py:property:: BRegion
+      :type: tvm.tirx.PrimExpr
+
+
+
+   .. py:property:: CRegion
+      :type: tvm.tirx.PrimExpr
+
+
+
+   .. py:property:: clear_accum
+      :type: bool
+
+
+
+   .. py:property:: wg_wait
+      :type: int
+
+
+
+   .. py:property:: policy
+      :type: tilelang.ir.GemmSPWarpPolicy
+
+
+

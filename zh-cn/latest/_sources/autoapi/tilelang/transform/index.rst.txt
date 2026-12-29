@@ -1,0 +1,445 @@
+tilelang.transform
+==================
+
+.. py:module:: tilelang.transform
+
+.. autoapi-nested-parse::
+
+   Wrapping transformations.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /autoapi/tilelang/transform/add_bufstore_wrapper/index
+   /autoapi/tilelang/transform/decouple_type_cast/index
+   /autoapi/tilelang/transform/disable_pipeline_for_irregular_loop/index
+   /autoapi/tilelang/transform/hoist_broadcast_values/index
+   /autoapi/tilelang/transform/pass_config/index
+   /autoapi/tilelang/transform/simplify/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.transform.DEFAULT_SIMT_THREADS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.transform.get_pass_context
+   tilelang.transform.PipelinePlanning
+   tilelang.transform.LayoutInference
+   tilelang.transform.LowerTileOp
+   tilelang.transform.InjectSoftwarePipeline
+   tilelang.transform.LegalizeNegativeIndex
+   tilelang.transform.InjectAssumes
+   tilelang.transform.VerifyParallelLoop
+   tilelang.transform.VerifyBufferInit
+   tilelang.transform.ThreadSync
+   tilelang.transform.IfStmtBinding
+   tilelang.transform.MergeIfStmt
+   tilelang.transform.LoopUnswitching
+   tilelang.transform.LegalizeVectorizedLoop
+   tilelang.transform.LegalizeSafeMemoryAccess
+   tilelang.transform.LowerAccessPtr
+   tilelang.transform.MakePackedAPI
+   tilelang.transform.MaterializeKernelLaunch
+   tilelang.transform.AnnotateDeviceRegions
+   tilelang.transform.SplitHostDevice
+   tilelang.transform.AnnotateReadOnlyParams
+   tilelang.transform.VectorizeLoop
+   tilelang.transform.ConfigIndexBitwidth
+   tilelang.transform.FlattenBuffer
+   tilelang.transform.MergeSharedMemoryAllocations
+   tilelang.transform.PlanAndUpdateBufferAllocationLocation
+   tilelang.transform.HoistGlobalBufferAllocations
+   tilelang.transform.HoistNonRestrictParams
+   tilelang.transform.StorageRewrite
+   tilelang.transform.LowerOpaqueBlock
+   tilelang.transform.LowerThreadAllreduce
+   tilelang.transform.LowerIntrin
+   tilelang.transform.LowerDeviceKernelLaunch
+   tilelang.transform.CanonicalizeLegacyReducer
+   tilelang.transform.VerifyReducerEpoch
+   tilelang.transform.ReducerPlanAndMaterialize
+   tilelang.transform.VerifyReducerConsumed
+   tilelang.transform.UnrollLoop
+
+
+Package Contents
+----------------
+
+.. py:function:: get_pass_context()
+
+   Get the current pass context
+
+
+.. py:function:: PipelinePlanning()
+
+   infer the fragment/shared memory layout
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LayoutInference()
+
+   LayoutInference
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LowerTileOp()
+
+   LowerTileOp
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: InjectSoftwarePipeline()
+
+   InjectSoftwarePipeline
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LegalizeNegativeIndex()
+
+   Legalize negative indices in buffer loads.
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: InjectAssumes()
+
+   Inject Assumes for natural shape boundary conditions. And convert Assumes in Evaluate(Call(...)) form
+   (tvm builtin assume call) to AttrNode form.
+
+   Returns:
+   -------
+   fpass : tvm.transform.Pass
+       The result pass
+
+
+.. py:function:: VerifyParallelLoop()
+
+   VerifyParallelLoop
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: VerifyBufferInit()
+
+   Warn when a non-global-scope buffer is read before anything writes it.
+
+   :returns: **fpass** -- The registered pass. It inspects the IR and returns it unchanged.
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: ThreadSync(storage_scope)
+
+   Insert sync between parallel read/write of shared buffers.
+
+   :param storage_scope: The target storage scope, or scopes to process in order. When several
+                         scopes are supplied, partial-sync barrier IDs are assigned after all
+                         scopes have been processed, allowing the same thread group to reuse an
+                         ID across scopes.
+   :type storage_scope: str or sequence of str
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: IfStmtBinding()
+
+   IfStmtBinding
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: MergeIfStmt()
+
+   MergeIfStmt
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LoopUnswitching()
+
+   LoopUnswitching: Hoist loop-invariant if statements out of loops.
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LegalizeVectorizedLoop()
+
+   LegalizeLoopVectorize
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LegalizeSafeMemoryAccess()
+
+   LegalizeLoopVectorize
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LowerAccessPtr()
+
+   Lower TileLang frontend `tl.access_ptr` to `tir.builtin.tvm_access_ptr`.
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: MakePackedAPI()
+
+   MakePackedAPI
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:data:: DEFAULT_SIMT_THREADS
+   :value: 128
+
+
+.. py:function:: MaterializeKernelLaunch(lower_thread_binding = True, default_threads = DEFAULT_SIMT_THREADS, unsupported_annotations = None, *, lower_grid_binding = None, launch_dim_tags = None)
+
+   Materialize the target-neutral kernel launch nest emitted by T.Kernel
+   into a backend-specific form. Each backend pipeline decides the mode for
+   itself; this is where the target-dependent parts of a launch (whether a
+   program-index space exists, whether threads exist and how many run by
+   default) are decided.
+
+   :param lower_thread_binding: If True (SIMT backends, e.g. CUDA/ROCm/Metal), bind the thread
+                                placeholders as threadIdx.* thread_extent scopes.
+                                If False (backends without SIMT, e.g. CPU and Ascend), drop the thread
+                                placeholders. A body that references a thread index is rejected on such
+                                targets. Ascend pairs this with ``lower_grid_binding=True``: its NPU
+                                launch is a real 1-D core grid, while thread domains only exist inside
+                                ``T.SimtVF``, which emits its own thread scopes below the launch nest.
+   :type lower_thread_binding: bool
+   :param default_threads: Thread-block extents used by SIMT backends when T.Kernel was called
+                           without ``threads=``. Ignored when ``lower_thread_binding`` is False.
+                           None means the backend has no default and ``threads=`` is required.
+   :type default_threads: int | list[int] | tuple | None
+   :param unsupported_annotations: Launch annotations (keys on the ``tilelang_root`` block, e.g.
+                                   ``cluster_dims``) that have no meaning on this backend. A launch
+                                   carrying one is rejected here instead of being silently ignored by
+                                   later passes.
+   :type unsupported_annotations: list[str] | None
+   :param lower_grid_binding: Keyword-only. If True (targets with a real block/core-level launch,
+                              e.g. CUDA, Ascend), lower the launch loops (blockIdx.* grid axes and
+                              any tag in ``launch_dim_tags``) into thread_extent AttrStmts carrying
+                              each loop's own thread tag.
+                              If False (targets with no program-index space, e.g. CPU), lower those
+                              loops into plain serial For loops.
+                              If None (the default), follow ``lower_thread_binding``: a backend with
+                              SIMT threads has a program-index space too, and a backend without them
+                              has none. Pass this explicitly to decouple the two, as Ascend does.
+   :type lower_grid_binding: bool | None
+   :param launch_dim_tags: Keyword-only. Extra thread_binding tags that belong to the launch
+                           nest rather than to the thread domain, so a backend can extend the
+                           launch vocabulary without this pass knowing about it. Ascend passes
+                           ``["cthread"]`` for ``T.MixedKernel``'s sub-block-id dimension.
+   :type launch_dim_tags: list[str] | None
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: AnnotateDeviceRegions()
+
+   AnnotateDeviceRegions
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: SplitHostDevice()
+
+   Split host/device functions even for empty kernels.
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: AnnotateReadOnlyParams()
+
+   Annotate read-only handle parameters for PrimFuncs.
+
+   Adds attribute `tl.readonly_param_indices` listing param indices that are
+   never written, enabling CUDA codegen to emit `const` qualifiers to unlock
+   read-only cache loads.
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: VectorizeLoop(enable_vectorize = True)
+
+   VectorizeLoop
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: ConfigIndexBitwidth()
+
+   Config index bitwidth.
+
+   :returns: * **fpass** (*tvm.transform.Pass*) -- The result pass
+             * *----*
+
+
+.. py:function:: FlattenBuffer()
+
+   FlattenBuffer
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: MergeSharedMemoryAllocations(enable_aggressive_merge = False, align_bytes = 16, disable_reuse = False)
+
+   MergeSharedMemoryAllocations
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: PlanAndUpdateBufferAllocationLocation()
+
+   Plan and update buffer allocation locations within PrimFuncs.
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: HoistGlobalBufferAllocations()
+
+   Hoist global buffer allocations to the top of the block (host side).
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: HoistNonRestrictParams()
+
+.. py:function:: StorageRewrite()
+
+   StorageRewrite
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: LowerOpaqueBlock()
+
+   LowerOpaqueBlock
+
+
+.. py:function:: LowerThreadAllreduce()
+
+   LowerThreadAllreduce
+
+
+.. py:function:: LowerIntrin()
+
+   LowerIntrin
+
+
+.. py:function:: LowerDeviceKernelLaunch()
+
+   Create and return a transform pass that lowers device kernel launch constructs to target-specific IR.
+
+   This pass transforms high-level device kernel launch and related intrinsics into lower-level
+   IR suitable for backend code generation and device-side lowering.
+
+   :returns: The transform pass that performs device kernel launch lowering.
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: CanonicalizeLegacyReducer()
+
+   Rewrite legacy (v1) reducer syntax into first-class reducer v2 ops.
+
+   Deprecation shim: ``T.clear`` + read-modify-write stores + in-place
+   ``T.finalize_reducer(acc)`` become ``reducer_init``/``reducer_update``/
+   out-of-place finalize with a fresh destination fragment. Unrecognized
+   access patterns are compile errors, never silently accepted.
+
+   :returns: The canonicalization pass.
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: VerifyReducerEpoch()
+
+   Verify lifecycle and access rules of reducer v2 epochs.
+
+   Enforces that every ``T.alloc_reducer`` has exactly one
+   ``T.reducer_init``, updates only inside ``T.Parallel`` between init and
+   finalize, exactly one out-of-place ``T.finalize_reducer(acc, dst)``, and
+   no ordinary reads/writes/aliasing of the reducer handle.
+
+   :returns: The verification pass.
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: ReducerPlanAndMaterialize()
+
+   Plan physical storage/communication for reducer v2 epochs.
+
+   Runs after LayoutInference (loop layouts are read-only inputs) and
+   materializes the first-class reducer ops into ordinary fragment storage,
+   guarded read-modify-write updates, and an explicit finalize plan.
+
+   :returns: The planning/materialization pass.
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: VerifyReducerConsumed()
+
+   Assert no reducer v2 construct survives past materialization.
+
+   :returns: The verification pass.
+   :rtype: tvm.transform.Pass
+
+
+.. py:function:: UnrollLoop()
+
+   Unroll loops as in Halide pipeline.
+
+   This pass unrolls loops based on configuration options including:
+   - auto_max_step: Threshold of number of steps to be automatically unrolled
+   - auto_max_depth: Maximum nested level of loops that can be automatically unrolled
+   - auto_max_extent: Maximum extent of loop that will be unrolled
+   - explicit_unroll: Whether to explicitly unroll instead of setting a pragma
+   - unroll_local_access: Whether to always unroll local access
+
+   :returns: **fpass** -- The result pass
+   :rtype: tvm.transform.Pass
+
+

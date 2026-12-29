@@ -1,0 +1,83 @@
+tilelang.contrib.cutedsl.threadblock_swizzle
+============================================
+
+.. py:module:: tilelang.contrib.cutedsl.threadblock_swizzle
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.contrib.cutedsl.threadblock_swizzle.dim3
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.contrib.cutedsl.threadblock_swizzle.ThreadIdx
+   tilelang.contrib.cutedsl.threadblock_swizzle.BlockIdx
+   tilelang.contrib.cutedsl.threadblock_swizzle.GridDim
+   tilelang.contrib.cutedsl.threadblock_swizzle.rasterization2DRow
+   tilelang.contrib.cutedsl.threadblock_swizzle.rasterization2DColumn
+   tilelang.contrib.cutedsl.threadblock_swizzle.rasterization2DRowWithCluster
+   tilelang.contrib.cutedsl.threadblock_swizzle.rasterization2DColumnWithCluster
+
+
+Module Contents
+---------------
+
+.. py:class:: dim3
+
+   Three-dimensional CUDA index tuple.
+
+
+   .. py:attribute:: x
+      :type:  int
+
+
+   .. py:attribute:: y
+      :type:  int
+
+
+   .. py:attribute:: z
+      :type:  int
+
+
+.. py:function:: ThreadIdx()
+
+   Return the current CUDA thread index.
+
+
+.. py:function:: BlockIdx()
+
+   Return the current CUDA block index.
+
+
+.. py:function:: GridDim()
+
+   Return the CUDA grid dimensions.
+
+
+.. py:function:: rasterization2DRow(panel_width)
+
+   Map block indices to row-major swizzled rasterization coordinates.
+
+
+.. py:function:: rasterization2DColumn(panel_width)
+
+   Map block indices to column-major swizzled rasterization coordinates.
+
+
+.. py:function:: rasterization2DRowWithCluster(panel_width, cluster_dim_x)
+
+   Row-major swizzle at cluster granularity while preserving intra-cluster x rank.
+
+
+.. py:function:: rasterization2DColumnWithCluster(panel_width, cluster_dim_x)
+
+   Column-major swizzle at cluster granularity while preserving intra-cluster x rank.
+
+

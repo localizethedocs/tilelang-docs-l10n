@@ -1,0 +1,179 @@
+tilelang.metal.intrinsics.metal_macro_generator
+===============================================
+
+.. py:module:: tilelang.metal.intrinsics.metal_macro_generator
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.metal.intrinsics.metal_macro_generator.OPERAND_LEFT
+   tilelang.metal.intrinsics.metal_macro_generator.OPERAND_RIGHT
+   tilelang.metal.intrinsics.metal_macro_generator.OPERAND_DEST
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.metal.intrinsics.metal_macro_generator.MPSIntrinEmitter
+
+
+Module Contents
+---------------
+
+.. py:data:: OPERAND_LEFT
+   :value: 0
+
+
+.. py:data:: OPERAND_RIGHT
+   :value: 1
+
+
+.. py:data:: OPERAND_DEST
+   :value: 2
+
+
+.. py:class:: MPSIntrinEmitter(a_dtype = 'float16', b_dtype = 'float16', accum_dtype = 'float32', a_transposed = False, b_transposed = False, block_row_warps = 1, block_col_warps = 1, warp_row_tiles = 8, warp_col_tiles = 8, chunk = 32, thread_var = None, a_stride_override = None, b_stride_override = None, inner_k_steps = 1, use_cooperative_tensor = True)
+
+   Metal simdgroup/cooperative tensor intrinsic emitter for GEMM operations.
+
+
+   .. py:attribute:: WARP_SIZE
+      :value: 32
+
+
+
+   .. py:attribute:: a_dtype
+      :value: 'float16'
+
+
+
+   .. py:attribute:: b_dtype
+      :value: 'float16'
+
+
+
+   .. py:attribute:: accum_dtype
+      :value: 'float32'
+
+
+
+   .. py:attribute:: a_transposed
+      :value: False
+
+
+
+   .. py:attribute:: b_transposed
+      :value: False
+
+
+
+   .. py:attribute:: block_row_warps
+      :value: 1
+
+
+
+   .. py:attribute:: block_col_warps
+      :value: 1
+
+
+
+   .. py:attribute:: warp_row_tiles
+      :value: 8
+
+
+
+   .. py:attribute:: warp_col_tiles
+      :value: 8
+
+
+
+   .. py:attribute:: chunk
+      :value: 32
+
+
+
+   .. py:attribute:: thread_var
+      :value: None
+
+
+
+   .. py:attribute:: a_stride_override
+      :value: None
+
+
+
+   .. py:attribute:: b_stride_override
+      :value: None
+
+
+
+   .. py:attribute:: inner_k_steps
+      :value: 1
+
+
+
+   .. py:attribute:: use_cooperative_tensor
+      :value: True
+
+
+
+   .. py:attribute:: warp_rows
+      :value: 0
+
+
+
+   .. py:attribute:: warp_cols
+      :value: 0
+
+
+
+   .. py:method:: get_thread_binding()
+
+      Return the thread index expression for the current kernel.
+
+
+
+   .. py:method:: ldmatrix_a(A_local_buf, A_shared_buf, ki, k_inner = 0)
+
+      Load matrix A tiles from memory into simdgroup/cooperative tensor buffers.
+
+
+
+   .. py:method:: ldmatrix_b(B_local_buf, B_shared_buf, ki, k_inner = 0)
+
+      Load matrix B tiles from memory into simdgroup/cooperative tensor buffers.
+
+
+
+   .. py:method:: mma(A_local_buf, B_local_buf, C_local_buf, k_inner = 0)
+
+      Perform matrix multiply-accumulate: C += A * B.
+
+
+
+   .. py:method:: simdgroup_copy(C_simd_buf, C_dst, is_store=True)
+
+      Copy between register-backed Metal matrix buffers and memory.
+
+
+
+   .. py:method:: make_cooperative_tensor_store_layout(local_buf)
+
+
+   .. py:method:: simd_store(C_simd_buf, C_dst)
+
+      Store simdgroup/cooperative tensor local buffer to memory.
+
+
+
+   .. py:method:: simd_load(C_simd_buf, C_src)
+
+      Load memory into simdgroup/cooperative tensor local buffer.
+
+
+

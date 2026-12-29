@@ -1,0 +1,84 @@
+tilelang.backend.execution_backend
+==================================
+
+.. py:module:: tilelang.backend.execution_backend
+
+.. autoapi-nested-parse::
+
+   Execution backend policy value type.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.backend.execution_backend.TargetPredicate
+   tilelang.backend.execution_backend.AvailabilityCheck
+   tilelang.backend.execution_backend.KernelCallable
+   tilelang.backend.execution_backend.CallableWrapper
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.backend.execution_backend.ExecutionBackendSpec
+
+
+Module Contents
+---------------
+
+.. py:data:: TargetPredicate
+
+.. py:data:: AvailabilityCheck
+
+.. py:data:: KernelCallable
+
+.. py:data:: CallableWrapper
+
+.. py:class:: ExecutionBackendSpec
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: is_available
+      :type:  AvailabilityCheck
+
+
+   .. py:attribute:: supports_target
+      :type:  TargetPredicate | None
+      :value: None
+
+
+
+   .. py:attribute:: enable_host_codegen
+      :type:  bool
+      :value: False
+
+
+
+   .. py:attribute:: enable_device_compile
+      :type:  bool
+      :value: False
+
+
+
+   .. py:attribute:: supports_callee_allocated_outputs
+      :type:  bool
+      :value: False
+
+
+
+   .. py:attribute:: wrap_callable
+      :type:  CallableWrapper | None
+      :value: None
+
+
+
+   .. py:method:: matches(target)
+
+

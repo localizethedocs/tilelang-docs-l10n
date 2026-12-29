@@ -1,0 +1,567 @@
+tilelang.language.tir.op
+========================
+
+.. py:module:: tilelang.language.tir.op
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.language.tir.op.call_packed
+   tilelang.language.tir.op.call_cpacked
+   tilelang.language.tir.op.call_packed_lowered
+   tilelang.language.tir.op.call_cpacked_lowered
+   tilelang.language.tir.op.call_llvm_intrin
+   tilelang.language.tir.op.call_llvm_pure_intrin
+   tilelang.language.tir.op.tvm_stack_alloca
+   tilelang.language.tir.op.tvm_stack_make_shape
+   tilelang.language.tir.op.tvm_stack_make_array
+   tilelang.language.tir.op.assume
+   tilelang.language.tir.op.undef
+   tilelang.language.tir.op.start_profile_intrinsic
+   tilelang.language.tir.op.end_profile_intrinsic
+   tilelang.language.tir.op.tvm_tuple
+   tilelang.language.tir.op.tvm_struct_get
+   tilelang.language.tir.op.tvm_struct_set
+   tilelang.language.tir.op.address_of
+   tilelang.language.tir.op.lookup_param
+   tilelang.language.tir.op.tvm_thread_allreduce
+   tilelang.language.tir.op.tvm_thread_invariant
+   tilelang.language.tir.op.tvm_storage_sync
+   tilelang.language.tir.op.tvm_warp_shuffle
+   tilelang.language.tir.op.tvm_warp_shuffle_up
+   tilelang.language.tir.op.tvm_warp_shuffle_down
+   tilelang.language.tir.op.tvm_warp_activemask
+   tilelang.language.tir.op.tvm_throw_last_error
+   tilelang.language.tir.op.tvm_load_matrix_sync
+   tilelang.language.tir.op.tvm_mma_sync
+   tilelang.language.tir.op.tvm_bmma_sync
+   tilelang.language.tir.op.tvm_fill_fragment
+   tilelang.language.tir.op.tvm_store_matrix_sync
+   tilelang.language.tir.op.ptx_commit_group
+   tilelang.language.tir.op.ptx_wait_group
+   tilelang.language.tir.op.ptx_cp_async_barrier
+   tilelang.language.tir.op.ptx_init_barrier_thread_count
+   tilelang.language.tir.op.ptx_arrive_barrier
+   tilelang.language.tir.op.create_barriers
+   tilelang.language.tir.op.vectorlow
+   tilelang.language.tir.op.vectorhigh
+   tilelang.language.tir.op.vectorcombine
+   tilelang.language.tir.op.ret
+   tilelang.language.tir.op.min_value
+   tilelang.language.tir.op.max_value
+   tilelang.language.tir.op.exp
+   tilelang.language.tir.op.exp2
+   tilelang.language.tir.op.exp10
+   tilelang.language.tir.op.erf
+   tilelang.language.tir.op.tanh
+   tilelang.language.tir.op.sigmoid
+   tilelang.language.tir.op.log
+   tilelang.language.tir.op.log2
+   tilelang.language.tir.op.log10
+   tilelang.language.tir.op.log1p
+   tilelang.language.tir.op.tan
+   tilelang.language.tir.op.cos
+   tilelang.language.tir.op.cosh
+   tilelang.language.tir.op.acos
+   tilelang.language.tir.op.acosh
+   tilelang.language.tir.op.sin
+   tilelang.language.tir.op.sinh
+   tilelang.language.tir.op.asin
+   tilelang.language.tir.op.asinh
+   tilelang.language.tir.op.atan
+   tilelang.language.tir.op.atanh
+   tilelang.language.tir.op.atan2
+   tilelang.language.tir.op.sqrt
+   tilelang.language.tir.op.rsqrt
+   tilelang.language.tir.op.clz
+   tilelang.language.tir.op.floor
+   tilelang.language.tir.op.ceil
+   tilelang.language.tir.op.trunc
+   tilelang.language.tir.op.abs
+   tilelang.language.tir.op.bitwise_and
+   tilelang.language.tir.op.bitwise_not
+   tilelang.language.tir.op.bitwise_or
+   tilelang.language.tir.op.bitwise_xor
+   tilelang.language.tir.op.nearbyint
+   tilelang.language.tir.op.nextafter
+   tilelang.language.tir.op.hypot
+   tilelang.language.tir.op.copysign
+   tilelang.language.tir.op.ldexp
+   tilelang.language.tir.op.likely
+   tilelang.language.tir.op.isnan
+   tilelang.language.tir.op.isnullptr
+   tilelang.language.tir.op.isfinite
+   tilelang.language.tir.op.isinf
+   tilelang.language.tir.op.popcount
+   tilelang.language.tir.op.q_multiply_shift
+   tilelang.language.tir.op.q_multiply_shift_per_axis
+   tilelang.language.tir.op.shift_left
+   tilelang.language.tir.op.shift_right
+   tilelang.language.tir.op.fmod
+   tilelang.language.tir.op.if_then_else
+   tilelang.language.tir.op.truncdiv
+   tilelang.language.tir.op.truncmod
+   tilelang.language.tir.op.floordiv
+   tilelang.language.tir.op.floormod
+   tilelang.language.tir.op.ceildiv
+   tilelang.language.tir.op.TVMBackendAllocWorkspace
+   tilelang.language.tir.op.TVMBackendFreeWorkspace
+   tilelang.language.tir.op.anylist_getitem
+   tilelang.language.tir.op.anylist_resetitem
+   tilelang.language.tir.op.anylist_setitem_call_packed
+   tilelang.language.tir.op.anylist_setitem_call_cpacked
+   tilelang.language.tir.op.vscale
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.language.tir.op.extract_lane
+   tilelang.language.tir.op.call_intrin
+   tilelang.language.tir.op.call_pure_extern
+   tilelang.language.tir.op.call_extern
+   tilelang.language.tir.op.tvm_access_ptr
+   tilelang.language.tir.op.ptx_cp_async
+   tilelang.language.tir.op.ptx_arrive_barrier_expect_tx
+   tilelang.language.tir.op.infinity
+   tilelang.language.tir.op.reinterpret
+   tilelang.language.tir.op.round
+   tilelang.language.tir.op.pow_of_int
+   tilelang.language.tir.op.pow
+
+
+Module Contents
+---------------
+
+.. py:data:: call_packed
+
+.. py:data:: call_cpacked
+
+.. py:data:: call_packed_lowered
+
+.. py:data:: call_cpacked_lowered
+
+.. py:data:: call_llvm_intrin
+
+.. py:data:: call_llvm_pure_intrin
+
+.. py:data:: tvm_stack_alloca
+
+.. py:data:: tvm_stack_make_shape
+
+.. py:data:: tvm_stack_make_array
+
+.. py:data:: assume
+
+.. py:data:: undef
+
+.. py:data:: start_profile_intrinsic
+
+.. py:data:: end_profile_intrinsic
+
+.. py:data:: tvm_tuple
+
+.. py:data:: tvm_struct_get
+
+.. py:data:: tvm_struct_set
+
+.. py:data:: address_of
+
+.. py:data:: lookup_param
+
+.. py:data:: tvm_thread_allreduce
+
+.. py:data:: tvm_thread_invariant
+
+.. py:data:: tvm_storage_sync
+
+.. py:data:: tvm_warp_shuffle
+
+.. py:data:: tvm_warp_shuffle_up
+
+.. py:data:: tvm_warp_shuffle_down
+
+.. py:data:: tvm_warp_activemask
+
+.. py:data:: tvm_throw_last_error
+
+.. py:data:: tvm_load_matrix_sync
+
+.. py:data:: tvm_mma_sync
+
+.. py:data:: tvm_bmma_sync
+
+.. py:data:: tvm_fill_fragment
+
+.. py:data:: tvm_store_matrix_sync
+
+.. py:data:: ptx_commit_group
+
+.. py:data:: ptx_wait_group
+
+.. py:data:: ptx_cp_async_barrier
+
+.. py:data:: ptx_init_barrier_thread_count
+
+.. py:data:: ptx_arrive_barrier
+
+.. py:data:: create_barriers
+
+.. py:data:: vectorlow
+
+.. py:data:: vectorhigh
+
+.. py:data:: vectorcombine
+
+.. py:data:: ret
+
+.. py:data:: min_value
+
+.. py:data:: max_value
+
+.. py:data:: exp
+
+.. py:data:: exp2
+
+.. py:data:: exp10
+
+.. py:data:: erf
+
+.. py:data:: tanh
+
+.. py:data:: sigmoid
+
+.. py:data:: log
+
+.. py:data:: log2
+
+.. py:data:: log10
+
+.. py:data:: log1p
+
+.. py:data:: tan
+
+.. py:data:: cos
+
+.. py:data:: cosh
+
+.. py:data:: acos
+
+.. py:data:: acosh
+
+.. py:data:: sin
+
+.. py:data:: sinh
+
+.. py:data:: asin
+
+.. py:data:: asinh
+
+.. py:data:: atan
+
+.. py:data:: atanh
+
+.. py:data:: atan2
+
+.. py:data:: sqrt
+
+.. py:data:: rsqrt
+
+.. py:data:: clz
+
+.. py:data:: floor
+
+.. py:data:: ceil
+
+.. py:data:: trunc
+
+.. py:data:: abs
+
+.. py:data:: bitwise_and
+
+.. py:data:: bitwise_not
+
+.. py:data:: bitwise_or
+
+.. py:data:: bitwise_xor
+
+.. py:data:: nearbyint
+
+.. py:data:: nextafter
+
+.. py:data:: hypot
+
+.. py:data:: copysign
+
+.. py:data:: ldexp
+
+.. py:data:: likely
+
+.. py:data:: isnan
+
+.. py:data:: isnullptr
+
+.. py:data:: isfinite
+
+.. py:data:: isinf
+
+.. py:data:: popcount
+
+.. py:data:: q_multiply_shift
+
+.. py:data:: q_multiply_shift_per_axis
+
+.. py:data:: shift_left
+
+.. py:data:: shift_right
+
+.. py:data:: fmod
+
+.. py:data:: if_then_else
+
+.. py:data:: truncdiv
+
+.. py:data:: truncmod
+
+.. py:data:: floordiv
+
+.. py:data:: floormod
+
+.. py:data:: ceildiv
+
+.. py:data:: TVMBackendAllocWorkspace
+
+.. py:data:: TVMBackendFreeWorkspace
+
+.. py:data:: anylist_getitem
+
+.. py:data:: anylist_resetitem
+
+.. py:data:: anylist_setitem_call_packed
+
+.. py:data:: anylist_setitem_call_cpacked
+
+.. py:data:: vscale
+
+.. py:function:: extract_lane(vector, lane, span = None)
+
+   Extract one scalar lane from a fixed-width vector expression.
+
+   :param vector: The vector expression to extract from.
+   :type vector: PrimExpr
+   :param lane: The zero-based lane index. The index must be known at compile time.
+   :type lane: int or IntImm
+   :param span: The location of this expression in the source code.
+   :type span: Optional[Span]
+
+   :returns: **result** -- A scalar expression with the vector's element dtype.
+   :rtype: PrimExpr
+
+
+.. py:function:: call_intrin(dtype, func_name, *args, annotations=None, span=None)
+
+   Build expression by calling an intrinsic function.
+
+   Intrinsics can be overloaded with multiple data types via
+   the intrinsic translation rule.
+
+   :param dtype: The data type of the result.
+   :type dtype: str
+   :param func_name: The intrinsic function name.
+   :type func_name: str
+   :param args: Positional arguments.
+   :type args: list
+   :param span: The location of this operator in the source code.
+   :type span: Optional[Span]
+
+   :returns: **call** -- The call expression.
+   :rtype: PrimExpr
+
+
+.. py:function:: call_pure_extern(dtype, func_name, *args, span=None)
+
+   Build expression by calling a pure extern function.
+
+   :param dtype: The data type of the result.
+   :type dtype: str
+   :param func_name: The extern function name.
+   :type func_name: str
+   :param args: Positional arguments.
+   :type args: list
+   :param span: The location of this operator in the source code.
+   :type span: Optional[Span]
+
+   :returns: **call** -- The call expression.
+   :rtype: PrimExpr
+
+
+.. py:function:: call_extern(dtype, func_name, *args, span=None)
+
+   Build expression by calling a extern function.
+
+   :param dtype: The data type of the result.
+   :type dtype: str
+   :param func_name: The extern function name.
+   :type func_name: str
+   :param args: Positional arguments.
+   :type args: list
+   :param span: The location of this operator in the source code.
+   :type span: Optional[Span]
+
+   :returns: **call** -- The call expression.
+   :rtype: PrimExpr
+
+
+.. py:function:: tvm_access_ptr(ptype, data, offset, extent, rw_mask)
+
+   Get head access address with memory access pattern info
+
+   :param ptype: The data type of pointer.
+   :type ptype: Expr
+   :param data: The data of pointer.
+   :type data: DType*
+   :param offset: The offset of pointer.
+   :type offset: int
+   :param extent: The extent of pointer.
+   :type extent: int
+   :param rw_mask: The read write mask.
+   :type rw_mask: int
+
+   :returns: **call** -- The call expression.
+   :rtype: PrimExpr
+
+
+.. py:function:: ptx_cp_async(dst_access_ptr, src_access_ptr, num_elems, predicate=None)
+
+   TVM intrinsic for ptx async copy from global to shared memory using cp.async
+   https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-cp-async
+
+   :param dst_access_ptr: The destination (shared memory) access pointer created by tvm_access_ptr.
+                          Should include pointer, offset, extent, and write access flag (rw_mask=2).
+   :type dst_access_ptr: PrimExpr
+   :param src_access_ptr: The source (global memory) access pointer created by tvm_access_ptr.
+                          Should include pointer, offset, extent, and read access flag (rw_mask=1).
+   :type src_access_ptr: PrimExpr
+   :param num_elems: The number of logical elements to copy.
+
+                     For TileLang's ``tl.ptx_cp_async`` frontend op, the final PTX byte width
+                     is derived later from ``num_elems * element_bits(access_ptr)`` and must
+                     eventually land on a legal ``cp.async`` width of 4, 8, or 16 bytes.
+   :type num_elems: int or PrimExpr
+   :param predicate: Optional predicate condition for conditional cp.async. When provided, the copy
+                     will only be performed if the predicate evaluates to true. Otherwise, the
+                     destination will be filled with zeros (default behavior of cp.async).
+   :type predicate: PrimExpr, optional
+
+   :returns: **call** -- The call expression.
+   :rtype: PrimExpr
+
+   .. rubric:: 範例
+
+   >>> # Copy 16 uint8 elements (= 16 bytes) from global to shared memory
+   >>> T.ptx_cp_async(
+   ...     T.tvm_access_ptr(T.type_annotation(T.uint8), A_shared.data, 0, 16, 2),  # dst
+   ...     T.tvm_access_ptr(T.type_annotation(T.uint8), B_global.data, 0, 16, 1),  # src
+   ...     16  # num_elems
+   ... )
+   >>>
+   >>> # Predicated cp.async (only copy if condition is true)
+   >>> T.ptx_cp_async(
+   ...     T.tvm_access_ptr(T.type_annotation(T.uint8), A_shared.data, 0, 16, 2),
+   ...     T.tvm_access_ptr(T.type_annotation(T.uint8), B_global.data, 0, 16, 1),
+   ...     16,
+   ...     predicate=guard  # only copy if guard is true
+   ... )
+
+
+.. py:function:: ptx_arrive_barrier_expect_tx(barrier_id, byte_count)
+
+   TVM intrinsic for ptx barrier arrival with expect tx using mbarrier.arrive.expect_tx
+   https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#parallel-synchronization-and-communication-instructions-mbarrier-arrive
+   https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#parallel-synchronization-and-communication-instructions-mbarrier-expect-tx-operation
+
+   :param barrier_id: The ID of the barrier shared memory pointer.
+   :type barrier_id: int
+   :param byte_count: Increases the tx count of the mbarrier object to track completion of
+                      additional async transactions.
+   :type byte_count: int
+
+   :returns: **call** -- The call expression.
+   :rtype: PrimExpr
+
+
+.. py:function:: infinity(dtype, span = None)
+
+   infinity value of dtype
+
+   :param dtype: The data type.
+   :type dtype: str
+   :param span: The location of this operator in the source code.
+   :type span: Optional[Span]
+
+   :returns: **value** -- The infinity value of dtype.
+   :rtype: tvm.Expr
+
+
+.. py:function:: reinterpret(value, dtype, span = None)
+
+   Reinterpret cast a value to dtype.
+
+   :param value: The input value.
+   :type value: PrimExpr
+   :param dtype: The data type.
+   :type dtype: str
+   :param span: The location of this operator in the source code.
+   :type span: Optional[Span]
+
+   :returns: **value** -- The reinterpret cast value of dtype.
+   :rtype: tvm.Expr
+
+
+.. py:function:: round(x, rounding_mode='ties-to-even', span=None)
+
+   Round elements of the array to the nearest integer.
+
+   :param x: Input argument.
+   :type x: PrimExpr
+   :param rounding_mode: Rounding mode to use. Supported values are ``"ties-to-even"`` and
+                         ``"ties-away-from-zero"``. ``"ties-to-even"`` is the default and matches
+                         the existing TileLang/TVM semantics.
+   :type rounding_mode: str
+   :param span: The location of this operator in the source code.
+   :type span: Optional[Span]
+
+   :returns: **y** -- The result.
+   :rtype: PrimExpr
+
+
+.. py:function:: pow_of_int(x, y)
+
+   Fast power operation than pow(float, float).
+
+   :param x: Base value
+   :type x: PrimExpr
+   :param y: Exponent value
+   :type y: int
+
+
+.. py:function:: pow(x, y, span=None)
+
+   x power y
+
+   :param x: Input argument.
+   :type x: PrimExpr
+   :param y: The exponent
+   :type y: PrimExpr
+   :param span: The location of this operator in the source code.
+   :type span: Optional[Span]
+
+   :returns: **z** -- The result.
+   :rtype: PrimExpr
+
+

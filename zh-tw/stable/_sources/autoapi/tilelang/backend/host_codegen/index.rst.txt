@@ -1,0 +1,85 @@
+tilelang.backend.host_codegen
+=============================
+
+.. py:module:: tilelang.backend.host_codegen
+
+.. autoapi-nested-parse::
+
+   Host codegen component types and shared implementations.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.backend.host_codegen.HostCodegenFunc
+   tilelang.backend.host_codegen.HostCodegenHookFunc
+   tilelang.backend.host_codegen.STANDARD_HOST_CODEGENS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.backend.host_codegen.HostCodegen
+   tilelang.backend.host_codegen.HostCodegenHook
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   tilelang.backend.host_codegen.global_func_host_codegen
+
+
+Module Contents
+---------------
+
+.. py:data:: HostCodegenFunc
+
+.. py:data:: HostCodegenHookFunc
+
+.. py:function:: global_func_host_codegen(global_func_name)
+
+   Create a host codegen callback backed by a TVM global function.
+
+
+.. py:class:: HostCodegen
+
+   Host codegen entry point for one host target variant.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: build
+      :type:  HostCodegenFunc
+
+
+   .. py:method:: lower(mod, target_host)
+
+
+.. py:class:: HostCodegenHook
+
+   Device-backend hook applied before host codegen build.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: apply
+      :type:  HostCodegenHookFunc
+
+
+   .. py:method:: lower(mod, target_host, target)
+
+
+.. py:data:: STANDARD_HOST_CODEGENS
+   :type:  collections.abc.Mapping[str, HostCodegen]
+

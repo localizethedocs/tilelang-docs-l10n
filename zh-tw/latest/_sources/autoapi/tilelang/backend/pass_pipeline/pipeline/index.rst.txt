@@ -1,0 +1,44 @@
+tilelang.backend.pass_pipeline.pipeline
+=======================================
+
+.. py:module:: tilelang.backend.pass_pipeline.pipeline
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   tilelang.backend.pass_pipeline.pipeline.LowerFunc
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   tilelang.backend.pass_pipeline.pipeline.PassPipeline
+
+
+Module Contents
+---------------
+
+.. py:data:: LowerFunc
+
+.. py:class:: PassPipeline(name, lower)
+
+   Lowering pass pipeline for a specific backend.
+
+   Each :class:`BackendModule` declares the pipelines it owns so the compiler
+   can select the correct pass sequence from the resolved backend context.
+
+
+   .. py:attribute:: name
+
+
+   .. py:method:: lower(mod, target)
+
+      Run the pipeline and render source snippets for located errors.
+
+
+
